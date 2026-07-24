@@ -1,0 +1,93 @@
+{
+  "Admin": {
+    "password_required": true,
+    "commands": ["help", "health", "roles", "active_sessions", "audit", "system_report", "stats_csr", "stats_magasin", "palette_search", "label_search", "asn_search", "delivery_tracking", "kpi_week", "kpi_client", "daily_report", "procedure_rag", "history"],
+    "reports": ["SYSTEM_REPORT"],
+    "alerts": ["SYSTEM_ERROR", "SQL_ERROR", "N8N_ERROR", "TELEGRAM_ERROR", "MONITORING_ERROR"],
+    "automatic_alerts_enabled": true
+  },
+  "SUPPERAdmin": {
+    "password_required": true,
+    "commands": ["help", "health", "roles", "active_sessions", "audit", "system_report", "global_dashboard", "critical_alerts", "stats_csr", "stats_magasin", "palette_search", "label_search", "asn_search", "delivery_tracking", "kpi_week", "kpi_client", "daily_report", "procedure_rag", "history"],
+    "reports": ["SYSTEM_REPORT", "GLOBAL_DAILY_REPORT"],
+    "alerts": ["SYSTEM_ERROR", "SQL_ERROR", "N8N_ERROR", "TELEGRAM_ERROR", "MONITORING_ERROR", "P1_CRITICAL"],
+    "automatic_alerts_enabled": true
+  },
+  "Manger": {
+    "password_required": true,
+    "commands": ["help", "global_dashboard", "daily_report", "kpi_week", "critical_alerts", "stats_csr", "stats_magasin", "procedure_rag"],
+    "reports": ["GLOBAL_DAILY_REPORT", "WEEKLY_KPI"],
+    "alerts": ["P1_CRITICAL"],
+    "automatic_alerts_enabled": true
+  },
+  "Viewer": {
+    "password_required": false,
+    "commands": ["help", "general_stats", "stats_magasin", "palette_search", "asn_search", "delivery_tracking", "procedure_rag", "history"],
+    "reports": [],
+    "alerts": [],
+    "automatic_alerts_enabled": false
+  },
+  "warehouse Nogales": {
+    "password_required": true,
+    "commands": ["help", "stats_magasin", "palette_search", "label_search", "magasin_alerts", "incomplete_palettes", "zero_quantity", "magasin_report", "daily_report", "procedure_rag", "history"],
+    "reports": ["MAGASIN_DAILY_REPORT"],
+    "alerts": ["PALETTE_ZERO", "PALETTE_INCOMPLETE", "LABEL_STORAGEBIN_MISSING", "PALETTE_BLOCKED"],
+    "automatic_alerts_enabled": true
+  },
+  "CSR Leader": {
+    "password_required": true,
+    "commands": ["help", "stats_csr", "csr_alerts", "delfor_priority_alerts", "kpi_client", "kpi_week", "csr_dashboard", "daily_report", "procedure_rag", "history"],
+    "reports": ["CSR_DAILY_REPORT", "WEEKLY_KPI"],
+    "alerts": ["DELFOR_P1", "DELFOR_P2"],
+    "automatic_alerts_enabled": true
+  },
+  "purchasing": {
+    "password_required": true,
+    "commands": ["help", "articles_without_mapping", "supplierpn_missing", "supplier_label_search", "purchasing_report", "daily_report", "procedure_rag", "history"],
+    "reports": ["PURCHASING_DAILY_REPORT"],
+    "alerts": ["SUPPLIERPN_MISSING", "ARTICLE_MAPPING_MISSING"],
+    "automatic_alerts_enabled": true
+  },
+  "Production Worker": {
+    "password_required": true,
+    "commands": ["help", "palette_search", "label_search", "procedure_rag", "history"],
+    "reports": [],
+    "alerts": [],
+    "automatic_alerts_enabled": false
+  },
+  "Werhouse RioRico": {
+    "password_required": true,
+    "commands": ["help", "stats_magasin", "palette_search", "label_search", "magasin_alerts", "magasin_report", "daily_report", "procedure_rag", "history"],
+    "reports": ["MAGASIN_DAILY_REPORT"],
+    "alerts": ["PALETTE_ZERO", "PALETTE_INCOMPLETE", "LABEL_STORAGEBIN_MISSING", "PALETTE_BLOCKED"],
+    "automatic_alerts_enabled": true
+  },
+  "Master Scheduler": {
+    "password_required": true,
+    "commands": ["help", "planning_week", "deliveries_48h", "deliveries_7days", "stats_delfor", "stats_csr", "kpi_client", "planning_alerts", "delfor_priority_alerts", "daily_report", "procedure_rag", "history"],
+    "reports": ["MASTER_DAILY_REPORT"],
+    "alerts": ["DELIVERY_48H_BLOCKED", "DELFOR_P1"],
+    "automatic_alerts_enabled": true
+  },
+  "Finsh Good": {
+    "password_required": true,
+    "commands": ["help", "palette_search", "asn_search", "ready_palettes", "incomplete_palettes", "delivery_tracking", "finsh_good_report", "daily_report", "procedure_rag", "history"],
+    "reports": ["FINSH_GOOD_DAILY_REPORT"],
+    "alerts": ["PALETTE_READY_BLOCKED", "PALETTE_ZERO", "PALETTE_INCOMPLETE", "ASN_NOT_CONFIRMED"],
+    "automatic_alerts_enabled": true
+  },
+  "CSR": {
+    "password_required": true,
+    "commands": ["help", "stats_csr", "csr_alerts", "delfor_priority_alerts", "kpi_client", "kpi_week", "palette_search", "label_search", "asn_search", "delivery_tracking", "daily_report", "procedure_rag", "history"],
+    "reports": ["CSR_DAILY_REPORT"],
+    "alerts": ["DELFOR_MAPPING", "DELFOR_P1", "DELFOR_P2", "ASN_ERROR"],
+    "automatic_alerts_enabled": true
+  },
+  "finance": {
+    "password_required": true,
+    "commands": ["help", "finance_report", "stats_asn", "kpi_week", "client_volumes", "procedure_rag", "history"],
+    "reports": ["FINANCE_WEEKLY_REPORT"],
+    "alerts": [],
+    "automatic_alerts_enabled": false
+  }
+}

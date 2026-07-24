@@ -1,0 +1,115 @@
+[
+  {
+    "id": "b8659d9d-1a58-4ecb-becf-7abc54cea63a",
+    "timestamp": "2026-07-13T04:26:58.333621+00:00",
+    "expires_at": "2026-07-13T04:36:58.333621+00:00",
+    "chat_id": "debug-test",
+    "role": "Admin",
+    "original_message": "donne moi NG0000995",
+    "language": "fr",
+    "suggested_intent": {
+      "entity": "unknown",
+      "action": "search",
+      "table": null,
+      "filters": [],
+      "limit": 5,
+      "language": "fr",
+      "confidence": 0.4,
+      "needs_clarification": true,
+      "clarification_question": "Vous parlez d’une commande palette ou d’un ASN ?"
+    },
+    "clarification_question": "Vous parlez d’une commande palette ou d’un ASN ?",
+    "status": "waiting_user_confirmation",
+    "pending_type": "ng_entity_choice",
+    "ng_number": "NG0000995",
+    "choices": [
+      "palette",
+      "asn"
+    ]
+  },
+  {
+    "id": "6315888a-8a11-4ac0-a728-3a62ee935f94",
+    "timestamp": "2026-07-16T10:16:01.368641+00:00",
+    "expires_at": "2026-07-16T10:26:01.368641+00:00",
+    "chat_id": "regression",
+    "role": "Admin",
+    "original_message": "donne moi NG0000995",
+    "language": "fr",
+    "suggested_intent": {
+      "entity": "unknown",
+      "action": "search",
+      "table": null,
+      "filters": [],
+      "limit": 5,
+      "language": "fr",
+      "confidence": 0.4,
+      "needs_clarification": true,
+      "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?"
+    },
+    "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?",
+    "status": "waiting_user_confirmation",
+    "pending_type": "ng_entity_choice",
+    "ng_number": "NG0000995",
+    "choices": [
+      "palette",
+      "asn"
+    ]
+  },
+  {
+    "id": "c6ec92e2-1767-4f12-aae9-8330c3727019",
+    "timestamp": "2026-07-16T10:16:02.072075+00:00",
+    "expires_at": "2026-07-16T10:26:02.072075+00:00",
+    "chat_id": "reg-ng-pal",
+    "role": "Admin",
+    "original_message": "donne moi NG0000995",
+    "language": "fr",
+    "suggested_intent": {
+      "entity": "unknown",
+      "action": "search",
+      "table": null,
+      "filters": [],
+      "limit": 5,
+      "language": "fr",
+      "confidence": 0.4,
+      "needs_clarification": true,
+      "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?"
+    },
+    "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?",
+    "status": "resolved",
+    "pending_type": "ng_entity_choice",
+    "ng_number": "NG0000995",
+    "choices": [
+      "palette",
+      "asn"
+    ],
+    "resolved_at": "2026-07-16T10:16:02.215816+00:00"
+  },
+  {
+    "id": "4a9ae297-9273-4865-a7dc-d1af6d49d54b",
+    "timestamp": "2026-07-16T10:16:02.421564+00:00",
+    "expires_at": "2026-07-16T10:26:02.421564+00:00",
+    "chat_id": "reg-ng-asn",
+    "role": "Admin",
+    "original_message": "donne moi NG0000995",
+    "language": "fr",
+    "suggested_intent": {
+      "entity": "unknown",
+      "action": "search",
+      "table": null,
+      "filters": [],
+      "limit": 5,
+      "language": "fr",
+      "confidence": 0.4,
+      "needs_clarification": true,
+      "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?"
+    },
+    "clarification_question": "Vous parlez d'une commande palette ou d'un ASN ?",
+    "status": "waiting_user_confirmation",
+    "pending_type": "ng_entity_choice",
+    "ng_number": "NG0000995",
+    "choices": [
+      "palette",
+      "asn"
+    ]
+  }
+]

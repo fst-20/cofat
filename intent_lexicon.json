@@ -1,0 +1,23 @@
+{
+  "entities": {
+    "palette": ["palette", "palettes", "pallet", "pallets", "pallette", "palletet", "paltette", "palattee", "palet", "باليت"],
+    "label": ["label", "labels", "étiquette", "étiquettes", "etiquette", "etiquettes", "etiqutte", "serial", "license plate", "emplacement", "storagebin"],
+    "asn": ["asn", "xml", "livraison", "shipment", "document", "fichier", "ce fichier", "ce document", "ce xml"],
+    "transfer": ["transfert", "trensfert", "transfer", "mouvement", "mouvements", "sortis", "sortie", "magasin", "cwar", "dépôt", "depot"],
+    "help_usage": ["comment utiliser ce chat", "comment ça marche", "je comprends pas le chatbot", "aide-moi à utiliser le bot", "how to use this bot", "kifech nesta3mel el bot", "kifech nekhdem bih"],
+    "sav": ["service après-vente", "service apres vente", "après vente", "apres vente", "sav"]
+  },
+  "commands": {
+    "palette_by_commande": ["commande", "ommande", "comande", "commmande", "command", "order", "numero", "numéro", "numero du commande", "numéro commande", "num commande", "référence", "reference", "références produit", "pièce", "pièces", "piece", "pieces", "produit", "articles", "préparé", "prepare", "préparation", "preparation", "contenu logistique", "contrôler", "controler"]
+  },
+  "dates": {
+    "yesterday": ["hier", "yesterday", "لبارح", "البارح", "أمس", "barah", "lbareh", "ilbere7", "bare7", "heiere"],
+    "latest_day": ["dernier jour", "dernière journée", "latest day", "آخر نهار"]
+  },
+  "actions": {
+    "latest": ["dernière", "dernier", "dernire", "latest", "أخر", "آخر", "اخر", "akher", "خرجت", "sortie", "sorti", "sortent", "5raj", "khraj", "kharjet", "scannée", "générée", "generated", "scanned"],
+    "details": ["information", "infomation", "informations", "info", "details", "détails", "détail", "detaille", "références", "references", "pièces", "pieces", "toutes les informations", "كل المعلومات"],
+    "count": ["combien", "عدد", "count"],
+    "continue": ["continue", "continuer", "cotinue", "contunie", "contunue", "les autres", "les 5 autres", "5 autres", "affiche les 5 autres", "encore", "suivant", "suite", "more", "next"]
+  }
+}

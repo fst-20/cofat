@@ -1,0 +1,242 @@
+[
+  {
+    "timestamp": "2026-07-09T23:33:18.478724+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "لبارح شنيا أخر PALLETTE خرجت",
+    "resolved_intent": {
+      "confidence": 0.68,
+      "language": "derja",
+      "entity": "palette",
+      "action": "latest",
+      "table": "Palettes",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 1,
+      "needs_clarification": true,
+      "clarification_question": "نحب نتأكد: تقصد آخر palette خرجت لبارح؟"
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-09T23:48:52.443328+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "aujourdu",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "asn",
+      "action": "details",
+      "table": "ASN_History",
+      "date": null,
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-09T23:51:24.411958+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "choufli el 7aja li kharjet lbareh",
+    "resolved_intent": {
+      "confidence": 0.9,
+      "language": "fr",
+      "entity": "palette",
+      "action": "latest",
+      "table": "Palettes",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 1,
+      "needs_clarification": false,
+      "clarification_question": null
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-09T23:59:18.035363+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "Donne-moi les palettes service après-vente",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "date": null,
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-10T00:02:06.092022+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "cherche les palettes de l’article 000049567",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "asn",
+      "action": "details",
+      "table": "ASN_History",
+      "date": null,
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-10T00:04:21.022423+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "Donne-moi les informations de stock d’hier",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "en",
+      "entity": "label",
+      "action": "details",
+      "table": "Label",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-10T00:50:58.730784+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70",
+    "resolved_intent": {
+      "understood": true,
+      "outside_cofat": false,
+      "confidence": 0.7,
+      "language": "fr",
+      "entity": "palette",
+      "action": "search",
+      "table": "Palettes",
+      "date": null,
+      "filters": [
+        {
+          "column": "QuantiteTotale",
+          "operator": "=",
+          "value": "70"
+        }
+      ],
+      "limit": 5,
+      "needs_clarification": true,
+      "clarification_question": "Pour 'préparation non terminée', voulez-vous dire les palettes dont le scan des cartons est incomplet (CartonsScannes < TotalCartons) ? Ou bien un autre statut (Statut, Status1, etc.) ? Veuillez préciser."
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-11T13:25:41.781119+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\n  <Header>\n    <MessageNumber>1</MessageNumber>\n    <DocumentNumber>NG0000993</DocumentNumber>\n    <MessageType>9</MessageType>\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\n    <Supplier>\n      <SupplierCode>144880537</SupplierCode>\n      <SupplierName>CWH inc</SupplierName>\n    </Supplier>\n    <Customer>\n      <CustomerCode>23007</CustomerCode>\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\n    </Customer>\n  </Header>\n  <Shipment>\n    <DeliveryDate>2026-04-01</DeliveryDate>\n    <Partner>GM DM SILAO ENGINE</Partner>\n    <Location>SEO-A01</Location>\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\n    <Transport>\n      <TransportType>12</TransportType>\n      <TotalWeight>2900</TotalWeight>\n      <Carrier>\n        <CarrierName>Bony Transportation Inc</CarrierName>\n        <CarrierCode>BNYT</CarrierCode>\n        <CarrierSCAC>BNYT</CarrierSCAC>\n        <CarrierTracking />\n      </Carrier>\n      <TransportMode>COLLECT</TransportMode>\n      <TransportModeCode>C</TransportModeCode>\n      <Equipment>7903290</Equipment>\n    </Transport>\n    <Package>\n      <PackageInfo>\n        <MasterPackageID>_</MasterPackageID>\n        <PackageQuantity>324</PackageQuantity>\n        <GrossWeight>2900</GrossWeight>\n        <NetWeight>3000</NetWeight>\n        <TotalShipQuantity>3888</TotalShipQuantity>\n        <SectionNumber>1</SectionNumber>\n        <ModelYear>6</ModelYear>\n      </PackageInfo>\n      <Items>\n        <Item>\n          <PackagingType>SC241510</PackagingType>\n          <PackageCount>12</PackageCount>\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\n          <PartNumber>12749978</PartNumber>\n          <CustomerPart>000049672</CustomerPart>\n          <DeliveredQuantity>3888</DeliveredQuantity>\n          <Unit>C62</Unit>\n          <Cumulative>115668</Cumulative>\n          <SinglePackages>\n            <SinglePackage>\n              <SinglePackageID>_</SinglePackageID>\n            </SinglePackage>\n          </SinglePackages>\n        </Item>\n      </Items>\n    </Package>\n  </Shipment>\n</ASN>",
+    "resolved_intent": {
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "filters": [
+        {
+          "column": "NumeroCommande",
+          "operator": "=",
+          "value": "NG0000993"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-11T14:00:07.390418+00:00",
+    "chat_id": "reg-ng-pal",
+    "role": "Admin",
+    "original_phrase": "donne moi NG0000995",
+    "resolved_intent": {
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "filters": [
+        {
+          "column": "NumeroCommande",
+          "operator": "=",
+          "value": "NG0000995"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-11T14:00:07.526369+00:00",
+    "chat_id": "reg-ng-asn",
+    "role": "Admin",
+    "original_phrase": "donne moi NG0000995",
+    "resolved_intent": {
+      "entity": "asn",
+      "action": "details",
+      "table": "ASN_History",
+      "filters": [
+        {
+          "column": "DocumentNumber",
+          "operator": "contains",
+          "value": "NG0000995"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  },
+  {
+    "timestamp": "2026-07-11T19:23:32.703752+00:00",
+    "chat_id": "1941398791",
+    "role": "Admin",
+    "original_phrase": "n7eb na3ref chnowa fi commande NG0000282",
+    "resolved_intent": {
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "filters": [
+        {
+          "column": "NumeroCommande",
+          "operator": "=",
+          "value": "NG0000282"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "approved": true,
+    "action": "created_from_clarification"
+  }
+]

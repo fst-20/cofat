@@ -1,0 +1,104 @@
+{
+  "article": [
+    "Palettes.Article",
+    "Label.PartNumber",
+    "historique_trensfert.item",
+    "DelforGM.PartNumber",
+    "DelforGM.t_item"
+  ],
+  "date de création": [
+    "Palettes.DateCreation",
+    "Label.CreatedDate",
+    "ASN_History.CreatedAt",
+    "DelforGM.CreationDate",
+    "DelforGM.CreatedDate",
+    "Roles.CreatedAt"
+  ],
+  "date creation": [
+    "Palettes.DateCreation",
+    "Label.CreatedDate",
+    "ASN_History.CreatedAt",
+    "DelforGM.CreationDate",
+    "DelforGM.CreatedDate",
+    "Roles.CreatedAt"
+  ],
+  "créé": [
+    "Palettes.DateCreation",
+    "Label.CreatedDate",
+    "ASN_History.CreatedAt",
+    "DelforGM.CreatedDate",
+    "Roles.CreatedAt"
+  ],
+  "cree": [
+    "Palettes.DateCreation",
+    "Label.CreatedDate",
+    "ASN_History.CreatedAt",
+    "DelforGM.CreatedDate",
+    "Roles.CreatedAt"
+  ],
+  "date de modification": [
+    "Palettes.DateModification",
+    "Label.ModifiedDate",
+    "DelforGM.LastModified",
+    "Roles.UpdatedAt"
+  ],
+  "commande": [
+    "Palettes.NumeroCommande",
+    "DelforGM.t_osno"
+  ],
+  "numéro commande": [
+    "Palettes.NumeroCommande",
+    "DelforGM.t_osno"
+  ],
+  "numero commande": [
+    "Palettes.NumeroCommande",
+    "DelforGM.t_osno"
+  ],
+  "quantité": [
+    "Palettes.QuantiteTotale",
+    "Label.Quantity",
+    "historique_trensfert.qtyToMove",
+    "DelforGM.QuantityValue",
+    "DelforGM.ScheduledQuantity"
+  ],
+  "quantite": [
+    "Palettes.QuantiteTotale",
+    "Label.Quantity",
+    "historique_trensfert.qtyToMove",
+    "DelforGM.QuantityValue",
+    "DelforGM.ScheduledQuantity"
+  ],
+  "statut": [
+    "Palettes.Statut",
+    "Palettes.Status1",
+    "Palettes.Status2",
+    "Palettes.Status3",
+    "Label.Status",
+    "Label.StatusLabel",
+    "ASN_History.Status"
+  ],
+  "status": [
+    "Palettes.Statut",
+    "Palettes.Status1",
+    "Palettes.Status2",
+    "Palettes.Status3",
+    "Label.Status",
+    "Label.StatusLabel",
+    "ASN_History.Status"
+  ],
+  "utilisateur": [
+    "ASN_History.UserName"
+  ],
+  "username": [
+    "ASN_History.UserName"
+  ],
+  "fichier": [
+    "ASN_History.FileName"
+  ],
+  "document": [
+    "ASN_History.DocumentNumber"
+  ],
+  "date scan": [
+    "Palettes.DateScan"
+  ]
+}

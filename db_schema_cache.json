@@ -1,0 +1,1088 @@
+{
+  "read_at": "2026-07-13T04:35:39.314741+00:00",
+  "hash": "6a19cb50d017a3f65030eba5f7af137ef1b79a09b7d45671703222e378ac1add",
+  "tables": {
+    "ASN_History": {
+      "database": "EDI_CWH_NOG",
+      "schema": "dbo",
+      "table": "ASN_History",
+      "columns": [
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "Id",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "FileName",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "XmlContent",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "UserName",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 4
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "CreatedAt",
+          "data_type": "datetime",
+          "nullable": false,
+          "family": "date",
+          "ordinal_position": 5
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "Status",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 6
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "DocumentNumber",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 7
+        },
+        {
+          "database": "EDI_CWH_NOG",
+          "schema": "dbo",
+          "table": "ASN_History",
+          "name": "FileSize",
+          "data_type": "bigint",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 8
+        }
+      ]
+    },
+    "Label": {
+      "database": "CWMS_MP",
+      "schema": "dbo",
+      "table": "Label",
+      "columns": [
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "IdEdi",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PartNumber",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PartNumberBarcode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "Quantity",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 4
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "QuantityBarcode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 5
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PartDescription",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 6
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "CartonWeight",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 7
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "RevLevel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 8
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SupplierCode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 9
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SupplierBarcode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 10
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "MfgDate",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 11
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ShipTo",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 12
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SupplierPN",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 13
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SupplierPNBarcode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 14
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SerialNumber",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 15
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "SerialNumberBarcode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 16
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "AdditionalInfo",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 17
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "Lot",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 18
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "StatusLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 19
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "Status",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 20
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "CreatedDate",
+          "data_type": "datetime",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 21
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ModifiedDate",
+          "data_type": "datetime",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 22
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "FromLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 23
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "FromAddress",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 24
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "FromCountry",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 25
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ToLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 26
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ToAddress",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 27
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PlantDockLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 28
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PlantDockValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 29
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "QuantityLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 30
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "QuantityValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 31
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ReferenceLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 32
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ReferenceValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 33
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "MaterialHandlingLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 34
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "MaterialHandlingValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 35
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PartNumberLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 36
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PartNumberValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 37
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "LicensePlateLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 38
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "LicensePlateValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 39
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "FifoDate",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 40
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ContainerType",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 41
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "GrossWeight",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 42
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "Year",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 43
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "GccPartNumberLabel",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 44
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "GccPartNumberValue",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 45
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "StorageLocation",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 46
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PlantCode",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 47
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "StorageBin",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 48
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PlantName",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 49
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "PlantCity",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 50
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Label",
+          "name": "ProductionDescription",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 51
+        }
+      ]
+    },
+    "Palettes": {
+      "database": "CWMS_MP",
+      "schema": "dbo",
+      "table": "Palettes",
+      "columns": [
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Id",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "NumeroPalette",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "NumeroLot",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "NumeroCommande",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 4
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Article",
+          "data_type": "varchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 5
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "DescriptionArticle",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 6
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "CartonsScannes",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 7
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "TotalCartons",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 8
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "PoidsTotal",
+          "data_type": "decimal",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 9
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "QuantiteTotale",
+          "data_type": "int",
+          "nullable": true,
+          "family": "numeric",
+          "ordinal_position": 10
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "LigneCommande",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 11
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Status1",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 12
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Status2",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 13
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Status3",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 14
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "Statut",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 15
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "DateCreation",
+          "data_type": "datetime2",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 16
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "DateModification",
+          "data_type": "datetime2",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 17
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "DateScan",
+          "data_type": "datetime2",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 18
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "TypePalette",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 19
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "CodeCostumer",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 20
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "Palettes",
+          "name": "LigneArticle",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 21
+        }
+      ]
+    },
+    "Roles": {
+      "database": "UserManagementDB",
+      "schema": "dbo",
+      "table": "Roles",
+      "columns": [
+        {
+          "database": "UserManagementDB",
+          "schema": "dbo",
+          "table": "Roles",
+          "name": "RoleId",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "UserManagementDB",
+          "schema": "dbo",
+          "table": "Roles",
+          "name": "RoleName",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "UserManagementDB",
+          "schema": "dbo",
+          "table": "Roles",
+          "name": "Description",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "UserManagementDB",
+          "schema": "dbo",
+          "table": "Roles",
+          "name": "CreatedAt",
+          "data_type": "datetime",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 4
+        },
+        {
+          "database": "UserManagementDB",
+          "schema": "dbo",
+          "table": "Roles",
+          "name": "UpdatedAt",
+          "data_type": "datetime",
+          "nullable": true,
+          "family": "date",
+          "ordinal_position": 5
+        }
+      ]
+    },
+    "historique_trensfert": {
+      "database": "CWMS_MP",
+      "schema": "dbo",
+      "table": "historique_trensfert",
+      "columns": [
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "id",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "cwar",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "item",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "locaFrom",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 4
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "locaTo",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 5
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "qtyToMove",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 6
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "clot",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 7
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert",
+          "name": "date_transfert",
+          "data_type": "datetime",
+          "nullable": false,
+          "family": "date",
+          "ordinal_position": 8
+        }
+      ]
+    },
+    "historique_trensfert_archive_20260324_125244": {
+      "database": "CWMS_MP",
+      "schema": "dbo",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "columns": [
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "id",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 1
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "cwar",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 2
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "item",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 3
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "locaFrom",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 4
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "locaTo",
+          "data_type": "nvarchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 5
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "qtyToMove",
+          "data_type": "int",
+          "nullable": false,
+          "family": "numeric",
+          "ordinal_position": 6
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "clot",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 7
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "date_transfert",
+          "data_type": "datetime",
+          "nullable": false,
+          "family": "date",
+          "ordinal_position": 8
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "date_archivage",
+          "data_type": "datetime",
+          "nullable": false,
+          "family": "date",
+          "ordinal_position": 9
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "archive_by",
+          "data_type": "nvarchar",
+          "nullable": true,
+          "family": "text",
+          "ordinal_position": 10
+        },
+        {
+          "database": "CWMS_MP",
+          "schema": "dbo",
+          "table": "historique_trensfert_archive_20260324_125244",
+          "name": "archive_reason",
+          "data_type": "varchar",
+          "nullable": false,
+          "family": "text",
+          "ordinal_position": 11
+        }
+      ]
+    }
+  }
+}

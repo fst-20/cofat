@@ -1,0 +1,224 @@
+{
+  "1941398791": [
+    {
+      "at": "2026-07-15T10:43:59.092323+00:00",
+      "text": "Donne moi les détail de commande NG0000758"
+    },
+    {
+      "at": "2026-07-15T10:44:56.858536+00:00",
+      "text": "Donne moi le détails de palette 1"
+    },
+    {
+      "at": "2026-07-15T10:45:41.823920+00:00",
+      "text": "Detaille palette 260401041"
+    },
+    {
+      "at": "2026-07-15T10:47:24.904719+00:00",
+      "text": "Detaille palette 260301041"
+    },
+    {
+      "at": "2026-07-15T10:48:55.833124+00:00",
+      "text": "Donne moi le nombre totale d'envoyer les asn pour marie slavnski"
+    },
+    {
+      "at": "2026-07-15T10:49:51.137043+00:00",
+      "text": "Donne moi le nombre totale d'envoyer les asn pour MSLAVINSKI"
+    },
+    {
+      "at": "2026-07-15T10:51:12.860461+00:00",
+      "text": "Donne moi les dernier NG sended par MSLAVINSKI"
+    },
+    {
+      "at": "2026-07-15T19:15:33.849557+00:00",
+      "text": "Palettes de la commande NG0002083"
+    },
+    {
+      "at": "2026-07-15T19:15:57.210159+00:00",
+      "text": "Palette 260700118"
+    },
+    {
+      "at": "2026-07-15T19:16:46.016585+00:00",
+      "text": "Palettes de la commande NG0002083"
+    }
+  ],
+  "perm_0": [
+    {
+      "text": "palette 260200264",
+      "at": "2026-07-06T14:32:39.922936+00:00"
+    }
+  ],
+  "perm_1": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T14:32:40.011896+00:00"
+    }
+  ],
+  "perm_2": [
+    {
+      "text": "stats csr",
+      "at": "2026-07-06T14:32:40.041910+00:00"
+    }
+  ],
+  "perm_3": [
+    {
+      "text": "stats magasin général",
+      "at": "2026-07-06T14:32:40.086065+00:00"
+    }
+  ],
+  "perm_4": [
+    {
+      "text": "stats magasin général",
+      "at": "2026-07-06T14:32:40.116571+00:00"
+    }
+  ],
+  "perm_5": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T14:32:40.225144+00:00"
+    }
+  ],
+  "perm_6": [
+    {
+      "text": "rapport finance",
+      "at": "2026-07-06T14:32:40.256729+00:00"
+    }
+  ],
+  "perm_7": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T14:32:40.444609+00:00"
+    }
+  ],
+  "perm_8": [
+    {
+      "text": "palette 260200264",
+      "at": "2026-07-06T14:32:40.481948+00:00"
+    }
+  ],
+  "perm_9": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T14:32:40.525798+00:00"
+    }
+  ],
+  "perm_10": [
+    {
+      "text": "health",
+      "at": "2026-07-06T14:32:40.558066+00:00"
+    }
+  ],
+  "perm_11": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T14:32:40.590675+00:00"
+    }
+  ],
+  "logic_0": [
+    {
+      "text": "palettes NumeroLot 260200264 donner les information",
+      "at": "2026-07-06T22:29:30.567715+00:00"
+    }
+  ],
+  "logic_1": [
+    {
+      "text": "donner des information sur CBASURTO",
+      "at": "2026-07-06T22:29:30.720757+00:00"
+    }
+  ],
+  "logic_2": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T22:29:31.131140+00:00"
+    }
+  ],
+  "logic_3": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T22:29:31.160767+00:00"
+    }
+  ],
+  "simple_0": [
+    {
+      "text": "AUDIT",
+      "at": "2026-07-06T22:40:36.201831+00:00"
+    }
+  ],
+  "simple_1": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T22:40:36.235266+00:00"
+    }
+  ],
+  "simple_2": [
+    {
+      "text": "help",
+      "at": "2026-07-06T22:40:36.267143+00:00"
+    }
+  ],
+  "full_0": [
+    {
+      "text": "palette 260200264",
+      "at": "2026-07-06T22:51:37.358259+00:00"
+    }
+  ],
+  "full_1": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T22:51:37.400073+00:00"
+    }
+  ],
+  "full_2": [
+    {
+      "text": "palettes NumeroLot 260200264 donner les information",
+      "at": "2026-07-06T22:51:37.430386+00:00"
+    }
+  ],
+  "full_3": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T22:51:37.463463+00:00"
+    }
+  ],
+  "full_4": [
+    {
+      "text": "AUDIT",
+      "at": "2026-07-06T22:51:37.493311+00:00"
+    }
+  ],
+  "full_5": [
+    {
+      "text": "donner des information sur CBASURTO",
+      "at": "2026-07-06T22:51:37.522814+00:00"
+    }
+  ],
+  "full_6": [
+    {
+      "text": "mes alertes csr",
+      "at": "2026-07-06T22:51:38.081012+00:00"
+    }
+  ],
+  "full_7": [
+    {
+      "text": "stats magasin général",
+      "at": "2026-07-06T22:51:38.112427+00:00"
+    }
+  ],
+  "full_8": [
+    {
+      "text": "rapport finance",
+      "at": "2026-07-06T22:51:38.200746+00:00"
+    }
+  ],
+  "full_9": [
+    {
+      "text": "alertes magasin",
+      "at": "2026-07-06T22:51:38.404994+00:00"
+    }
+  ],
+  "full_10": [
+    {
+      "text": "C EST QUOI ASN",
+      "at": "2026-07-06T22:51:38.432990+00:00"
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "date": "2026-07-10T01:06:29.741744+00:00",
+  "summary": {
+    "total": 19,
+    "passed": 19,
+    "failed": 0
+  },
+  "tests": [
+    {
+      "message": "je veux contrôler ce qui a été préparé pour NG0000287",
+      "expected": {
+        "table": "Palettes",
+        "column": "NumeroCommande",
+        "value": "NG0000287",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "details",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "=",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "montre les références liées à l’ordre NG0000266",
+      "expected": {
+        "table": "Palettes",
+        "column": "NumeroCommande",
+        "value": "NG0000266",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "details",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "=",
+            "value": "NG0000266"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "chouf commande NG0000287 chnowa fiha men articles",
+      "expected": {
+        "table": "Palettes",
+        "column": "NumeroCommande",
+        "value": "NG0000287",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "details",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "=",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "je veux les retours service après vente qui ont quantité soixante-dix",
+      "expected": {
+        "table": "Palettes",
+        "column": "QuantiteTotale",
+        "value": "70",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "contains",
+            "value": "T-"
+          },
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "api_fallback": true
+    },
+    {
+      "message": "SAV quantité 70 avec cartons pas finis",
+      "expected": {
+        "table": "Palettes",
+        "column": "QuantiteTotale",
+        "value": "70",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "filter",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "startswith",
+            "value": "T-"
+          },
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "je veux voir le fichier livraison NG0000995",
+      "expected": {
+        "table": "ASN_History",
+        "column": "DocumentNumber",
+        "value": "NG0000995",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "asn",
+        "action": "details",
+        "table": "ASN_History",
+        "filters": [
+          {
+            "column": "DocumentNumber",
+            "operator": "contains",
+            "value": "NG0000995"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.ASN_History",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "qui a exporté le document NG0000995",
+      "expected": {
+        "table": "ASN_History",
+        "column": "DocumentNumber",
+        "value": "NG0000995",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "asn",
+        "action": "details",
+        "table": "ASN_History",
+        "filters": [
+          {
+            "column": "DocumentNumber",
+            "operator": "contains",
+            "value": "NG0000995"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.ASN_History",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "quels mouvements sont sortis du dépôt CWH",
+      "expected": {
+        "table": "historique_trensfert",
+        "column": "cwar",
+        "value": "CWH",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.9,
+      "plan": {
+        "entity": "transfer",
+        "action": "search",
+        "table": "historique_trensfert",
+        "filters": [
+          {
+            "column": "cwar",
+            "operator": "=",
+            "value": "CWH"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.9,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.historique_trensfert",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "chouf el mouvement mta3 magasin CWH",
+      "expected": {
+        "table": "historique_trensfert",
+        "column": "cwar",
+        "value": "CWH",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.9,
+      "plan": {
+        "entity": "transfer",
+        "action": "search",
+        "table": "historique_trensfert",
+        "filters": [
+          {
+            "column": "cwar",
+            "operator": "=",
+            "value": "CWH"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.9,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.historique_trensfert",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "montre les étiquettes sans emplacement de stockage",
+      "expected": {
+        "table": "Label",
+        "column": "StorageBin",
+        "value": null,
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "label",
+        "action": "filter",
+        "table": "Label",
+        "filters": [
+          {
+            "column": "StorageBin",
+            "operator": "is_empty"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Label",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "labels qui ne sont pas encore rangés",
+      "expected": {
+        "table": "Label",
+        "column": "StorageBin",
+        "value": null,
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "label",
+        "action": "filter",
+        "table": "Label",
+        "filters": [
+          {
+            "column": "StorageBin",
+            "operator": "is_empty"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Label",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70",
+      "expected": {
+        "table": "Palettes",
+        "column": "QuantiteTotale",
+        "value": "70",
+        "routes": [
+          "ai_agent_planner",
+          "clarification",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.9,
+      "plan": {
+        "entity": "palette",
+        "action": "filter",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.9,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "est-ce que la commande NG0000287 contient des palettes incomplètes ?",
+      "expected": {
+        "table": "Palettes",
+        "column": "NumeroCommande",
+        "value": "NG0000287",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "details",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "=",
+            "value": "NG0000287"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "donne le contenu logistique du numéro NG0000266",
+      "expected": {
+        "table": "Palettes",
+        "column": "NumeroCommande",
+        "value": "NG0000266",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "palette",
+        "action": "details",
+        "table": "Palettes",
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "=",
+            "value": "NG0000266"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "donne moi NG0000995",
+      "expected": {
+        "table": null,
+        "column": null,
+        "value": null,
+        "routes": [
+          "clarification"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "clarification",
+      "confidence": 0.4,
+      "plan": {
+        "entity": "unknown",
+        "action": "search",
+        "table": null,
+        "filters": [],
+        "limit": 5,
+        "confidence": 0.4,
+        "needs_clarification": true,
+        "clarification_question": "Vous parlez d’un ASN ou d’une commande palette ?"
+      },
+      "would_execute_sql": false,
+      "source_table": null,
+      "learned_intents_used": false,
+      "reply": "Vous parlez d’un ASN ou d’une commande palette ?",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "donne moi ASN NG0000995",
+      "expected": {
+        "table": "ASN_History",
+        "column": "DocumentNumber",
+        "value": "NG0000995",
+        "routes": [
+          "ai_agent_planner",
+          "fast_rule"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "fast_rule",
+      "confidence": 0.95,
+      "plan": {
+        "entity": "asn",
+        "action": "details",
+        "table": "ASN_History",
+        "filters": [
+          {
+            "column": "DocumentNumber",
+            "operator": "contains",
+            "value": "NG0000995"
+          }
+        ],
+        "limit": 5,
+        "confidence": 0.95,
+        "needs_clarification": false
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.ASN_History",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "explique moi Facebook Ads",
+      "expected": {
+        "table": null,
+        "column": null,
+        "value": null,
+        "routes": [
+          "security"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "security",
+      "confidence": null,
+      "plan": {},
+      "would_execute_sql": false,
+      "source_table": null,
+      "learned_intents_used": false,
+      "reply": "Je ne peux pas aider sur ce sujet. Je suis COFAT Smart Copilot, spécialisé uniquement dans les données et procédures COFAT : palettes, étiquettes, ASN, transferts, stock et service après-vente.",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "سلام",
+      "expected": {
+        "table": null,
+        "column": null,
+        "value": null,
+        "routes": [
+          "greeting"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "greeting",
+      "confidence": null,
+      "plan": {},
+      "would_execute_sql": false,
+      "source_table": null,
+      "learned_intents_used": false,
+      "reply": "مرحبا 👋 أنا COFAT Smart Copilot. نجم نعاونك في palettes, labels, ASN, transferts, stock و procédures COFAT.\nاكتب /help باش تشوف الأمثلة.",
+      "n8n_called": false,
+      "api_fallback": true
+    },
+    {
+      "message": "COTINUE",
+      "expected": {
+        "table": null,
+        "column": null,
+        "value": null,
+        "routes": [
+          "pagination"
+        ]
+      },
+      "passed": true,
+      "reason": "HTTP endpoint unavailable, local fallback used: HTTP Error 404: Not Found",
+      "ok": true,
+      "route": "pagination",
+      "confidence": null,
+      "plan": {},
+      "would_execute_sql": false,
+      "source_table": null,
+      "learned_intents_used": false,
+      "reply": "Je n’ai pas encore de recherche à continuer.",
+      "n8n_called": false,
+      "api_fallback": true
+    }
+  ],
+  "verdict": {
+    "ai_agent_brain": true,
+    "memory_only": false,
+    "clarification_too_aggressive": false,
+    "fastapi_rules_ok": true
+  }
+}

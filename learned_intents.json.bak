@@ -1,0 +1,336 @@
+[
+  {
+    "id": "068b22d7-866d-4a02-97be-953cca028d33",
+    "created_at": "2026-07-09T23:33:18.473736+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "لبارح شنيا أخر PALLETTE خرجت",
+    "normalized_phrase": "لبارح شنيا أخر palette خرجت palette yesterday latest",
+    "language": "derja",
+    "resolved_intent": {
+      "confidence": 0.68,
+      "language": "derja",
+      "entity": "palette",
+      "action": "latest",
+      "table": "Palettes",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 1,
+      "needs_clarification": true,
+      "clarification_question": "نحب نتأكد: تقصد آخر palette خرجت لبارح؟",
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 3,
+    "last_used_at": "2026-07-10T00:05:53.891336+00:00",
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.436599+00:00"
+  },
+  {
+    "id": "d91b8db9-da83-4efd-8348-c5234354481b",
+    "created_at": "2026-07-09T23:48:52.431327+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "aujourdu",
+    "normalized_phrase": "aujourdu",
+    "language": "fr",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "asn",
+      "action": "details",
+      "table": "ASN_History",
+      "date": null,
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.440794+00:00"
+  },
+  {
+    "id": "24090e22-0ccd-479e-a155-ed84c4fc13fe",
+    "created_at": "2026-07-09T23:51:24.397968+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "choufli el 7aja li kharjet lbareh",
+    "normalized_phrase": "choufli el 7aja li kharjet lbareh yesterday",
+    "language": "fr",
+    "resolved_intent": {
+      "confidence": 0.9,
+      "language": "fr",
+      "entity": "palette",
+      "action": "latest",
+      "table": "Palettes",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 1,
+      "needs_clarification": false,
+      "clarification_question": null,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 2,
+    "last_used_at": "2026-07-10T00:06:02.357671+00:00",
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.443857+00:00"
+  },
+  {
+    "id": "05cace21-03a2-43f3-8235-17c34296da01",
+    "created_at": "2026-07-09T23:59:18.020234+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "Donne-moi les palettes service après-vente",
+    "normalized_phrase": "donne-moi les palettes service après-vente palette sav",
+    "language": "fr",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "date": null,
+      "filters": [
+        {
+          "column": "LigneCommande",
+          "operator": "startswith",
+          "value": "T-"
+        }
+      ],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.445792+00:00"
+  },
+  {
+    "id": "b6dc1bf4-4092-4654-87a6-90a9170f061b",
+    "created_at": "2026-07-10T00:02:06.073921+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "cherche les palettes de l’article 000049567",
+    "normalized_phrase": "cherche les palettes de l’article 000049567 palette",
+    "language": "fr",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "fr",
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "date": null,
+      "filters": [
+        {
+          "column": "NumeroPalette",
+          "operator": "=",
+          "value": "000049567"
+        }
+      ],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T14:52:05.517019+00:00"
+  },
+  {
+    "id": "a3485268-c6d9-4e74-80c9-594afdaa8229",
+    "created_at": "2026-07-10T00:04:21.007431+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "Donne-moi les informations de stock d’hier",
+    "normalized_phrase": "donne-moi les informations de stock d’hier yesterday details",
+    "language": "en",
+    "resolved_intent": {
+      "confidence": 0.76,
+      "language": "en",
+      "entity": "label",
+      "action": "details",
+      "table": "Label",
+      "date": "yesterday",
+      "filters": [],
+      "limit": 5,
+      "needs_clarification": false,
+      "clarification_question": null,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 1,
+    "last_used_at": "2026-07-10T00:05:46.810292+00:00",
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.453797+00:00"
+  },
+  {
+    "id": "77db1a01-cd27-4a84-a372-3c11f1717a44",
+    "created_at": "2026-07-10T00:50:58.725271+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70",
+    "normalized_phrase": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70 palette",
+    "language": "fr",
+    "resolved_intent": {
+      "understood": true,
+      "outside_cofat": false,
+      "confidence": 0.7,
+      "language": "fr",
+      "entity": "palette",
+      "action": "search",
+      "table": "Palettes",
+      "date": null,
+      "filters": [
+        {
+          "column": "QuantiteTotale",
+          "operator": "=",
+          "value": "70"
+        },
+        {
+          "column": "CartonsScannes",
+          "operator": "less_than_column",
+          "other_column": "TotalCartons"
+        }
+      ],
+      "limit": 5,
+      "needs_clarification": true,
+      "clarification_question": "Pour 'préparation non terminée', voulez-vous dire les palettes dont le scan des cartons est incomplet (CartonsScannes < TotalCartons) ? Ou bien un autre statut (Statut, Status1, etc.) ? Veuillez préciser.",
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 3,
+    "last_used_at": "2026-07-11T13:29:09.869023+00:00",
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T13:14:37.460830+00:00"
+  },
+  {
+    "id": "94448f8b-358e-46d7-8251-0671a74d4629",
+    "created_at": "2026-07-11T13:25:41.707089+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\n  <Header>\n    <MessageNumber>1</MessageNumber>\n    <DocumentNumber>NG0000993</DocumentNumber>\n    <MessageType>9</MessageType>\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\n    <Supplier>\n      <SupplierCode>144880537</SupplierCode>\n      <SupplierName>CWH inc</SupplierName>\n    </Supplier>\n    <Customer>\n      <CustomerCode>23007</CustomerCode>\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\n    </Customer>\n  </Header>\n  <Shipment>\n    <DeliveryDate>2026-04-01</DeliveryDate>\n    <Partner>GM DM SILAO ENGINE</Partner>\n    <Location>SEO-A01</Location>\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\n    <Transport>\n      <TransportType>12</TransportType>\n      <TotalWeight>2900</TotalWeight>\n      <Carrier>\n        <CarrierName>Bony Transportation Inc</CarrierName>\n        <CarrierCode>BNYT</CarrierCode>\n        <CarrierSCAC>BNYT</CarrierSCAC>\n        <CarrierTracking />\n      </Carrier>\n      <TransportMode>COLLECT</TransportMode>\n      <TransportModeCode>C</TransportModeCode>\n      <Equipment>7903290</Equipment>\n    </Transport>\n    <Package>\n      <PackageInfo>\n        <MasterPackageID>_</MasterPackageID>\n        <PackageQuantity>324</PackageQuantity>\n        <GrossWeight>2900</GrossWeight>\n        <NetWeight>3000</NetWeight>\n        <TotalShipQuantity>3888</TotalShipQuantity>\n        <SectionNumber>1</SectionNumber>\n        <ModelYear>6</ModelYear>\n      </PackageInfo>\n      <Items>\n        <Item>\n          <PackagingType>SC241510</PackagingType>\n          <PackageCount>12</PackageCount>\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\n          <PartNumber>12749978</PartNumber>\n          <CustomerPart>000049672</CustomerPart>\n          <DeliveredQuantity>3888</DeliveredQuantity>\n          <Unit>C62</Unit>\n          <Cumulative>115668</Cumulative>\n          <SinglePackages>\n            <SinglePackage>\n              <SinglePackageID>_</SinglePackageID>\n            </SinglePackage>\n          </SinglePackages>\n        </Item>\n      </Items>\n    </Package>\n  </Shipment>\n</ASN>",
+    "normalized_phrase": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <asn exportdate=\"2026-04-01 13:46:22\" messagecount=\"1\"> <header> <messagenumber>1</messagenumber> <documentnumber>ng0000993</documentnumber> <messagetype>9</messagetype> <creationdate>2026-04-01t00:00:00</creationdate> <supplier> <suppliercode>144880537</suppliercode> <suppliername>cwh inc</suppliername> </supplier> <customer> <customercode>23007</customercode> <customername>gm dm silao engine</customername> </customer> </header> <shipment> <deliverydate>2026-04-01</deliverydate> <partner>gm dm silao engine</partner> <location>seo-a01</location> <referencenumber>4d1r000f</referencenumber> <transport> <transporttype>12</transporttype> <totalweight>2900</totalweight> <carrier> <carriername>bony transportation inc</carriername> <carriercode>bnyt</carriercode> <carrierscac>bnyt</carrierscac> <carriertracking /> </carrier> <transportmode>collect</transportmode> <transportmodecode>c</transportmodecode> <equipment>7903290</equipment> </transport> <package> <packageinfo> <masterpackageid>_</masterpackageid> <packagequantity>324</packagequantity> <grossweight>2900</grossweight> <netweight>3000</netweight> <totalshipquantity>3888</totalshipquantity> <sectionnumber>1</sectionnumber> <modelyear>6</modelyear> </packageinfo> <items> <item> <packagingtype>sc241510</packagingtype> <packagecount>12</packagecount> <purchaseordernumber>4d1r000f</purchaseordernumber> <partnumber>12749978</partnumber> <customerpart>000049672</customerpart> <deliveredquantity>3888</deliveredquantity> <unit>c62</unit> <cumulative>115668</cumulative> <singlepackages> <singlepackage> <singlepackageid>_</singlepackageid> </singlepackage> </singlepackages> </item> </items> </package> </shipment> </asn> asn palette_by_commande details count",
+    "language": "fr",
+    "resolved_intent": {
+      "entity": "label",
+      "action": "details",
+      "table": "Label",
+      "filters": [
+        {
+          "column": "PartNumber",
+          "operator": "=",
+          "value": "144880537"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true,
+    "repaired_at": "2026-07-11T14:52:05.556756+00:00"
+  },
+  {
+    "id": "7545a68a-d739-4e91-9ed5-9e30a251d18b",
+    "created_at": "2026-07-11T14:00:07.326421+00:00",
+    "created_by_chat_id": "reg-ng-pal",
+    "source": "clarification",
+    "original_phrase": "donne moi NG0000995",
+    "normalized_phrase": "donne moi ng0000995",
+    "language": "fr",
+    "resolved_intent": {
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "filters": [
+        {
+          "column": "NumeroCommande",
+          "operator": "=",
+          "value": "NG0000995"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 3,
+    "last_used_at": "2026-07-12T01:27:51.775466+00:00",
+    "confidence": 0.95,
+    "approved": true
+  },
+  {
+    "id": "cd4d9221-039b-4667-aa0a-575f3f69f872",
+    "created_at": "2026-07-11T14:00:07.470836+00:00",
+    "created_by_chat_id": "reg-ng-asn",
+    "source": "clarification",
+    "original_phrase": "donne moi NG0000995",
+    "normalized_phrase": "donne moi ng0000995",
+    "language": "fr",
+    "resolved_intent": {
+      "entity": "asn",
+      "action": "details",
+      "table": "ASN_History",
+      "filters": [
+        {
+          "column": "DocumentNumber",
+          "operator": "contains",
+          "value": "NG0000995"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true
+  },
+  {
+    "id": "4b525930-f9a7-42d0-82d0-5cd58b3c84fd",
+    "created_at": "2026-07-11T19:23:32.636058+00:00",
+    "created_by_chat_id": "1941398791",
+    "source": "clarification",
+    "original_phrase": "n7eb na3ref chnowa fi commande NG0000282",
+    "normalized_phrase": "n7eb na3ref quoi fi commande ng0000282 palette_by_commande",
+    "language": "derja",
+    "resolved_intent": {
+      "entity": "palette",
+      "action": "details",
+      "table": "Palettes",
+      "filters": [
+        {
+          "column": "NumeroCommande",
+          "operator": "=",
+          "value": "NG0000282"
+        }
+      ],
+      "limit": 5,
+      "detail_level": "summary",
+      "include_all_fields": false
+    },
+    "usage_count": 0,
+    "last_used_at": null,
+    "confidence": 0.95,
+    "approved": true
+  }
+]

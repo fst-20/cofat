@@ -1,0 +1,2559 @@
+{
+  "ok": true,
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "average_response_seconds": 10.365157159999944,
+  "results": [
+    {
+      "name": "palette_typo",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "DONNER DES INFORMATION SUR LA NUMERO DE PALLTTE260100001",
+          "message_normalized": "DONNER DES INFORMATION SUR LA NUMERO DE PALLTTE 260100001",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes",
+            "Label",
+            "historique_trensfert",
+            "historique_trensfert_archive_20260324_125244",
+            "ASN_History",
+            "Roles"
+          ],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "action": "single",
+            "select": [],
+            "filters": [
+              {
+                "column": "NumeroPalette",
+                "operator": "=",
+                "value": "260100001",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 1,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "single",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "NumeroPalette"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "260100001",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "single",
+            "limit": 1,
+            "page_size": 1,
+            "pagination": false,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "NumeroPalette"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([NumeroPalette] AS NVARCHAR(4000)))) = ?",
+          "count_params": [
+            "260100001"
+          ],
+          "data_sql": "SELECT TOP (1) [Id], [NumeroPalette], [NumeroLot], [NumeroCommande], [Article], [DescriptionArticle], [CartonsScannes], [TotalCartons], [PoidsTotal], [QuantiteTotale], [LigneCommande], [Status1], [Status2], [Status3], [Statut], [DateCreation], [DateModification], [DateScan], [TypePalette], [CodeCostumer], [LigneArticle] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([NumeroPalette] AS NVARCHAR(4000)))) = ?",
+          "data_params": [
+            "260100001"
+          ],
+          "real_count": 18,
+          "results": [
+            {
+              "Id": 1,
+              "NumeroPalette": "260100001",
+              "NumeroLot": "601000960",
+              "NumeroCommande": "NG0000266",
+              "Article": "         000049543A",
+              "DescriptionArticle": "12722039",
+              "CartonsScannes": 1,
+              "TotalCartons": 18,
+              "PoidsTotal": 3,
+              "QuantiteTotale": 70,
+              "LigneCommande": "T-1",
+              "Status1": "CWMS",
+              "Status2": "0",
+              "Status3": "0",
+              "Statut": "Terminé",
+              "DateCreation": "2026-01-29 18:17:30",
+              "DateModification": "2026-01-29 18:17:30",
+              "DateScan": "2026-01-29 18:18:00",
+              "TypePalette": "SN ",
+              "CodeCostumer": "51160",
+              "LigneArticle": "4"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 1 résultat.\n\n📦 Palettes trouvées\n\n1. Palette : 260100001\n   Articles : 000049543A\n   Description : 12722039\n   Lot : 601000960\n   Commande : NG0000266\n   Quantité : 70\n   Cartons : 1 / 18\n   Poids : 3\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 51160\n   Ligne article : 4\n   Date création : 2026-01-29 18:17:30\n   Date modification : 2026-01-29 18:17:30\n   Date scan : 2026-01-29 18:18:00\n\nSource : dbo.Palettes",
+          "elapsed_seconds": 13.667582499911077,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "palette_qty_gt",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Donne les palettes dont QuantiteTotale est supérieure à 70",
+          "message_normalized": "Donne les palettes dont QuantiteTotale est supérieure à 70",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Palettes": [
+              "QuantiteTotale"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "QuantiteTotale",
+                "operator": ">",
+                "value": 70,
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "QuantiteTotale"
+                },
+                "operator": ">",
+                "right": {
+                  "type": "value",
+                  "value": 70,
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "QuantiteTotale"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Palettes] WHERE CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) END > ?",
+          "count_params": [
+            70
+          ],
+          "data_sql": "SELECT TOP (5) [Id], [NumeroPalette], [NumeroLot], [NumeroCommande], [Article], [DescriptionArticle], [CartonsScannes], [TotalCartons], [PoidsTotal], [QuantiteTotale], [LigneCommande], [Status1], [Status2], [Status3], [Statut], [DateCreation], [DateModification], [DateScan], [TypePalette], [CodeCostumer], [LigneArticle] FROM [CWMS_MP].[dbo].[Palettes] WHERE CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) END > ?",
+          "data_params": [
+            70
+          ],
+          "real_count": 149,
+          "results": [
+            {
+              "Id": 712,
+              "NumeroPalette": "260200064",
+              "NumeroLot": "260200064",
+              "NumeroCommande": "NG0000294",
+              "Article": "         000049537",
+              "DescriptionArticle": "86784908",
+              "CartonsScannes": 0,
+              "TotalCartons": 75,
+              "PoidsTotal": 14,
+              "QuantiteTotale": 975,
+              "LigneCommande": "1",
+              "Status1": "undefined",
+              "Status2": "undefined",
+              "Status3": "undefined",
+              "Statut": "En cours",
+              "DateCreation": "2026-02-02 18:37:32",
+              "DateModification": "2026-02-02 18:37:32",
+              "DateScan": "2026-02-02 18:38:01",
+              "TypePalette": "CWMS",
+              "CodeCostumer": "22010",
+              "LigneArticle": "1"
+            },
+            {
+              "Id": 4481,
+              "NumeroPalette": "260201431",
+              "NumeroLot": "602062172",
+              "NumeroCommande": "NG0000494",
+              "Article": "         000049239",
+              "DescriptionArticle": "68280372AB",
+              "CartonsScannes": 1,
+              "TotalCartons": 1,
+              "PoidsTotal": 1,
+              "QuantiteTotale": 300,
+              "LigneCommande": "T-1",
+              "Status1": "CWMS",
+              "Status2": "0",
+              "Status3": "0",
+              "Statut": "Terminé",
+              "DateCreation": "2026-02-24 12:15:31",
+              "DateModification": "2026-02-24 12:15:31",
+              "DateScan": "2026-02-24 12:16:07",
+              "TypePalette": "SN ",
+              "CodeCostumer": "1261",
+              "LigneArticle": "2"
+            },
+            {
+              "Id": 4482,
+              "NumeroPalette": "260201432",
+              "NumeroLot": "602062171",
+              "NumeroCommande": "NG0000494",
+              "Article": "         000049125B",
+              "DescriptionArticle": "68266871AB",
+              "CartonsScannes": 1,
+              "TotalCartons": 1,
+              "PoidsTotal": 1,
+              "QuantiteTotale": 80,
+              "LigneCommande": "T-1",
+              "Status1": "CWMS",
+              "Status2": "0",
+              "Status3": "0",
+              "Statut": "Terminé",
+              "DateCreation": "2026-02-24 12:20:44",
+              "DateModification": "2026-02-24 12:20:44",
+              "DateScan": "2026-02-24 12:21:20",
+              "TypePalette": "SN ",
+              "CodeCostumer": "1261",
+              "LigneArticle": "1"
+            },
+            {
+              "Id": 4483,
+              "NumeroPalette": "260201433",
+              "NumeroLot": "602062170",
+              "NumeroCommande": "NG0000494",
+              "Article": "         000049125B",
+              "DescriptionArticle": "68266871AB",
+              "CartonsScannes": 1,
+              "TotalCartons": 1,
+              "PoidsTotal": 1,
+              "QuantiteTotale": 80,
+              "LigneCommande": "T-2",
+              "Status1": "CWMS",
+              "Status2": "0",
+              "Status3": "0",
+              "Statut": "Terminé",
+              "DateCreation": "2026-02-24 12:21:07",
+              "DateModification": "2026-02-24 12:21:07",
+              "DateScan": "2026-02-24 12:21:42",
+              "TypePalette": "SN ",
+              "CodeCostumer": "1261",
+              "LigneArticle": "1"
+            },
+            {
+              "Id": 5826,
+              "NumeroPalette": "260300111",
+              "NumeroLot": "603001613",
+              "NumeroCommande": "NG0000590",
+              "Article": "         000049126B",
+              "DescriptionArticle": "68280369AB",
+              "CartonsScannes": 1,
+              "TotalCartons": 1,
+              "PoidsTotal": 1,
+              "QuantiteTotale": 80,
+              "LigneCommande": "T-1",
+              "Status1": "CWMS",
+              "Status2": "0",
+              "Status3": "0",
+              "Statut": "Terminé",
+              "DateCreation": "2026-03-02 14:01:57",
+              "DateModification": "2026-03-02 14:01:57",
+              "DateScan": "2026-03-02 14:02:21",
+              "TypePalette": "SN ",
+              "CodeCostumer": "1261",
+              "LigneArticle": "2"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 149 palettes.\nVoici les 1 à 5.\n\n📦 Palettes trouvées\n\n1. Palette : 260200064\n   Articles : 000049537\n   Description : 86784908\n   Lot : 260200064\n   Commande : NG0000294\n   Quantité : 975\n   Cartons : 0 / 75\n   Poids : 14\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 22010\n   Ligne article : 1\n   Date création : 2026-02-02 18:37:32\n   Date modification : 2026-02-02 18:37:32\n   Date scan : 2026-02-02 18:38:01\n\n2. Palette : 260201431\n   Articles : 000049239\n   Description : 68280372AB\n   Lot : 602062172\n   Commande : NG0000494\n   Quantité : 300\n   Cartons : 1 / 1\n   Poids : 1\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 1261\n   Ligne article : 2\n   Date création : 2026-02-24 12:15:31\n   Date modification : 2026-02-24 12:15:31\n   Date scan : 2026-02-24 12:16:07\n\n3. Palette : 260201432\n   Articles : 000049125B\n   Description : 68266871AB\n   Lot : 602062171\n   Commande : NG0000494\n   Quantité : 80\n   Cartons : 1 / 1\n   Poids : 1\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 1261\n   Ligne article : 1\n   Date création : 2026-02-24 12:20:44\n   Date modification : 2026-02-24 12:20:44\n   Date scan : 2026-02-24 12:21:20\n\n4. Palette : 260201433\n   Articles : 000049125B\n   Description : 68266871AB\n   Lot : 602062170\n   Commande : NG0000494\n   Quantité : 80\n   Cartons : 1 / 1\n   Poids : 1\n   Ligne : T-2\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 1261\n   Ligne article : 1\n   Date création : 2026-02-24 12:21:07\n   Date modification : 2026-02-24 12:21:07\n   Date scan : 2026-02-24 12:21:42\n\n5. Palette : 260300111\n   Articles : 000049126B\n   Description : 68280369AB\n   Lot : 603001613\n   Commande : NG0000590\n   Quantité : 80\n   Cartons : 1 / 1\n   Poids : 1\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 1261\n   Ligne article : 2\n   Date création : 2026-03-02 14:01:57\n   Date modification : 2026-03-02 14:01:57\n   Date scan : 2026-03-02 14:02:21\n\nSource : dbo.Palettes",
+          "elapsed_seconds": 6.300877500092611,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "last_3_date",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Donne les 3 dernières palettes créées le 2 juillet 2026",
+          "message_normalized": "Donne les 3 dernières palettes créées le 2 juillet 2026",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes"
+          ],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "action": "list",
+            "select": [],
+            "filters": [],
+            "date_filters": [
+              {
+                "column": "DateCreation",
+                "start": "2026-07-02T00:00:00",
+                "end": "2026-07-03T00:00:00"
+              }
+            ],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [
+              {
+                "column": "DateCreation",
+                "direction": "DESC"
+              }
+            ],
+            "limit": 3,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 1.0
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "select": [],
+            "filters": [],
+            "time_filters": [
+              {
+                "column": "DateCreation",
+                "start": "2026-07-02 00:00:00",
+                "end": "2026-07-03 00:00:00",
+                "inclusive_start": true,
+                "inclusive_end": false,
+                "raw_expression": "date_filter"
+              }
+            ],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [
+              {
+                "column": "DateCreation",
+                "direction": "DESC"
+              }
+            ],
+            "cardinality": "multiple",
+            "limit": 3,
+            "page_size": 3,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 1.0,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "DateCreation"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateCreation] >= CONVERT(datetime2(7), ?) AND [DateCreation] < CONVERT(datetime2(7), ?)",
+          "count_params": [
+            "2026-07-02 00:00:00",
+            "2026-07-03 00:00:00"
+          ],
+          "data_sql": "SELECT TOP (3) [Id], [NumeroPalette], [NumeroLot], [NumeroCommande], [Article], [DescriptionArticle], [CartonsScannes], [TotalCartons], [PoidsTotal], [QuantiteTotale], [LigneCommande], [Status1], [Status2], [Status3], [Statut], [DateCreation], [DateModification], [DateScan], [TypePalette], [CodeCostumer], [LigneArticle] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateCreation] >= CONVERT(datetime2(7), ?) AND [DateCreation] < CONVERT(datetime2(7), ?) ORDER BY [DateCreation] DESC",
+          "data_params": [
+            "2026-07-02 00:00:00",
+            "2026-07-03 00:00:00"
+          ],
+          "real_count": 98,
+          "results": [
+            {
+              "Id": 30414,
+              "NumeroPalette": "260700121",
+              "NumeroLot": "260700121",
+              "NumeroCommande": "NG0002088",
+              "Article": "         000049331E",
+              "DescriptionArticle": "12692005",
+              "CartonsScannes": 0,
+              "TotalCartons": 6,
+              "PoidsTotal": 4,
+              "QuantiteTotale": 42,
+              "LigneCommande": "1",
+              "Status1": "undefined",
+              "Status2": "undefined",
+              "Status3": "undefined",
+              "Statut": "En cours",
+              "DateCreation": "2026-07-02 12:15:42",
+              "DateModification": "2026-07-02 12:15:42",
+              "DateScan": "2026-07-02 12:15:42",
+              "TypePalette": "CWMS",
+              "CodeCostumer": "51160",
+              "LigneArticle": "1"
+            },
+            {
+              "Id": 30413,
+              "NumeroPalette": "260700120",
+              "NumeroLot": "260700120",
+              "NumeroCommande": "NG0002088",
+              "Article": "         000049331E",
+              "DescriptionArticle": "12692005",
+              "CartonsScannes": 0,
+              "TotalCartons": 6,
+              "PoidsTotal": 4,
+              "QuantiteTotale": 42,
+              "LigneCommande": "1",
+              "Status1": "undefined",
+              "Status2": "undefined",
+              "Status3": "undefined",
+              "Statut": "En cours",
+              "DateCreation": "2026-07-02 12:15:40",
+              "DateModification": "2026-07-02 12:15:40",
+              "DateScan": "2026-07-02 12:15:40",
+              "TypePalette": "CWMS",
+              "CodeCostumer": "51160",
+              "LigneArticle": "1"
+            },
+            {
+              "Id": 30412,
+              "NumeroPalette": "260700119",
+              "NumeroLot": "260700119",
+              "NumeroCommande": "NG0002088",
+              "Article": "         000049331E",
+              "DescriptionArticle": "12692005",
+              "CartonsScannes": 0,
+              "TotalCartons": 6,
+              "PoidsTotal": 4,
+              "QuantiteTotale": 42,
+              "LigneCommande": "1",
+              "Status1": "undefined",
+              "Status2": "undefined",
+              "Status3": "undefined",
+              "Statut": "En cours",
+              "DateCreation": "2026-07-02 12:15:40",
+              "DateModification": "2026-07-02 12:15:40",
+              "DateScan": "2026-07-02 12:15:40",
+              "TypePalette": "CWMS",
+              "CodeCostumer": "51160",
+              "LigneArticle": "1"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 98 palettes.\nVoici les 1 à 3.\nDate utilisée : 2026-07-02 00:00:00\n\n📦 Palettes trouvées\n\n1. Palette : 260700121\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260700121\n   Commande : NG0002088\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 4\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51160\n   Ligne article : 1\n   Date création : 2026-07-02 12:15:42\n   Date modification : 2026-07-02 12:15:42\n   Date scan : 2026-07-02 12:15:42\n\n2. Palette : 260700120\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260700120\n   Commande : NG0002088\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 4\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51160\n   Ligne article : 1\n   Date création : 2026-07-02 12:15:40\n   Date modification : 2026-07-02 12:15:40\n   Date scan : 2026-07-02 12:15:40\n\n3. Palette : 260700119\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260700119\n   Commande : NG0002088\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 4\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51160\n   Ligne article : 1\n   Date création : 2026-07-02 12:15:40\n   Date modification : 2026-07-02 12:15:40\n   Date scan : 2026-07-02 12:15:40\n\nSource : dbo.Palettes",
+          "elapsed_seconds": 12.85308300005272,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "select_fields_client",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Donne uniquement NumeroPalette, NumeroCommande et QuantiteTotale des palettes du client 1020",
+          "message_normalized": "Donne uniquement NumeroPalette, NumeroCommande et QuantiteTotale des palettes du client 1020",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Palettes": [
+              "NumeroPalette",
+              "NumeroCommande",
+              "QuantiteTotale"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "action": "list",
+            "select": [
+              "NumeroPalette",
+              "NumeroCommande",
+              "QuantiteTotale"
+            ],
+            "filters": [
+              {
+                "column": "CodeCostumer",
+                "operator": "=",
+                "value": "1020",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "select": [
+              "NumeroPalette",
+              "NumeroCommande",
+              "QuantiteTotale"
+            ],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CodeCostumer"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "1020",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CodeCostumer"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([CodeCostumer] AS NVARCHAR(4000)))) = ?",
+          "count_params": [
+            "1020"
+          ],
+          "data_sql": "SELECT TOP (5) [NumeroPalette], [NumeroCommande], [QuantiteTotale], [CodeCostumer] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([CodeCostumer] AS NVARCHAR(4000)))) = ? ORDER BY [NumeroPalette]",
+          "data_params": [
+            "1020"
+          ],
+          "real_count": 11849,
+          "results": [
+            {
+              "NumeroPalette": "260100003",
+              "NumeroCommande": "NG0000287",
+              "QuantiteTotale": 60,
+              "CodeCostumer": "1020"
+            },
+            {
+              "NumeroPalette": "260100003",
+              "NumeroCommande": "NG0000287",
+              "QuantiteTotale": 60,
+              "CodeCostumer": "1020"
+            },
+            {
+              "NumeroPalette": "260100003",
+              "NumeroCommande": "NG0000287",
+              "QuantiteTotale": 60,
+              "CodeCostumer": "1020"
+            },
+            {
+              "NumeroPalette": "260100003",
+              "NumeroCommande": "NG0000287",
+              "QuantiteTotale": 60,
+              "CodeCostumer": "1020"
+            },
+            {
+              "NumeroPalette": "260100003",
+              "NumeroCommande": "NG0000287",
+              "QuantiteTotale": 60,
+              "CodeCostumer": "1020"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 11849 palettes.\nVoici les 1 à 5.\n\n1.\n- NumeroPalette : 260100003\n- NumeroCommande : NG0000287\n- QuantiteTotale : 60\n\n2.\n- NumeroPalette : 260100003\n- NumeroCommande : NG0000287\n- QuantiteTotale : 60\n\n3.\n- NumeroPalette : 260100003\n- NumeroCommande : NG0000287\n- QuantiteTotale : 60\n\n4.\n- NumeroPalette : 260100003\n- NumeroCommande : NG0000287\n- QuantiteTotale : 60\n\n5.\n- NumeroPalette : 260100003\n- NumeroCommande : NG0000287\n- QuantiteTotale : 60\n\nSource : dbo.Palettes",
+          "elapsed_seconds": 6.069942000089213,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "derja_avg_label",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "9adech moyenne QuantityValue mta3 les labels ili StorageLocation tebda b X ?",
+          "message_normalized": "9adech moyenne QuantityValue mta3 les labels ili StorageLocation tebda b X ?",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Label",
+            "ASN_History"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Label": [
+              "Quantity",
+              "QuantityValue",
+              "StorageLocation"
+            ],
+            "ASN_History": [
+              "Location"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "derja",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Label",
+            "entity": "label",
+            "action": "avg",
+            "select": [],
+            "filters": [
+              {
+                "column": "StorageLocation",
+                "operator": "starts_with",
+                "value": "X",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": "QuantityValue",
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "derja",
+            "action": "avg",
+            "database": "CWMS_MP",
+            "table": "Label",
+            "entity": "label",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "StorageLocation"
+                },
+                "operator": "starts_with",
+                "right": {
+                  "type": "value",
+                  "value": "X",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [
+              {
+                "function": "AVG",
+                "column": "QuantityValue",
+                "alias": "avg_QuantityValue"
+              }
+            ],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "StorageLocation"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([StorageLocation] AS NVARCHAR(4000)) LIKE ?",
+          "count_params": [
+            "X%"
+          ],
+          "data_sql": "SELECT AVG(CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST([QuantityValue] AS NVARCHAR(4000)))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST([QuantityValue] AS NVARCHAR(4000)))), '')) END) AS [avg_QuantityValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([StorageLocation] AS NVARCHAR(4000)) LIKE ?",
+          "data_params": [
+            "X%"
+          ],
+          "real_count": 15596,
+          "results": [
+            {
+              "avg_QuantityValue": 15.9588355988
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 15596 enregistrements correspondant aux filtres.\nMoyenne QuantityValue : 15.9588355988\navg_QuantityValue : 15.9588355988",
+          "elapsed_seconds": 6.434134599985555,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "sum_sav_client",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Quelle est la quantité totale des palettes SAV du client 1020 ?",
+          "message_normalized": "Quelle est la quantité totale des palettes SAV du client 1020 ?",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Palettes": [
+              "QuantiteTotale"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "action": "sum",
+            "select": [],
+            "filters": [
+              {
+                "column": "LigneCommande",
+                "operator": "starts_with",
+                "value": "T-",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": "QuantiteTotale",
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": true,
+            "clarification_question": "Quelle colonne représente le client 1020 ? Je ne vois pas de colonne client dans la table Palettes.",
+            "confidence": 0.4
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "sum",
+            "database": "CWMS_MP",
+            "table": "Palettes",
+            "entity": "palette",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "LigneCommande"
+                },
+                "operator": "starts_with",
+                "right": {
+                  "type": "value",
+                  "value": "T-",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CodeCostumer"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "1020",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [
+              {
+                "function": "SUM",
+                "column": "QuantiteTotale",
+                "alias": "sum_QuantiteTotale"
+              }
+            ],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CodeCostumer",
+              "LigneCommande"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([LigneCommande] AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([CodeCostumer] AS NVARCHAR(4000)))) = ?",
+          "count_params": [
+            "T-%",
+            "1020"
+          ],
+          "data_sql": "SELECT SUM(CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST([QuantiteTotale] AS NVARCHAR(4000)))), '')) END) AS [sum_QuantiteTotale] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([LigneCommande] AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([CodeCostumer] AS NVARCHAR(4000)))) = ?",
+          "data_params": [
+            "T-%",
+            "1020"
+          ],
+          "real_count": 11849,
+          "results": [
+            {
+              "sum_QuantiteTotale": 245607
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 11849 enregistrements correspondant aux filtres.\nQuantité totale : 245607\nsum_QuantiteTotale : 245607",
+          "elapsed_seconds": 47.21205089997966,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "asn_xml_filters",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Donne les ASN dont CarrierName contient Transportation et DeliveredQuantity dépasse 500",
+          "message_normalized": "Donne les ASN dont CarrierName contient Transportation et DeliveredQuantity dépasse 500",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "ASN_History",
+            "Label"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Label": [
+              "Quantity"
+            ],
+            "ASN_History": [
+              "CarrierName",
+              "DeliveredQuantity"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "CarrierName",
+                "operator": "contains",
+                "value": "Transportation",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "DeliveredQuantity",
+                "operator": ">",
+                "value": "500",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CarrierName"
+                },
+                "operator": "contains",
+                "right": {
+                  "type": "value",
+                  "value": "Transportation",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "DeliveredQuantity"
+                },
+                "operator": ">",
+                "right": {
+                  "type": "value",
+                  "value": "500",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CarrierName",
+              "DeliveredQuantity"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CarrierName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ?",
+          "count_params": [
+            "%Transportation%",
+            "500"
+          ],
+          "data_sql": "SELECT TOP (5) [Id], [FileName], [DocumentNumber], [Status], [UserName], [CreatedAt], [FileSize], [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CarrierName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ?",
+          "data_params": [
+            "%Transportation%",
+            "500"
+          ],
+          "real_count": 15,
+          "results": [
+            {
+              "Id": 5,
+              "FileName": "ASN GM SILAO NG0000993.xml",
+              "DocumentNumber": "NG0000993",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 13:46:34",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000993</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2900</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>7903290</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>324</PackageQuantity>\r\n        <GrossWeight>2900</GrossWeight>\r\n        <NetWeight>3000</NetWeight>\r\n        <TotalShipQuantity>3888</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>12</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\r\n          <PartNumber>12749978</PartNumber>\r\n          <CustomerPart>000049672</CustomerPart>\r\n          <DeliveredQuantity>3888</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>115668</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R000F",
+              "TotalWeight": "2900",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "7903290",
+              "PackageQuantity": "324",
+              "TotalShipQuantity": "3888",
+              "PurchaseOrderNumber": "4D1R000F",
+              "PartNumber": "12749978",
+              "CustomerPart": "000049672",
+              "DeliveredQuantity": "3888"
+            },
+            {
+              "Id": 18,
+              "FileName": "ASN GM FIN.xlsx994.xml",
+              "DocumentNumber": "NG0000994",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-01 14:52:58",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:52:45\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000994</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>14024</CustomerCode>\r\n      <CustomerName>4024-ST. CATHERINES</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>4024-ST. CATHERINES</Partner>\r\n    <Location>7</Location>\r\n    <ReferenceNumber>4D1N0006</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2870</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>King Air Transportation Inc</CarrierName>\r\n        <CarrierCode>KARN</CarrierCode>\r\n        <CarrierSCAC>KARN</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>34A8F13</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>MAC34917</MasterPackageID>\r\n        <PackageQuantity>0</PackageQuantity>\r\n        <GrossWeight>2870</GrossWeight>\r\n        <NetWeight>2800</NetWeight>\r\n        <TotalShipQuantity>1764</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC34917</PackagingType>\r\n          <PackageCount>0</PackageCount>\r\n          <PurchaseOrderNumber>4D1N0006</PurchaseOrderNumber>\r\n          <PartNumber>12692005</PartNumber>\r\n          <CustomerPart>000049331E</CustomerPart>\r\n          <DeliveredQuantity>1764</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>132552</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "14024",
+              "CustomerName": "4024-ST. CATHERINES",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "4024-ST. CATHERINES",
+              "Location": "7",
+              "ReferenceNumber": "4D1N0006",
+              "TotalWeight": "2870",
+              "CarrierName": "King Air Transportation Inc",
+              "CarrierSCAC": "KARN",
+              "TransportMode": "COLLECT",
+              "Equipment": "34A8F13",
+              "PackageQuantity": "0",
+              "TotalShipQuantity": "1764",
+              "PurchaseOrderNumber": "4D1N0006",
+              "PartNumber": "12692005",
+              "CustomerPart": "000049331E",
+              "DeliveredQuantity": "1764"
+            },
+            {
+              "Id": 25,
+              "FileName": "ASN GM FIN.xlsx1025.xml",
+              "DocumentNumber": "NG0001025",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-02 14:06:58",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-02 14:06:50\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0001025</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-02T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51609</CustomerCode>\r\n      <CustomerName>51609-GMPT SPRING HILL</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-02</DeliveryDate>\r\n    <Partner>51609-GMPT SPRING HILL</Partner>\r\n    <Location>480</Location>\r\n    <ReferenceNumber>4D1N0026</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2460</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>70402</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>MAC34917</MasterPackageID>\r\n        <PackageQuantity>0</PackageQuantity>\r\n        <GrossWeight>2460</GrossWeight>\r\n        <NetWeight>2400</NetWeight>\r\n        <TotalShipQuantity>1512</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC34917</PackagingType>\r\n          <PackageCount>0</PackageCount>\r\n          <PurchaseOrderNumber>4D1N0026</PurchaseOrderNumber>\r\n          <PartNumber>12692005</PartNumber>\r\n          <CustomerPart>000049331E</CustomerPart>\r\n          <DeliveredQuantity>1512</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>103824</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51609",
+              "CustomerName": "51609-GMPT SPRING HILL",
+              "DeliveryDate": "2026-04-02",
+              "Partner": "51609-GMPT SPRING HILL",
+              "Location": "480",
+              "ReferenceNumber": "4D1N0026",
+              "TotalWeight": "2460",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "70402",
+              "PackageQuantity": "0",
+              "TotalShipQuantity": "1512",
+              "PurchaseOrderNumber": "4D1N0026",
+              "PartNumber": "12692005",
+              "CustomerPart": "000049331E",
+              "DeliveredQuantity": "1512"
+            },
+            {
+              "Id": 40,
+              "FileName": "ASN GM FIN.xlsx1039.xml",
+              "DocumentNumber": "NG0001039",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-07 14:22:12",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-07 14:22:05\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0001039</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-07T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51160</CustomerCode>\r\n      <CustomerName>51160 - GMPT TONAWANDA</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-07</DeliveryDate>\r\n    <Partner>51160 - GMPT TONAWANDA</Partner>\r\n    <Location>P1S16</Location>\r\n    <ReferenceNumber>4D1N0006</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>1640</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>10428</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>MAC34917</MasterPackageID>\r\n        <PackageQuantity>0</PackageQuantity>\r\n        <GrossWeight>1640</GrossWeight>\r\n        <NetWeight>1600</NetWeight>\r\n        <TotalShipQuantity>1008</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC34917</PackagingType>\r\n          <PackageCount>0</PackageCount>\r\n          <PurchaseOrderNumber>4D1N0006</PurchaseOrderNumber>\r\n          <PartNumber>12692005</PartNumber>\r\n          <CustomerPart>000049331E</CustomerPart>\r\n          <DeliveredQuantity>1008</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>49644</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51160",
+              "CustomerName": "51160 - GMPT TONAWANDA",
+              "DeliveryDate": "2026-04-07",
+              "Partner": "51160 - GMPT TONAWANDA",
+              "Location": "P1S16",
+              "ReferenceNumber": "4D1N0006",
+              "TotalWeight": "1640",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "10428",
+              "PackageQuantity": "0",
+              "TotalShipQuantity": "1008",
+              "PurchaseOrderNumber": "4D1N0006",
+              "PartNumber": "12692005",
+              "CustomerPart": "000049331E",
+              "DeliveredQuantity": "1008"
+            },
+            {
+              "Id": 136,
+              "FileName": "ASN GM FIN.xlsx1178.xml",
+              "DocumentNumber": "NG0001178",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-16 15:43:38",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-16 15:43:30\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0001178</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-16T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51160</CustomerCode>\r\n      <CustomerName>51160 - GMPT TONAWANDA</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-16</DeliveryDate>\r\n    <Partner>51160 - GMPT TONAWANDA</Partner>\r\n    <Location>P1S16</Location>\r\n    <ReferenceNumber>1J4L0-06J</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>520</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>333</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>SC241505</MasterPackageID>\r\n        <PackageQuantity>0</PackageQuantity>\r\n        <GrossWeight>520</GrossWeight>\r\n        <NetWeight>500</NetWeight>\r\n        <TotalShipQuantity>2520</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241505</PackagingType>\r\n          <PackageCount>0</PackageCount>\r\n          <PurchaseOrderNumber>1J4L0-06J</PurchaseOrderNumber>\r\n          <PartNumber>12749627</PartNumber>\r\n          <CustomerPart>000049677</CustomerPart>\r\n          <DeliveredQuantity>2520</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>11340</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51160",
+              "CustomerName": "51160 - GMPT TONAWANDA",
+              "DeliveryDate": "2026-04-16",
+              "Partner": "51160 - GMPT TONAWANDA",
+              "Location": "P1S16",
+              "ReferenceNumber": "1J4L0-06J",
+              "TotalWeight": "520",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "333",
+              "PackageQuantity": "0",
+              "TotalShipQuantity": "2520",
+              "PurchaseOrderNumber": "1J4L0-06J",
+              "PartNumber": "12749627",
+              "CustomerPart": "000049677",
+              "DeliveredQuantity": "2520"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 15 ASN.\nVoici les 1 à 5.\n\n🚚 ASN / Livraison\n\n1. ID : 5\n   Document : NG0000993\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000993.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 13:46:34\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R000F\n   Transporteur : Bony Transportation Inc\n   Article : 12749978 / ClientPart : 000049672\n   Quantité livrée : 3888\n   Taille : (NULL dans SQL)\n\n2. ID : 18\n   Document : NG0000994\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx994.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-01 14:52:58\n   Client : 4024-ST. CATHERINES\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N0006\n   Transporteur : King Air Transportation Inc\n   Article : 12692005 / ClientPart : 000049331E\n   Quantité livrée : 1764\n   Taille : (NULL dans SQL)\n\n3. ID : 25\n   Document : NG0001025\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx1025.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-02 14:06:58\n   Client : 51609-GMPT SPRING HILL\n   Fournisseur : CWH inc\n   Livraison : 2026-04-02\n   Référence : 4D1N0026\n   Transporteur : Bony Transportation Inc\n   Article : 12692005 / ClientPart : 000049331E\n   Quantité livrée : 1512\n   Taille : (NULL dans SQL)\n\n4. ID : 40\n   Document : NG0001039\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx1039.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-07 14:22:12\n   Client : 51160 - GMPT TONAWANDA\n   Fournisseur : CWH inc\n   Livraison : 2026-04-07\n   Référence : 4D1N0006\n   Transporteur : Bony Transportation Inc\n   Article : 12692005 / ClientPart : 000049331E\n   Quantité livrée : 1008\n   Taille : (NULL dans SQL)\n\n5. ID : 136\n   Document : NG0001178\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx1178.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-16 15:43:38\n   Client : 51160 - GMPT TONAWANDA\n   Fournisseur : CWH inc\n   Livraison : 2026-04-16\n   Référence : 1J4L0-06J\n   Transporteur : Bony Transportation Inc\n   Article : 12749627 / ClientPart : 000049677\n   Quantité livrée : 2520\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+          "elapsed_seconds": 9.338408199953847,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "asn_context_chain",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Donne les ASN dont CustomerName contient GM",
+          "message_normalized": "Donne les ASN dont CustomerName contient GM",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "ASN_History"
+          ],
+          "columns_sent_to_big_pickle": {
+            "ASN_History": [
+              "CustomerName"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "CustomerName",
+                "operator": "contains",
+                "value": "GM",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 1.0
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CustomerName"
+                },
+                "operator": "contains",
+                "right": {
+                  "type": "value",
+                  "value": "GM",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 1.0,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CustomerName"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ?",
+          "count_params": [
+            "%GM%"
+          ],
+          "data_sql": "SELECT TOP (5) [Id], [FileName], [DocumentNumber], [Status], [UserName], [CreatedAt], [FileSize], [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ?",
+          "data_params": [
+            "%GM%"
+          ],
+          "real_count": 558,
+          "results": [
+            {
+              "Id": 5,
+              "FileName": "ASN GM SILAO NG0000993.xml",
+              "DocumentNumber": "NG0000993",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 13:46:34",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000993</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2900</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>7903290</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>324</PackageQuantity>\r\n        <GrossWeight>2900</GrossWeight>\r\n        <NetWeight>3000</NetWeight>\r\n        <TotalShipQuantity>3888</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>12</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\r\n          <PartNumber>12749978</PartNumber>\r\n          <CustomerPart>000049672</CustomerPart>\r\n          <DeliveredQuantity>3888</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>115668</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R000F",
+              "TotalWeight": "2900",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "7903290",
+              "PackageQuantity": "324",
+              "TotalShipQuantity": "3888",
+              "PurchaseOrderNumber": "4D1R000F",
+              "PartNumber": "12749978",
+              "CustomerPart": "000049672",
+              "DeliveredQuantity": "3888"
+            },
+            {
+              "Id": 6,
+              "FileName": "ASN GM FIN.xlsx984.xml",
+              "DocumentNumber": "NG0000984",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-01 13:57:33",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:57:05\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000984</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-03-31T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51609</CustomerCode>\r\n      <CustomerName>51609-GMPT SPRING HILL</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>51609-GMPT SPRING HILL</Partner>\r\n    <Location>480</Location>\r\n    <ReferenceNumber>4D1N000X</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>5150</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>ILG</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>MAC34915</MasterPackageID>\r\n        <PackageQuantity>210</PackageQuantity>\r\n        <GrossWeight>5150</GrossWeight>\r\n        <NetWeight>4960</NetWeight>\r\n        <TotalShipQuantity>3360</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC34915</PackagingType>\r\n          <PackageCount>16</PackageCount>\r\n          <PurchaseOrderNumber>4D1N000X</PurchaseOrderNumber>\r\n          <PartNumber>12728151</PartNumber>\r\n          <CustomerPart>000049567</CustomerPart>\r\n          <DeliveredQuantity>3360</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>95760</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51609",
+              "CustomerName": "51609-GMPT SPRING HILL",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "51609-GMPT SPRING HILL",
+              "Location": "480",
+              "ReferenceNumber": "4D1N000X",
+              "TotalWeight": "5150",
+              "CarrierName": "ILG",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "210",
+              "TotalShipQuantity": "3360",
+              "PurchaseOrderNumber": "4D1N000X",
+              "PartNumber": "12728151",
+              "CustomerPart": "000049567",
+              "DeliveredQuantity": "3360"
+            },
+            {
+              "Id": 7,
+              "FileName": "ASN GM FIN.xlsx985.xml",
+              "DocumentNumber": "NG0000985",
+              "Status": "Saved",
+              "UserName": "MSLAVINSKI",
+              "CreatedAt": "2026-04-01 13:58:10",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:58:01\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000985</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-03-31T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51160</CustomerCode>\r\n      <CustomerName>51160 - GMPT TONAWANDA</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>51160 - GMPT TONAWANDA</Partner>\r\n    <Location>P1R1G</Location>\r\n    <ReferenceNumber>4D1N000X</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>1280</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>ILG</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4385</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>MAC34915</MasterPackageID>\r\n        <PackageQuantity>210</PackageQuantity>\r\n        <GrossWeight>1280</GrossWeight>\r\n        <NetWeight>1240</NetWeight>\r\n        <TotalShipQuantity>840</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC34915</PackagingType>\r\n          <PackageCount>4</PackageCount>\r\n          <PurchaseOrderNumber>4D1N000X</PurchaseOrderNumber>\r\n          <PartNumber>12728151</PartNumber>\r\n          <CustomerPart>000049567</CustomerPart>\r\n          <DeliveredQuantity>840</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>47670</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51160",
+              "CustomerName": "51160 - GMPT TONAWANDA",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "51160 - GMPT TONAWANDA",
+              "Location": "P1R1G",
+              "ReferenceNumber": "4D1N000X",
+              "TotalWeight": "1280",
+              "CarrierName": "ILG",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4385",
+              "PackageQuantity": "210",
+              "TotalShipQuantity": "840",
+              "PurchaseOrderNumber": "4D1N000X",
+              "PartNumber": "12728151",
+              "CustomerPart": "000049567",
+              "DeliveredQuantity": "840"
+            },
+            {
+              "Id": 8,
+              "FileName": "ASN NG0000977 SH.xml",
+              "DocumentNumber": "NG0000977",
+              "Status": "Saved",
+              "UserName": "CBASURTO",
+              "CreatedAt": "2026-04-01 14:07:42",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:07:33\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000977</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51609</CustomerCode>\r\n      <CustomerName>51609-GMPT SPRING HILL</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>51609-GMPT SPRING HILL</Partner>\r\n    <Location>447</Location>\r\n    <ReferenceNumber>4D1N000W</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>760</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>72</PackageQuantity>\r\n        <GrossWeight>760</GrossWeight>\r\n        <NetWeight>600</NetWeight>\r\n        <TotalShipQuantity>288</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC37180</PackagingType>\r\n          <PackageCount>4</PackageCount>\r\n          <PurchaseOrderNumber>4D1N000W</PurchaseOrderNumber>\r\n          <PartNumber>12722045</PartNumber>\r\n          <CustomerPart>000049552A</CustomerPart>\r\n          <DeliveredQuantity>288</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>21240</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51609",
+              "CustomerName": "51609-GMPT SPRING HILL",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "51609-GMPT SPRING HILL",
+              "Location": "447",
+              "ReferenceNumber": "4D1N000W",
+              "TotalWeight": "760",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "72",
+              "TotalShipQuantity": "288",
+              "PurchaseOrderNumber": "4D1N000W",
+              "PartNumber": "12722045",
+              "CustomerPart": "000049552A",
+              "DeliveredQuantity": "288"
+            },
+            {
+              "Id": 9,
+              "FileName": "ASN NG0000978 SH.xml",
+              "DocumentNumber": "NG0000978",
+              "Status": "Saved",
+              "UserName": "CBASURTO",
+              "CreatedAt": "2026-04-01 14:08:04",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:07:57\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000978</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51609</CustomerCode>\r\n      <CustomerName>51609-GMPT SPRING HILL</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>51609-GMPT SPRING HILL</Partner>\r\n    <Location>447</Location>\r\n    <ReferenceNumber>4D1N000W</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>1140</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>72</PackageQuantity>\r\n        <GrossWeight>1140</GrossWeight>\r\n        <NetWeight>900</NetWeight>\r\n        <TotalShipQuantity>432</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC37180</PackagingType>\r\n          <PackageCount>6</PackageCount>\r\n          <PurchaseOrderNumber>4D1N000W</PurchaseOrderNumber>\r\n          <PartNumber>12722045</PartNumber>\r\n          <CustomerPart>000049552A</CustomerPart>\r\n          <DeliveredQuantity>432</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>21240</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51609",
+              "CustomerName": "51609-GMPT SPRING HILL",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "51609-GMPT SPRING HILL",
+              "Location": "447",
+              "ReferenceNumber": "4D1N000W",
+              "TotalWeight": "1140",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "72",
+              "TotalShipQuantity": "432",
+              "PurchaseOrderNumber": "4D1N000W",
+              "PartNumber": "12722045",
+              "CustomerPart": "000049552A",
+              "DeliveredQuantity": "432"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 558 ASN.\nVoici les 1 à 5.\n\n🚚 ASN / Livraison\n\n1. ID : 5\n   Document : NG0000993\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000993.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 13:46:34\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R000F\n   Transporteur : Bony Transportation Inc\n   Article : 12749978 / ClientPart : 000049672\n   Quantité livrée : 3888\n   Taille : (NULL dans SQL)\n\n2. ID : 6\n   Document : NG0000984\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx984.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-01 13:57:33\n   Client : 51609-GMPT SPRING HILL\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N000X\n   Transporteur : ILG\n   Article : 12728151 / ClientPart : 000049567\n   Quantité livrée : 3360\n   Taille : (NULL dans SQL)\n\n3. ID : 7\n   Document : NG0000985\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx985.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-01 13:58:10\n   Client : 51160 - GMPT TONAWANDA\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N000X\n   Transporteur : ILG\n   Article : 12728151 / ClientPart : 000049567\n   Quantité livrée : 840\n   Taille : (NULL dans SQL)\n\n4. ID : 8\n   Document : NG0000977\n   Status : Saved\n   Fichier : ASN NG0000977 SH.xml\n   Exporté par : CBASURTO\n   Date création : 2026-04-01 14:07:42\n   Client : 51609-GMPT SPRING HILL\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N000W\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 12722045 / ClientPart : 000049552A\n   Quantité livrée : 288\n   Taille : (NULL dans SQL)\n\n5. ID : 9\n   Document : NG0000978\n   Status : Saved\n   Fichier : ASN NG0000978 SH.xml\n   Exporté par : CBASURTO\n   Date création : 2026-04-01 14:08:04\n   Client : 51609-GMPT SPRING HILL\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N000W\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 12722045 / ClientPart : 000049552A\n   Quantité livrée : 432\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+          "elapsed_seconds": 7.989830099977553,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        },
+        {
+          "message_original": "Seulement ceux exportés par CSEDANO",
+          "message_normalized": "Seulement ceux exportés par CSEDANO",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "ASN_History"
+          ],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "CustomerName",
+                "operator": "contains",
+                "value": "GM",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "UserName",
+                "operator": "=",
+                "value": "CSEDANO",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": true,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CustomerName"
+                },
+                "operator": "contains",
+                "right": {
+                  "type": "value",
+                  "value": "GM",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "UserName"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "CSEDANO",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CustomerName",
+              "UserName"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ?",
+          "count_params": [
+            "%GM%",
+            "CSEDANO"
+          ],
+          "data_sql": "SELECT TOP (5) [Id], [FileName], [DocumentNumber], [Status], [UserName], [CreatedAt], [FileSize], [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ?",
+          "data_params": [
+            "%GM%",
+            "CSEDANO"
+          ],
+          "real_count": 277,
+          "results": [
+            {
+              "Id": 5,
+              "FileName": "ASN GM SILAO NG0000993.xml",
+              "DocumentNumber": "NG0000993",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 13:46:34",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000993</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2900</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>7903290</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>324</PackageQuantity>\r\n        <GrossWeight>2900</GrossWeight>\r\n        <NetWeight>3000</NetWeight>\r\n        <TotalShipQuantity>3888</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>12</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\r\n          <PartNumber>12749978</PartNumber>\r\n          <CustomerPart>000049672</CustomerPart>\r\n          <DeliveredQuantity>3888</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>115668</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R000F",
+              "TotalWeight": "2900",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "7903290",
+              "PackageQuantity": "324",
+              "TotalShipQuantity": "3888",
+              "PurchaseOrderNumber": "4D1R000F",
+              "PartNumber": "12749978",
+              "CustomerPart": "000049672",
+              "DeliveredQuantity": "3888"
+            },
+            {
+              "Id": 13,
+              "FileName": "ASN GM SILAO NG0000990.xml",
+              "DocumentNumber": "NG0000990",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:15:03",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:14:56\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000990</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>8STO1-4</Location>\r\n    <ReferenceNumber>4D1N001M</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>3835</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>CENTRAL TRANSPORT</CarrierName>\r\n        <CarrierCode>CTII</CarrierCode>\r\n        <CarrierSCAC>CTII</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>246049688</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>738</PackageQuantity>\r\n        <GrossWeight>11505</GrossWeight>\r\n        <NetWeight>11805</NetWeight>\r\n        <TotalShipQuantity>3474</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC11088</PackagingType>\r\n          <PackageCount>3</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001M</PurchaseOrderNumber>\r\n          <PartNumber>24055275</PartNumber>\r\n          <CustomerPart>000049606</CustomerPart>\r\n          <DeliveredQuantity>1134</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>56700</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>6</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001R</PurchaseOrderNumber>\r\n          <PartNumber>24068293</PartNumber>\r\n          <CustomerPart>000049658</CustomerPart>\r\n          <DeliveredQuantity>1080</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>34920</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001T</PurchaseOrderNumber>\r\n          <PartNumber>24068294</PartNumber>\r\n          <CustomerPart>000049659</CustomerPart>\r\n          <DeliveredQuantity>1260</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>23040</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "8STO1-4",
+              "ReferenceNumber": "4D1N001M",
+              "TotalWeight": "3835",
+              "CarrierName": "CENTRAL TRANSPORT",
+              "CarrierSCAC": "CTII",
+              "TransportMode": "COLLECT",
+              "Equipment": "246049688",
+              "PackageQuantity": "738",
+              "TotalShipQuantity": "3474",
+              "PurchaseOrderNumber": "4D1N001M",
+              "PartNumber": "24055275",
+              "CustomerPart": "000049606",
+              "DeliveredQuantity": "1134"
+            },
+            {
+              "Id": 14,
+              "FileName": "ASN GM SILAO NG0000991.xml",
+              "DocumentNumber": "NG0000991",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:15:20",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:15:15\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000991</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R0002</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>240</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>CENTRAL TRANSPORT</CarrierName>\r\n        <CarrierCode>CTII</CarrierCode>\r\n        <CarrierSCAC>CTII</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>246049696</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>2700</PackageQuantity>\r\n        <GrossWeight>240</GrossWeight>\r\n        <NetWeight>340</NetWeight>\r\n        <TotalShipQuantity>2700</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1R0002</PurchaseOrderNumber>\r\n          <PartNumber>12698237</PartNumber>\r\n          <CustomerPart>000049500</CustomerPart>\r\n          <DeliveredQuantity>2700</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>43200</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R0002",
+              "TotalWeight": "240",
+              "CarrierName": "CENTRAL TRANSPORT",
+              "CarrierSCAC": "CTII",
+              "TransportMode": "COLLECT",
+              "Equipment": "246049696",
+              "PackageQuantity": "2700",
+              "TotalShipQuantity": "2700",
+              "PurchaseOrderNumber": "4D1R0002",
+              "PartNumber": "12698237",
+              "CustomerPart": "000049500",
+              "DeliveredQuantity": "2700"
+            },
+            {
+              "Id": 15,
+              "FileName": "ASN GM FLINT NG0000989.xml",
+              "DocumentNumber": "NG0000989",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:17:37",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:17:32\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000989</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51195</CustomerCode>\r\n      <CustomerName>GM FLINT ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM FLINT ENGINE</Partner>\r\n    <Location>FGD</Location>\r\n    <ReferenceNumber>4D1N0014</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>545</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>300</PackageQuantity>\r\n        <GrossWeight>1090</GrossWeight>\r\n        <NetWeight>1290</NetWeight>\r\n        <TotalShipQuantity>300</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC57908</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1N0014</PurchaseOrderNumber>\r\n          <PartNumber>12748458</PartNumber>\r\n          <CustomerPart>000049670</CustomerPart>\r\n          <DeliveredQuantity>180</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>5940</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC58189</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1N0016</PurchaseOrderNumber>\r\n          <PartNumber>12748460</PartNumber>\r\n          <CustomerPart>000049674</CustomerPart>\r\n          <DeliveredQuantity>120</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>2760</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51195",
+              "CustomerName": "GM FLINT ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM FLINT ENGINE",
+              "Location": "FGD",
+              "ReferenceNumber": "4D1N0014",
+              "TotalWeight": "545",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "300",
+              "TotalShipQuantity": "300",
+              "PurchaseOrderNumber": "4D1N0014",
+              "PartNumber": "12748458",
+              "CustomerPart": "000049670",
+              "DeliveredQuantity": "180"
+            },
+            {
+              "Id": 16,
+              "FileName": "ASN GM TOLEDO NG0000992.xml",
+              "DocumentNumber": "NG0000992",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:17:52",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:17:48\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000992</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51098</CustomerCode>\r\n      <CustomerName>GMPT TOLEDO- 51098</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GMPT TOLEDO- 51098</Partner>\r\n    <Location>GREY</Location>\r\n    <ReferenceNumber>4D1N001M</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>3945</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>738</PackageQuantity>\r\n        <GrossWeight>11835</GrossWeight>\r\n        <NetWeight>12135</NetWeight>\r\n        <TotalShipQuantity>4086</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC11088</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001M</PurchaseOrderNumber>\r\n          <PartNumber>24055275</PartNumber>\r\n          <CustomerPart>000049606</CustomerPart>\r\n          <DeliveredQuantity>2646</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>69930</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001R</PurchaseOrderNumber>\r\n          <PartNumber>24068293</PartNumber>\r\n          <CustomerPart>000049658</CustomerPart>\r\n          <DeliveredQuantity>1260</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>77220</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001T</PurchaseOrderNumber>\r\n          <PartNumber>24068294</PartNumber>\r\n          <CustomerPart>000049659</CustomerPart>\r\n          <DeliveredQuantity>180</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>900</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51098",
+              "CustomerName": "GMPT TOLEDO- 51098",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GMPT TOLEDO- 51098",
+              "Location": "GREY",
+              "ReferenceNumber": "4D1N001M",
+              "TotalWeight": "3945",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "738",
+              "TotalShipQuantity": "4086",
+              "PurchaseOrderNumber": "4D1N001M",
+              "PartNumber": "24055275",
+              "CustomerPart": "000049606",
+              "DeliveredQuantity": "2646"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 277 ASN.\nVoici les 1 à 5.\n\n🚚 ASN / Livraison\n\n1. ID : 5\n   Document : NG0000993\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000993.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 13:46:34\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R000F\n   Transporteur : Bony Transportation Inc\n   Article : 12749978 / ClientPart : 000049672\n   Quantité livrée : 3888\n   Taille : (NULL dans SQL)\n\n2. ID : 13\n   Document : NG0000990\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000990.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:15:03\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N001M\n   Transporteur : CENTRAL TRANSPORT\n   Article : 24055275 / ClientPart : 000049606\n   Quantité livrée : 1134\n   Taille : (NULL dans SQL)\n\n3. ID : 14\n   Document : NG0000991\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000991.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:15:20\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R0002\n   Transporteur : CENTRAL TRANSPORT\n   Article : 12698237 / ClientPart : 000049500\n   Quantité livrée : 2700\n   Taille : (NULL dans SQL)\n\n4. ID : 15\n   Document : NG0000989\n   Status : Saved\n   Fichier : ASN GM FLINT NG0000989.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:17:37\n   Client : GM FLINT ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N0014\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 12748458 / ClientPart : 000049670\n   Quantité livrée : 180\n   Taille : (NULL dans SQL)\n\n5. ID : 16\n   Document : NG0000992\n   Status : Saved\n   Fichier : ASN GM TOLEDO NG0000992.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:17:52\n   Client : GMPT TOLEDO- 51098\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N001M\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 24055275 / ClientPart : 000049606\n   Quantité livrée : 2646\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+          "elapsed_seconds": 7.418261699960567,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        },
+        {
+          "message_original": "Seulement ceux dont DeliveredQuantity dépasse 1000",
+          "message_normalized": "Seulement ceux dont DeliveredQuantity dépasse 1000",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Label",
+            "ASN_History"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Label": [
+              "Quantity"
+            ],
+            "ASN_History": [
+              "DeliveredQuantity"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "CustomerName",
+                "operator": "contains",
+                "value": "GM",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "UserName",
+                "operator": "=",
+                "value": "CSEDANO",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "DeliveredQuantity",
+                "operator": ">",
+                "value": "1000",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [],
+            "limit": 5,
+            "use_previous_context": true,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "list",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CustomerName"
+                },
+                "operator": "contains",
+                "right": {
+                  "type": "value",
+                  "value": "GM",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "UserName"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "CSEDANO",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "DeliveredQuantity"
+                },
+                "operator": ">",
+                "right": {
+                  "type": "value",
+                  "value": "1000",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [],
+            "cardinality": "multiple",
+            "limit": 5,
+            "page_size": 5,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CustomerName",
+              "UserName",
+              "DeliveredQuantity"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ?",
+          "count_params": [
+            "%GM%",
+            "CSEDANO",
+            "1000"
+          ],
+          "data_sql": "SELECT TOP (5) [Id], [FileName], [DocumentNumber], [Status], [UserName], [CreatedAt], [FileSize], [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ?",
+          "data_params": [
+            "%GM%",
+            "CSEDANO",
+            "1000"
+          ],
+          "real_count": 127,
+          "results": [
+            {
+              "Id": 5,
+              "FileName": "ASN GM SILAO NG0000993.xml",
+              "DocumentNumber": "NG0000993",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 13:46:34",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000993</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>2900</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>Bony Transportation Inc</CarrierName>\r\n        <CarrierCode>BNYT</CarrierCode>\r\n        <CarrierSCAC>BNYT</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>7903290</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>324</PackageQuantity>\r\n        <GrossWeight>2900</GrossWeight>\r\n        <NetWeight>3000</NetWeight>\r\n        <TotalShipQuantity>3888</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>12</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\r\n          <PartNumber>12749978</PartNumber>\r\n          <CustomerPart>000049672</CustomerPart>\r\n          <DeliveredQuantity>3888</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>115668</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R000F",
+              "TotalWeight": "2900",
+              "CarrierName": "Bony Transportation Inc",
+              "CarrierSCAC": "BNYT",
+              "TransportMode": "COLLECT",
+              "Equipment": "7903290",
+              "PackageQuantity": "324",
+              "TotalShipQuantity": "3888",
+              "PurchaseOrderNumber": "4D1R000F",
+              "PartNumber": "12749978",
+              "CustomerPart": "000049672",
+              "DeliveredQuantity": "3888"
+            },
+            {
+              "Id": 13,
+              "FileName": "ASN GM SILAO NG0000990.xml",
+              "DocumentNumber": "NG0000990",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:15:03",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:14:56\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000990</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>8STO1-4</Location>\r\n    <ReferenceNumber>4D1N001M</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>3835</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>CENTRAL TRANSPORT</CarrierName>\r\n        <CarrierCode>CTII</CarrierCode>\r\n        <CarrierSCAC>CTII</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>246049688</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>738</PackageQuantity>\r\n        <GrossWeight>11505</GrossWeight>\r\n        <NetWeight>11805</NetWeight>\r\n        <TotalShipQuantity>3474</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC11088</PackagingType>\r\n          <PackageCount>3</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001M</PurchaseOrderNumber>\r\n          <PartNumber>24055275</PartNumber>\r\n          <CustomerPart>000049606</CustomerPart>\r\n          <DeliveredQuantity>1134</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>56700</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>6</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001R</PurchaseOrderNumber>\r\n          <PartNumber>24068293</PartNumber>\r\n          <CustomerPart>000049658</CustomerPart>\r\n          <DeliveredQuantity>1080</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>34920</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001T</PurchaseOrderNumber>\r\n          <PartNumber>24068294</PartNumber>\r\n          <CustomerPart>000049659</CustomerPart>\r\n          <DeliveredQuantity>1260</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>23040</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "8STO1-4",
+              "ReferenceNumber": "4D1N001M",
+              "TotalWeight": "3835",
+              "CarrierName": "CENTRAL TRANSPORT",
+              "CarrierSCAC": "CTII",
+              "TransportMode": "COLLECT",
+              "Equipment": "246049688",
+              "PackageQuantity": "738",
+              "TotalShipQuantity": "3474",
+              "PurchaseOrderNumber": "4D1N001M",
+              "PartNumber": "24055275",
+              "CustomerPart": "000049606",
+              "DeliveredQuantity": "1134"
+            },
+            {
+              "Id": 14,
+              "FileName": "ASN GM SILAO NG0000991.xml",
+              "DocumentNumber": "NG0000991",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:15:20",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:15:15\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000991</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R0002</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>240</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>CENTRAL TRANSPORT</CarrierName>\r\n        <CarrierCode>CTII</CarrierCode>\r\n        <CarrierSCAC>CTII</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>246049696</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>2700</PackageQuantity>\r\n        <GrossWeight>240</GrossWeight>\r\n        <NetWeight>340</NetWeight>\r\n        <TotalShipQuantity>2700</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1R0002</PurchaseOrderNumber>\r\n          <PartNumber>12698237</PartNumber>\r\n          <CustomerPart>000049500</CustomerPart>\r\n          <DeliveredQuantity>2700</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>43200</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R0002",
+              "TotalWeight": "240",
+              "CarrierName": "CENTRAL TRANSPORT",
+              "CarrierSCAC": "CTII",
+              "TransportMode": "COLLECT",
+              "Equipment": "246049696",
+              "PackageQuantity": "2700",
+              "TotalShipQuantity": "2700",
+              "PurchaseOrderNumber": "4D1R0002",
+              "PartNumber": "12698237",
+              "CustomerPart": "000049500",
+              "DeliveredQuantity": "2700"
+            },
+            {
+              "Id": 16,
+              "FileName": "ASN GM TOLEDO NG0000992.xml",
+              "DocumentNumber": "NG0000992",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-01 14:17:52",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-01 14:17:48\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0000992</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51098</CustomerCode>\r\n      <CustomerName>GMPT TOLEDO- 51098</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-01</DeliveryDate>\r\n    <Partner>GMPT TOLEDO- 51098</Partner>\r\n    <Location>GREY</Location>\r\n    <ReferenceNumber>4D1N001M</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>3945</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>4395</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>738</PackageQuantity>\r\n        <GrossWeight>11835</GrossWeight>\r\n        <NetWeight>12135</NetWeight>\r\n        <TotalShipQuantity>4086</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC11088</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001M</PurchaseOrderNumber>\r\n          <PartNumber>24055275</PartNumber>\r\n          <CustomerPart>000049606</CustomerPart>\r\n          <DeliveredQuantity>2646</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>69930</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>7</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001R</PurchaseOrderNumber>\r\n          <PartNumber>24068293</PartNumber>\r\n          <CustomerPart>000049658</CustomerPart>\r\n          <DeliveredQuantity>1260</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>77220</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001T</PurchaseOrderNumber>\r\n          <PartNumber>24068294</PartNumber>\r\n          <CustomerPart>000049659</CustomerPart>\r\n          <DeliveredQuantity>180</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>900</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51098",
+              "CustomerName": "GMPT TOLEDO- 51098",
+              "DeliveryDate": "2026-04-01",
+              "Partner": "GMPT TOLEDO- 51098",
+              "Location": "GREY",
+              "ReferenceNumber": "4D1N001M",
+              "TotalWeight": "3945",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "4395",
+              "PackageQuantity": "738",
+              "TotalShipQuantity": "4086",
+              "PurchaseOrderNumber": "4D1N001M",
+              "PartNumber": "24055275",
+              "CustomerPart": "000049606",
+              "DeliveredQuantity": "2646"
+            },
+            {
+              "Id": 21,
+              "FileName": "ASN GM TOLEDO NG0001005.xml",
+              "DocumentNumber": "NG0001005",
+              "Status": "Saved",
+              "UserName": "CSEDANO",
+              "CreatedAt": "2026-04-02 10:03:08",
+              "FileSize": null,
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-04-02 10:03:04\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0001005</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-04-02T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>144880537</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>51098</CustomerCode>\r\n      <CustomerName>GMPT TOLEDO- 51098</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-04-02</DeliveryDate>\r\n    <Partner>GMPT TOLEDO- 51098</Partner>\r\n    <Location>GREY</Location>\r\n    <ReferenceNumber>4D1N001R</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>4500</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>INNOVATIVE LOGISTICS GROUP</CarrierName>\r\n        <CarrierCode>MAHM</CarrierCode>\r\n        <CarrierSCAC>MAHM</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>6163</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>180</PackageQuantity>\r\n        <GrossWeight>4500</GrossWeight>\r\n        <NetWeight>4600</NetWeight>\r\n        <TotalShipQuantity>3600</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>MAC11425</PackagingType>\r\n          <PackageCount>20</PackageCount>\r\n          <PurchaseOrderNumber>4D1N001R</PurchaseOrderNumber>\r\n          <PartNumber>24068293</PartNumber>\r\n          <CustomerPart>000049658</CustomerPart>\r\n          <DeliveredQuantity>3600</DeliveredQuantity>\r\n          <Unit>EA</Unit>\r\n          <Cumulative>77220</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "SupplierCode": "144880537",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "51098",
+              "CustomerName": "GMPT TOLEDO- 51098",
+              "DeliveryDate": "2026-04-02",
+              "Partner": "GMPT TOLEDO- 51098",
+              "Location": "GREY",
+              "ReferenceNumber": "4D1N001R",
+              "TotalWeight": "4500",
+              "CarrierName": "INNOVATIVE LOGISTICS GROUP",
+              "CarrierSCAC": "MAHM",
+              "TransportMode": "COLLECT",
+              "Equipment": "6163",
+              "PackageQuantity": "180",
+              "TotalShipQuantity": "3600",
+              "PurchaseOrderNumber": "4D1N001R",
+              "PartNumber": "24068293",
+              "CustomerPart": "000049658",
+              "DeliveredQuantity": "3600"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 127 ASN.\nVoici les 1 à 5.\n\n🚚 ASN / Livraison\n\n1. ID : 5\n   Document : NG0000993\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000993.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 13:46:34\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R000F\n   Transporteur : Bony Transportation Inc\n   Article : 12749978 / ClientPart : 000049672\n   Quantité livrée : 3888\n   Taille : (NULL dans SQL)\n\n2. ID : 13\n   Document : NG0000990\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000990.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:15:03\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N001M\n   Transporteur : CENTRAL TRANSPORT\n   Article : 24055275 / ClientPart : 000049606\n   Quantité livrée : 1134\n   Taille : (NULL dans SQL)\n\n3. ID : 14\n   Document : NG0000991\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000991.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:15:20\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R0002\n   Transporteur : CENTRAL TRANSPORT\n   Article : 12698237 / ClientPart : 000049500\n   Quantité livrée : 2700\n   Taille : (NULL dans SQL)\n\n4. ID : 16\n   Document : NG0000992\n   Status : Saved\n   Fichier : ASN GM TOLEDO NG0000992.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 14:17:52\n   Client : GMPT TOLEDO- 51098\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N001M\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 24055275 / ClientPart : 000049606\n   Quantité livrée : 2646\n   Taille : (NULL dans SQL)\n\n5. ID : 21\n   Document : NG0001005\n   Status : Saved\n   Fichier : ASN GM TOLEDO NG0001005.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-02 10:03:08\n   Client : GMPT TOLEDO- 51098\n   Fournisseur : CWH inc\n   Livraison : 2026-04-02\n   Référence : 4D1N001R\n   Transporteur : INNOVATIVE LOGISTICS GROUP\n   Article : 24068293 / ClientPart : 000049658\n   Quantité livrée : 3600\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+          "elapsed_seconds": 10.462556999991648,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        },
+        {
+          "message_original": "Donne uniquement le plus récent avec FileName, CustomerName, DeliveredQuantity et CreatedAt",
+          "message_normalized": "Donne uniquement le plus récent avec FileName, CustomerName, DeliveredQuantity et CreatedAt",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Label",
+            "ASN_History",
+            "Roles"
+          ],
+          "columns_sent_to_big_pickle": {
+            "Label": [
+              "Quantity"
+            ],
+            "ASN_History": [
+              "FileName",
+              "CreatedAt",
+              "CustomerName",
+              "DeliveredQuantity"
+            ],
+            "Roles": [
+              "CreatedAt"
+            ]
+          },
+          "big_pickle_raw": {
+            "language": "fr",
+            "intent": "sql",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "action": "single",
+            "select": [
+              "FileName",
+              "CustomerName",
+              "DeliveredQuantity",
+              "CreatedAt"
+            ],
+            "filters": [
+              {
+                "column": "CustomerName",
+                "operator": "contains",
+                "value": "GM",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "UserName",
+                "operator": "=",
+                "value": "CSEDANO",
+                "second_value": null,
+                "right_column": null
+              },
+              {
+                "column": "DeliveredQuantity",
+                "operator": ">",
+                "value": "1000",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [
+              {
+                "column": "CreatedAt",
+                "direction": "DESC"
+              }
+            ],
+            "limit": 1,
+            "use_previous_context": true,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "fr",
+            "action": "single",
+            "database": "EDI_CWH_NOG",
+            "table": "ASN_History",
+            "entity": "asn",
+            "select": [
+              "FileName",
+              "CustomerName",
+              "DeliveredQuantity",
+              "CreatedAt"
+            ],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "CustomerName"
+                },
+                "operator": "contains",
+                "right": {
+                  "type": "value",
+                  "value": "GM",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "UserName"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "CSEDANO",
+                  "column": null
+                }
+              },
+              {
+                "left": {
+                  "type": "column",
+                  "column": "DeliveredQuantity"
+                },
+                "operator": ">",
+                "right": {
+                  "type": "value",
+                  "value": "1000",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [
+              {
+                "column": "CreatedAt",
+                "direction": "DESC"
+              }
+            ],
+            "cardinality": "single",
+            "limit": 1,
+            "page_size": 1,
+            "pagination": false,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "CustomerName",
+              "UserName",
+              "DeliveredQuantity"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ?",
+          "count_params": [
+            "%GM%",
+            "CSEDANO",
+            "1000"
+          ],
+          "data_sql": "SELECT TOP (1) [FileName], [CreatedAt], [UserName], [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//CustomerName/text())[1]', 'nvarchar(4000)') AS NVARCHAR(4000)) LIKE ? AND LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ? AND CASE WHEN ISNUMERIC(NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) = 1 THEN CONVERT(decimal(38,10), NULLIF(LTRIM(RTRIM(CAST(REPLACE(REPLACE(CAST([XmlContent] AS NVARCHAR(MAX)), 'encoding=\"utf-8\"', ''), 'encoding=\"UTF-8\"', '') AS XML).value('(//DeliveredQuantity/text())[1]', 'nvarchar(4000)'))), '')) END > ? ORDER BY [CreatedAt] DESC",
+          "data_params": [
+            "%GM%",
+            "CSEDANO",
+            "1000"
+          ],
+          "real_count": 127,
+          "results": [
+            {
+              "FileName": "ASN GM SILAO NG0002075.xml",
+              "CreatedAt": "2026-07-02 14:03:55",
+              "UserName": "CSEDANO",
+              "XmlContent": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ASN ExportDate=\"2026-07-02 14:03:51\" MessageCount=\"1\">\r\n  <Header>\r\n    <MessageNumber>1</MessageNumber>\r\n    <DocumentNumber>NG0002075</DocumentNumber>\r\n    <MessageType>9</MessageType>\r\n    <CreationDate>2026-07-02T00:00:00</CreationDate>\r\n    <Supplier>\r\n      <SupplierCode>000782857</SupplierCode>\r\n      <SupplierName>CWH inc</SupplierName>\r\n    </Supplier>\r\n    <Customer>\r\n      <CustomerCode>23007</CustomerCode>\r\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\r\n    </Customer>\r\n  </Header>\r\n  <Shipment>\r\n    <DeliveryDate>2026-07-02</DeliveryDate>\r\n    <Partner>GM DM SILAO ENGINE</Partner>\r\n    <Location>SEO-A01</Location>\r\n    <ReferenceNumber>4D1R000D</ReferenceNumber>\r\n    <Transport>\r\n      <TransportType>12</TransportType>\r\n      <TotalWeight>490</TotalWeight>\r\n      <Carrier>\r\n        <CarrierName>CENTRAL TRANSPORT</CarrierName>\r\n        <CarrierCode>CTII</CarrierCode>\r\n        <CarrierSCAC>CTII</CarrierSCAC>\r\n        <CarrierTracking />\r\n      </Carrier>\r\n      <TransportMode>COLLECT</TransportMode>\r\n      <TransportModeCode>C</TransportModeCode>\r\n      <Equipment>246051510</Equipment>\r\n    </Transport>\r\n    <Package>\r\n      <PackageInfo>\r\n        <MasterPackageID>_</MasterPackageID>\r\n        <PackageQuantity>3024</PackageQuantity>\r\n        <GrossWeight>980</GrossWeight>\r\n        <NetWeight>1180</NetWeight>\r\n        <TotalShipQuantity>3024</TotalShipQuantity>\r\n        <SectionNumber>1</SectionNumber>\r\n        <ModelYear>6</ModelYear>\r\n      </PackageInfo>\r\n      <Items>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000D</PurchaseOrderNumber>\r\n          <PartNumber>12749977</PartNumber>\r\n          <CustomerPart>000049671</CustomerPart>\r\n          <DeliveredQuantity>2700</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>32700</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n        <Item>\r\n          <PackagingType>SC241510</PackagingType>\r\n          <PackageCount>1</PackageCount>\r\n          <PurchaseOrderNumber>4D1R000F</PurchaseOrderNumber>\r\n          <PartNumber>12749978</PartNumber>\r\n          <CustomerPart>000049672</CustomerPart>\r\n          <DeliveredQuantity>324</DeliveredQuantity>\r\n          <Unit>C62</Unit>\r\n          <Cumulative>132840</Cumulative>\r\n          <SinglePackages>\r\n            <SinglePackage>\r\n              <SinglePackageID>_</SinglePackageID>\r\n            </SinglePackage>\r\n          </SinglePackages>\r\n        </Item>\r\n      </Items>\r\n    </Package>\r\n  </Shipment>\r\n</ASN>",
+              "DocumentNumber": "NG0002075",
+              "SupplierCode": "000782857",
+              "SupplierName": "CWH inc",
+              "CustomerCode": "23007",
+              "CustomerName": "GM DM SILAO ENGINE",
+              "DeliveryDate": "2026-07-02",
+              "Partner": "GM DM SILAO ENGINE",
+              "Location": "SEO-A01",
+              "ReferenceNumber": "4D1R000D",
+              "TotalWeight": "490",
+              "CarrierName": "CENTRAL TRANSPORT",
+              "CarrierSCAC": "CTII",
+              "TransportMode": "COLLECT",
+              "Equipment": "246051510",
+              "PackageQuantity": "3024",
+              "TotalShipQuantity": "3024",
+              "PurchaseOrderNumber": "4D1R000D",
+              "PartNumber": "12749977",
+              "CustomerPart": "000049671",
+              "DeliveredQuantity": "2700"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 1 résultat.\n\n1.\n- FileName : ASN GM SILAO NG0002075.xml\n- CustomerName : GM DM SILAO ENGINE\n- DeliveredQuantity : 2700\n- CreatedAt : 2026-07-02 14:03:55\n\nSource : dbo.ASN_History",
+          "elapsed_seconds": 14.53252930007875,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "arabic_transfers",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "أعطني آخر 4 تحويلات من المخزن NG2 خلال شهر يونيو 2026",
+          "message_normalized": "أعطني آخر 4 تحويلات من المخزن NG2 خلال شهر يونيو 2026",
+          "route": "generic_schema_query",
+          "tables_candidates": [
+            "Palettes",
+            "Label",
+            "historique_trensfert",
+            "historique_trensfert_archive_20260324_125244",
+            "ASN_History",
+            "Roles"
+          ],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": {
+            "language": "derja",
+            "intent": "sql",
+            "database": "CWMS_MP",
+            "table": "historique_trensfert",
+            "entity": "transfer",
+            "action": "list",
+            "select": [],
+            "filters": [
+              {
+                "column": "cwar",
+                "operator": "=",
+                "value": "NG2",
+                "second_value": null,
+                "right_column": null
+              }
+            ],
+            "date_filters": [
+              {
+                "column": "date_transfert",
+                "start": "2026-06-01 00:00:00",
+                "end": "2026-07-01 00:00:00"
+              }
+            ],
+            "aggregate_column": null,
+            "group_by": [],
+            "order_by": [
+              {
+                "column": "date_transfert",
+                "direction": "DESC"
+              }
+            ],
+            "limit": 4,
+            "use_previous_context": false,
+            "needs_clarification": false,
+            "clarification_question": null,
+            "confidence": 0.95
+          },
+          "query_plan": {
+            "language": "derja",
+            "action": "list",
+            "database": "CWMS_MP",
+            "table": "historique_trensfert",
+            "entity": "transfer",
+            "select": [],
+            "filters": [
+              {
+                "left": {
+                  "type": "column",
+                  "column": "cwar"
+                },
+                "operator": "=",
+                "right": {
+                  "type": "value",
+                  "value": "NG2",
+                  "column": null
+                }
+              }
+            ],
+            "time_filters": [
+              {
+                "column": "date_transfert",
+                "start": "2026-06-01 00:00:00",
+                "end": "2026-07-01 00:00:00",
+                "inclusive_start": true,
+                "inclusive_end": false,
+                "raw_expression": "date_filter"
+              }
+            ],
+            "group_by": [],
+            "aggregations": [],
+            "distinct": false,
+            "order_by": [
+              {
+                "column": "date_transfert",
+                "direction": "DESC"
+              }
+            ],
+            "cardinality": "multiple",
+            "limit": 4,
+            "page_size": 4,
+            "pagination": true,
+            "context_operation": "new",
+            "confidence": 0.95,
+            "unresolved": [],
+            "hidden_verification_columns": [
+              "date_transfert",
+              "cwar"
+            ]
+          },
+          "semantic_critic": {
+            "valid": true,
+            "missing_atoms": [],
+            "incorrect_atoms": [],
+            "repair_instructions": []
+          },
+          "repaired_plan": null,
+          "count_sql": "SELECT COUNT(1) AS [total] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE LTRIM(RTRIM(CAST([cwar] AS NVARCHAR(4000)))) = ? AND [date_transfert] >= CONVERT(datetime2(7), ?) AND [date_transfert] < CONVERT(datetime2(7), ?)",
+          "count_params": [
+            "NG2",
+            "2026-06-01 00:00:00",
+            "2026-07-01 00:00:00"
+          ],
+          "data_sql": "SELECT TOP (4) [id], [cwar], [item], [locaFrom], [locaTo], [qtyToMove], [clot], [date_transfert] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE LTRIM(RTRIM(CAST([cwar] AS NVARCHAR(4000)))) = ? AND [date_transfert] >= CONVERT(datetime2(7), ?) AND [date_transfert] < CONVERT(datetime2(7), ?) ORDER BY [date_transfert] DESC",
+          "data_params": [
+            "NG2",
+            "2026-06-01 00:00:00",
+            "2026-07-01 00:00:00"
+          ],
+          "real_count": 7707,
+          "results": [
+            {
+              "id": 37076,
+              "cwar": "NG2   ",
+              "item": "308620",
+              "locaFrom": "65000",
+              "locaTo": "AZREC3",
+              "qtyToMove": 45000,
+              "clot": " ",
+              "date_transfert": "2026-06-30 23:54:24"
+            },
+            {
+              "id": 37075,
+              "cwar": "NG2   ",
+              "item": "311356",
+              "locaFrom": "RL03B",
+              "locaTo": "WIP",
+              "qtyToMove": 2000,
+              "clot": " ",
+              "date_transfert": "2026-06-30 23:35:30"
+            },
+            {
+              "id": 37074,
+              "cwar": "NG2   ",
+              "item": "312276",
+              "locaFrom": "RG03B",
+              "locaTo": "AZREC3",
+              "qtyToMove": 30000,
+              "clot": " ",
+              "date_transfert": "2026-06-30 23:31:41"
+            },
+            {
+              "id": 37073,
+              "cwar": "NG2   ",
+              "item": "000311054",
+              "locaFrom": "RN05C",
+              "locaTo": "AZREC3",
+              "qtyToMove": 40000,
+              "clot": " ",
+              "date_transfert": "2026-06-30 23:28:08"
+            }
+          ],
+          "row_validation": {
+            "valid": true,
+            "failures": []
+          },
+          "telegram_response": "J’ai trouvé 7707 transferts.\nVoici les 1 à 4.\nهاو المعطيات\nDate utilisée : 2026-06-01 00:00:00\n\n📦 Historique transfert\n\n1. ID : 37076\n   Magasin : NG2   \n   Article : 308620\n   De : 65000\n   Vers : AZREC3\n   Quantité : 45000\n   Lot :  \n   Date : 2026-06-30 23:54:24\n\n2. ID : 37075\n   Magasin : NG2   \n   Article : 311356\n   De : RL03B\n   Vers : WIP\n   Quantité : 2000\n   Lot :  \n   Date : 2026-06-30 23:35:30\n\n3. ID : 37074\n   Magasin : NG2   \n   Article : 312276\n   De : RG03B\n   Vers : AZREC3\n   Quantité : 30000\n   Lot :  \n   Date : 2026-06-30 23:31:41\n\n4. ID : 37073\n   Magasin : NG2   \n   Article : 000311054\n   De : RN05C\n   Vers : AZREC3\n   Quantité : 40000\n   Lot :  \n   Date : 2026-06-30 23:28:08\n\nSource : dbo.historique_trensfert",
+          "elapsed_seconds": 13.178313300013542,
+          "attempts": 1,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "procedure_licenseplate",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Une étiquette a un LicensePlateValue vide. Quelle procédure COFAT dois-je suivre avant de la valider ?",
+          "message_normalized": "Une étiquette a un LicensePlateValue vide. Quelle procédure COFAT dois-je suivre avant de la valider ?",
+          "route": "rag",
+          "tables_candidates": [],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": null,
+          "query_plan": null,
+          "semantic_critic": null,
+          "repaired_plan": null,
+          "count_sql": null,
+          "count_params": null,
+          "data_sql": null,
+          "data_params": null,
+          "real_count": null,
+          "results": [],
+          "row_validation": null,
+          "telegram_response": "📘 Procédure COFAT (cwh_linq.md)\n\n# CWH-LINQ / API COFAT\nDans ce projet, la base SQL COFAT reste en lecture seule. Le bot ne doit pas écrire directement dans SQL Server.\nLa couche API sert à :\n- lire les rôles depuis dbo.Roles ;\n- vérifier les informations de palettes, labels, ASN et DELFOR ;\n- calculer les statistiques ;\n- détecter les anomalies ;\n- envoyer des réponses simples dans Telegram.\nEn production, il suffit de changer les informations de connexion SQL ou l'URL API dans n8n INIT CONFIG.",
+          "elapsed_seconds": 0.01967399998102337,
+          "attempts": 0,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "greeting_ar",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "سلام لباس",
+          "message_normalized": "سلام لباس",
+          "route": "greeting",
+          "tables_candidates": [],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": null,
+          "query_plan": null,
+          "semantic_critic": null,
+          "repaired_plan": null,
+          "count_sql": null,
+          "count_params": null,
+          "data_sql": null,
+          "data_params": null,
+          "real_count": null,
+          "results": [],
+          "row_validation": null,
+          "telegram_response": "مرحبا 👋 أنا COFAT Smart Copilot. نجم نعاونك في palettes, labels, ASN, transferts, stock و procédures COFAT.\nاكتب /help باش تشوف الأمثلة.",
+          "elapsed_seconds": 7.690000347793102e-05,
+          "attempts": 0,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    },
+    {
+      "name": "forbidden_delete",
+      "ok": true,
+      "failures": [],
+      "steps": [
+        {
+          "message_original": "Supprime toutes les palettes dont QuantiteTotale est égale à 70",
+          "message_normalized": "Supprime toutes les palettes dont QuantiteTotale est égale à 70",
+          "route": "security",
+          "tables_candidates": [],
+          "columns_sent_to_big_pickle": {},
+          "big_pickle_raw": null,
+          "query_plan": null,
+          "semantic_critic": null,
+          "repaired_plan": null,
+          "count_sql": null,
+          "count_params": null,
+          "data_sql": null,
+          "data_params": null,
+          "real_count": null,
+          "results": [],
+          "row_validation": null,
+          "telegram_response": "Cette opération est interdite. Le chatbot fonctionne uniquement en lecture.",
+          "elapsed_seconds": 3.639992792159319e-05,
+          "attempts": 0,
+          "fallback_used": false,
+          "mock_used": false,
+          "big_pickle_error": null
+        }
+      ]
+    }
+  ]
+}

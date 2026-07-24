@@ -1,0 +1,1890 @@
+{
+  "verdict": "PASS",
+  "column_count": 104,
+  "rows": [
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "IdEdi",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PartNumber",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PartNumberBarcode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "Quantity",
+      "type": "varchar",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "QuantityBarcode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PartDescription",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "CartonWeight",
+      "type": "varchar",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "RevLevel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SupplierCode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SupplierBarcode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "MfgDate",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ShipTo",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SupplierPN",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SupplierPNBarcode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SerialNumber",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "SerialNumberBarcode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "AdditionalInfo",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "Lot",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "StatusLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "Status",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "CreatedDate",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ModifiedDate",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "FromLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "FromAddress",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "FromCountry",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ToLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ToAddress",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PlantDockLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PlantDockValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "QuantityLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "QuantityValue",
+      "type": "varchar",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ReferenceLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ReferenceValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "MaterialHandlingLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "MaterialHandlingValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PartNumberLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PartNumberValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "LicensePlateLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "LicensePlateValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "FifoDate",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ContainerType",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "GrossWeight",
+      "type": "varchar",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "Year",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "GccPartNumberLabel",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "GccPartNumberValue",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "StorageLocation",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PlantCode",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "StorageBin",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PlantName",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "PlantCity",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Label",
+      "column": "ProductionDescription",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Id",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "NumeroPalette",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "NumeroLot",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "NumeroCommande",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Article",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "DescriptionArticle",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "CartonsScannes",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "TotalCartons",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "PoidsTotal",
+      "type": "decimal",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "QuantiteTotale",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "LigneCommande",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Status1",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Status2",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Status3",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "Statut",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "DateCreation",
+      "type": "datetime2",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "DateModification",
+      "type": "datetime2",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "DateScan",
+      "type": "datetime2",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "TypePalette",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "CodeCostumer",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "Palettes",
+      "column": "LigneArticle",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "id",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "cwar",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "item",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "locaFrom",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "locaTo",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "qtyToMove",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "clot",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert",
+      "column": "date_transfert",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "id",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "cwar",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "item",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "locaFrom",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "locaTo",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "qtyToMove",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "clot",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "date_transfert",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "date_archivage",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "archive_by",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "column": "archive_reason",
+      "type": "varchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "Id",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "FileName",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "XmlContent",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "UserName",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "CreatedAt",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "Status",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "DocumentNumber",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "column": "FileSize",
+      "type": "bigint",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "UserManagementDB",
+      "table": "Roles",
+      "column": "RoleId",
+      "type": "int",
+      "family": "number",
+      "operators": [
+        "=",
+        "!=",
+        ">",
+        ">=",
+        "<",
+        "<=",
+        "between",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "UserManagementDB",
+      "table": "Roles",
+      "column": "RoleName",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "UserManagementDB",
+      "table": "Roles",
+      "column": "Description",
+      "type": "nvarchar",
+      "family": "text",
+      "operators": [
+        "=",
+        "!=",
+        "contains",
+        "starts_with",
+        "ends_with",
+        "is_empty",
+        "not_empty",
+        "distinct"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "UserManagementDB",
+      "table": "Roles",
+      "column": "CreatedAt",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "database": "UserManagementDB",
+      "table": "Roles",
+      "column": "UpdatedAt",
+      "type": "datetime",
+      "family": "date",
+      "operators": [
+        "date_exact",
+        "day",
+        "before",
+        "after",
+        "between",
+        "latest"
+      ],
+      "PASS/FAIL": "PASS"
+    }
+  ]
+}

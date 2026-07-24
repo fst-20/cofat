@@ -1,0 +1,769 @@
+{
+  "date": "2026-07-10T01:44:49.270351+00:00",
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "tests": [
+    {
+      "message": "je veux contrôler ce qui a été préparé pour NG0000287",
+      "expected": {
+        "message": "je veux contrôler ce qui a été préparé pour NG0000287",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "NumeroCommande",
+            "value": "NG0000287"
+          }
+        ],
+        "forbidden": []
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "montre les références liées à l’ordre NG0000266",
+      "expected": {
+        "message": "montre les références liées à l’ordre NG0000266",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "NumeroCommande",
+            "value": "NG0000266"
+          }
+        ],
+        "forbidden": []
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000266"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000266"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "chouf commande NG0000287 chnowa fiha men articles",
+      "expected": {
+        "message": "chouf commande NG0000287 chnowa fiha men articles",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "NumeroCommande",
+            "value": "NG0000287"
+          }
+        ],
+        "forbidden": []
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "derja",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "نحب نتأكد: تقلب في palettes ولا labels ولا ASN ولا transferts؟"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "derja",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "نحب نتأكد: تقلب في palettes ولا labels ولا ASN ولا transferts؟"
+      }
+    },
+    {
+      "message": "je veux les retours service après vente qui ont quantité soixante-dix",
+      "expected": {
+        "message": "je veux les retours service après vente qui ont quantité soixante-dix",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "LigneCommande",
+            "value": "T-",
+            "operators": [
+              "startswith",
+              "contains"
+            ]
+          },
+          {
+            "column": "QuantiteTotale",
+            "value": "70"
+          }
+        ],
+        "forbidden": [
+          "Quantite",
+          "Quantité",
+          "quantity",
+          "Qty"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.9,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "startswith",
+            "value": "T-"
+          },
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "contains",
+            "value": "T-"
+          },
+          {
+            "column": "Quantite",
+            "operator": "=",
+            "value": "70"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "SAV quantité 70 avec cartons pas finis",
+      "expected": {
+        "message": "SAV quantité 70 avec cartons pas finis",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "LigneCommande",
+            "value": "T-",
+            "operators": [
+              "startswith",
+              "contains"
+            ]
+          },
+          {
+            "column": "QuantiteTotale",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "forbidden": [
+          "Quantite",
+          "StatutPreparation"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.9,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "startswith",
+            "value": "T-"
+          },
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "contains",
+            "value": "T-"
+          },
+          {
+            "column": "Quantite",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "StatutPreparation",
+            "operator": "contains",
+            "value": "En cours"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "qui a exporté le document NG0000995",
+      "expected": {
+        "message": "qui a exporté le document NG0000995",
+        "table": "ASN_History",
+        "required": [
+          {
+            "column": "DocumentNumber",
+            "value": "NG0000995",
+            "operators": [
+              "=",
+              "contains"
+            ]
+          }
+        ],
+        "forbidden": [
+          "ASN_FileName"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "asn",
+        "action": "search",
+        "table": "ASN_History",
+        "date": null,
+        "filters": [
+          {
+            "column": "DocumentNumber",
+            "operator": "contains",
+            "value": "NG0000995"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.ASN_History",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "asn",
+        "action": "search",
+        "table": "ASN_History",
+        "date": null,
+        "filters": [
+          {
+            "column": "ASN_FileName",
+            "operator": "contains",
+            "value": "NG0000995"
+          }
+        ],
+        "limit": 5,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "quels mouvements sont sortis du dépôt CWH",
+      "expected": {
+        "message": "quels mouvements sont sortis du dépôt CWH",
+        "table": "historique_trensfert",
+        "required": [
+          {
+            "column": "cwar",
+            "operator": "=",
+            "value": "CWH"
+          }
+        ],
+        "forbidden": [
+          "locaFrom"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "transfer",
+        "action": "search",
+        "table": "historique_trensfert",
+        "date": null,
+        "filters": [
+          {
+            "column": "cwar",
+            "operator": "=",
+            "value": "CWH"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.historique_trensfert",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "transfer",
+        "action": "search",
+        "table": "historique_trensfert",
+        "date": null,
+        "filters": [
+          {
+            "column": "locaFrom",
+            "operator": "contains",
+            "value": "CWH"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "montre les étiquettes sans emplacement de stockage",
+      "expected": {
+        "message": "montre les étiquettes sans emplacement de stockage",
+        "table": "Label",
+        "required": [
+          {
+            "column": "StorageBin",
+            "operator": "is_empty"
+          }
+        ],
+        "forbidden": []
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "label",
+        "action": "search",
+        "table": "Label",
+        "date": null,
+        "filters": [
+          {
+            "column": "StorageBin",
+            "operator": "is_empty"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Label",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "label",
+        "action": "search",
+        "table": "Label",
+        "date": null,
+        "filters": [
+          {
+            "column": "StorageBin",
+            "operator": "is_empty",
+            "value": ""
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70",
+      "expected": {
+        "message": "je veux vérifier les palettes dont la préparation n’est pas terminée pour une quantité de 70",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "QuantiteTotale",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "forbidden": [
+          "Quantite",
+          "StatutPreparation"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.9,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "startswith",
+            "value": "T-"
+          },
+          {
+            "column": "QuantiteTotale",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.9,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "LigneCommande",
+            "operator": "contains",
+            "value": "T-"
+          },
+          {
+            "column": "Quantite",
+            "operator": "=",
+            "value": "70"
+          },
+          {
+            "column": "StatutPreparation",
+            "operator": "contains",
+            "value": "En cours"
+          }
+        ],
+        "limit": 10,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    },
+    {
+      "message": "est-ce que la commande NG0000287 contient des palettes incomplètes ?",
+      "expected": {
+        "message": "est-ce que la commande NG0000287 contient des palettes incomplètes ?",
+        "table": "Palettes",
+        "required": [
+          {
+            "column": "NumeroCommande",
+            "value": "NG0000287",
+            "operators": [
+              "=",
+              "contains"
+            ]
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "forbidden": [
+          "StatutPreparation"
+        ]
+      },
+      "passed": true,
+      "reason": "",
+      "ok": true,
+      "route": "ai_agent_planner",
+      "confidence": 0.95,
+      "plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          },
+          {
+            "column": "CartonsScannes",
+            "operator": "less_than_column",
+            "other_column": "TotalCartons"
+          }
+        ],
+        "limit": 20,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      },
+      "would_execute_sql": true,
+      "source_table": "dbo.Palettes",
+      "learned_intents_used": false,
+      "reply": "",
+      "n8n_called": true,
+      "raw_plan": {
+        "understood": true,
+        "outside_cofat": false,
+        "confidence": 0.95,
+        "language": "fr",
+        "entity": "palette",
+        "action": "search",
+        "table": "Palettes",
+        "date": null,
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "contains",
+            "value": "NG0000287"
+          },
+          {
+            "column": "StatutPreparation",
+            "operator": "contains",
+            "value": "En cours"
+          }
+        ],
+        "limit": 20,
+        "needs_clarification": false,
+        "clarification_question": "Je veux être sûr : vous cherchez dans les palettes, les étiquettes, les ASN ou les transferts ?"
+      }
+    }
+  ],
+  "verdict": {
+    "ai_agent_planner_understands_alone": true
+  }
+}

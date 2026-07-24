@@ -1,0 +1,466 @@
+{
+  "read_at": "2026-07-13T04:26:58.530242+00:00",
+  "hash": "9e5fbfc2639bdb8fd8834d0bd2cc60ca78a7fca1d777afb78c728b4e7aa4c479",
+  "tables": {
+    "ASN_History": {
+      "schema": "dbo",
+      "columns": [
+        {
+          "name": "Id",
+          "data_type": "int",
+          "ordinal_position": 1
+        },
+        {
+          "name": "FileName",
+          "data_type": "nvarchar",
+          "ordinal_position": 2
+        },
+        {
+          "name": "XmlContent",
+          "data_type": "nvarchar",
+          "ordinal_position": 3
+        },
+        {
+          "name": "UserName",
+          "data_type": "nvarchar",
+          "ordinal_position": 4
+        },
+        {
+          "name": "CreatedAt",
+          "data_type": "datetime",
+          "ordinal_position": 5
+        },
+        {
+          "name": "Status",
+          "data_type": "nvarchar",
+          "ordinal_position": 6
+        },
+        {
+          "name": "DocumentNumber",
+          "data_type": "nvarchar",
+          "ordinal_position": 7
+        },
+        {
+          "name": "FileSize",
+          "data_type": "bigint",
+          "ordinal_position": 8
+        }
+      ]
+    },
+    "Label": {
+      "schema": "dbo",
+      "columns": [
+        {
+          "name": "IdEdi",
+          "data_type": "int",
+          "ordinal_position": 1
+        },
+        {
+          "name": "PartNumber",
+          "data_type": "varchar",
+          "ordinal_position": 2
+        },
+        {
+          "name": "PartNumberBarcode",
+          "data_type": "varchar",
+          "ordinal_position": 3
+        },
+        {
+          "name": "Quantity",
+          "data_type": "varchar",
+          "ordinal_position": 4
+        },
+        {
+          "name": "QuantityBarcode",
+          "data_type": "varchar",
+          "ordinal_position": 5
+        },
+        {
+          "name": "PartDescription",
+          "data_type": "varchar",
+          "ordinal_position": 6
+        },
+        {
+          "name": "CartonWeight",
+          "data_type": "varchar",
+          "ordinal_position": 7
+        },
+        {
+          "name": "RevLevel",
+          "data_type": "varchar",
+          "ordinal_position": 8
+        },
+        {
+          "name": "SupplierCode",
+          "data_type": "varchar",
+          "ordinal_position": 9
+        },
+        {
+          "name": "SupplierBarcode",
+          "data_type": "varchar",
+          "ordinal_position": 10
+        },
+        {
+          "name": "MfgDate",
+          "data_type": "varchar",
+          "ordinal_position": 11
+        },
+        {
+          "name": "ShipTo",
+          "data_type": "varchar",
+          "ordinal_position": 12
+        },
+        {
+          "name": "SupplierPN",
+          "data_type": "varchar",
+          "ordinal_position": 13
+        },
+        {
+          "name": "SupplierPNBarcode",
+          "data_type": "varchar",
+          "ordinal_position": 14
+        },
+        {
+          "name": "SerialNumber",
+          "data_type": "varchar",
+          "ordinal_position": 15
+        },
+        {
+          "name": "SerialNumberBarcode",
+          "data_type": "varchar",
+          "ordinal_position": 16
+        },
+        {
+          "name": "AdditionalInfo",
+          "data_type": "varchar",
+          "ordinal_position": 17
+        },
+        {
+          "name": "Lot",
+          "data_type": "varchar",
+          "ordinal_position": 18
+        },
+        {
+          "name": "StatusLabel",
+          "data_type": "varchar",
+          "ordinal_position": 19
+        },
+        {
+          "name": "Status",
+          "data_type": "varchar",
+          "ordinal_position": 20
+        },
+        {
+          "name": "CreatedDate",
+          "data_type": "datetime",
+          "ordinal_position": 21
+        },
+        {
+          "name": "ModifiedDate",
+          "data_type": "datetime",
+          "ordinal_position": 22
+        },
+        {
+          "name": "FromLabel",
+          "data_type": "varchar",
+          "ordinal_position": 23
+        },
+        {
+          "name": "FromAddress",
+          "data_type": "varchar",
+          "ordinal_position": 24
+        },
+        {
+          "name": "FromCountry",
+          "data_type": "varchar",
+          "ordinal_position": 25
+        },
+        {
+          "name": "ToLabel",
+          "data_type": "varchar",
+          "ordinal_position": 26
+        },
+        {
+          "name": "ToAddress",
+          "data_type": "varchar",
+          "ordinal_position": 27
+        },
+        {
+          "name": "PlantDockLabel",
+          "data_type": "varchar",
+          "ordinal_position": 28
+        },
+        {
+          "name": "PlantDockValue",
+          "data_type": "varchar",
+          "ordinal_position": 29
+        },
+        {
+          "name": "QuantityLabel",
+          "data_type": "varchar",
+          "ordinal_position": 30
+        },
+        {
+          "name": "QuantityValue",
+          "data_type": "varchar",
+          "ordinal_position": 31
+        },
+        {
+          "name": "ReferenceLabel",
+          "data_type": "varchar",
+          "ordinal_position": 32
+        },
+        {
+          "name": "ReferenceValue",
+          "data_type": "varchar",
+          "ordinal_position": 33
+        },
+        {
+          "name": "MaterialHandlingLabel",
+          "data_type": "varchar",
+          "ordinal_position": 34
+        },
+        {
+          "name": "MaterialHandlingValue",
+          "data_type": "varchar",
+          "ordinal_position": 35
+        },
+        {
+          "name": "PartNumberLabel",
+          "data_type": "varchar",
+          "ordinal_position": 36
+        },
+        {
+          "name": "PartNumberValue",
+          "data_type": "varchar",
+          "ordinal_position": 37
+        },
+        {
+          "name": "LicensePlateLabel",
+          "data_type": "varchar",
+          "ordinal_position": 38
+        },
+        {
+          "name": "LicensePlateValue",
+          "data_type": "varchar",
+          "ordinal_position": 39
+        },
+        {
+          "name": "FifoDate",
+          "data_type": "varchar",
+          "ordinal_position": 40
+        },
+        {
+          "name": "ContainerType",
+          "data_type": "varchar",
+          "ordinal_position": 41
+        },
+        {
+          "name": "GrossWeight",
+          "data_type": "varchar",
+          "ordinal_position": 42
+        },
+        {
+          "name": "Year",
+          "data_type": "varchar",
+          "ordinal_position": 43
+        },
+        {
+          "name": "GccPartNumberLabel",
+          "data_type": "varchar",
+          "ordinal_position": 44
+        },
+        {
+          "name": "GccPartNumberValue",
+          "data_type": "varchar",
+          "ordinal_position": 45
+        },
+        {
+          "name": "StorageLocation",
+          "data_type": "varchar",
+          "ordinal_position": 46
+        },
+        {
+          "name": "PlantCode",
+          "data_type": "varchar",
+          "ordinal_position": 47
+        },
+        {
+          "name": "StorageBin",
+          "data_type": "varchar",
+          "ordinal_position": 48
+        },
+        {
+          "name": "PlantName",
+          "data_type": "varchar",
+          "ordinal_position": 49
+        },
+        {
+          "name": "PlantCity",
+          "data_type": "varchar",
+          "ordinal_position": 50
+        },
+        {
+          "name": "ProductionDescription",
+          "data_type": "varchar",
+          "ordinal_position": 51
+        }
+      ]
+    },
+    "Palettes": {
+      "schema": "dbo",
+      "columns": [
+        {
+          "name": "Id",
+          "data_type": "int",
+          "ordinal_position": 1
+        },
+        {
+          "name": "NumeroPalette",
+          "data_type": "nvarchar",
+          "ordinal_position": 2
+        },
+        {
+          "name": "NumeroLot",
+          "data_type": "nvarchar",
+          "ordinal_position": 3
+        },
+        {
+          "name": "NumeroCommande",
+          "data_type": "nvarchar",
+          "ordinal_position": 4
+        },
+        {
+          "name": "Article",
+          "data_type": "varchar",
+          "ordinal_position": 5
+        },
+        {
+          "name": "DescriptionArticle",
+          "data_type": "nvarchar",
+          "ordinal_position": 6
+        },
+        {
+          "name": "CartonsScannes",
+          "data_type": "int",
+          "ordinal_position": 7
+        },
+        {
+          "name": "TotalCartons",
+          "data_type": "int",
+          "ordinal_position": 8
+        },
+        {
+          "name": "PoidsTotal",
+          "data_type": "decimal",
+          "ordinal_position": 9
+        },
+        {
+          "name": "QuantiteTotale",
+          "data_type": "int",
+          "ordinal_position": 10
+        },
+        {
+          "name": "LigneCommande",
+          "data_type": "nvarchar",
+          "ordinal_position": 11
+        },
+        {
+          "name": "Status1",
+          "data_type": "nvarchar",
+          "ordinal_position": 12
+        },
+        {
+          "name": "Status2",
+          "data_type": "nvarchar",
+          "ordinal_position": 13
+        },
+        {
+          "name": "Status3",
+          "data_type": "nvarchar",
+          "ordinal_position": 14
+        },
+        {
+          "name": "Statut",
+          "data_type": "nvarchar",
+          "ordinal_position": 15
+        },
+        {
+          "name": "DateCreation",
+          "data_type": "datetime2",
+          "ordinal_position": 16
+        },
+        {
+          "name": "DateModification",
+          "data_type": "datetime2",
+          "ordinal_position": 17
+        },
+        {
+          "name": "DateScan",
+          "data_type": "datetime2",
+          "ordinal_position": 18
+        },
+        {
+          "name": "TypePalette",
+          "data_type": "nvarchar",
+          "ordinal_position": 19
+        },
+        {
+          "name": "CodeCostumer",
+          "data_type": "nvarchar",
+          "ordinal_position": 20
+        },
+        {
+          "name": "LigneArticle",
+          "data_type": "nvarchar",
+          "ordinal_position": 21
+        }
+      ]
+    },
+    "historique_trensfert": {
+      "schema": "dbo",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "int",
+          "ordinal_position": 1
+        },
+        {
+          "name": "cwar",
+          "data_type": "nvarchar",
+          "ordinal_position": 2
+        },
+        {
+          "name": "item",
+          "data_type": "nvarchar",
+          "ordinal_position": 3
+        },
+        {
+          "name": "locaFrom",
+          "data_type": "nvarchar",
+          "ordinal_position": 4
+        },
+        {
+          "name": "locaTo",
+          "data_type": "nvarchar",
+          "ordinal_position": 5
+        },
+        {
+          "name": "qtyToMove",
+          "data_type": "int",
+          "ordinal_position": 6
+        },
+        {
+          "name": "clot",
+          "data_type": "nvarchar",
+          "ordinal_position": 7
+        },
+        {
+          "name": "date_transfert",
+          "data_type": "datetime",
+          "ordinal_position": 8
+        }
+      ]
+    }
+  }
+}

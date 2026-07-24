@@ -1,0 +1,2409 @@
+{
+  "verdict": "PASS",
+  "DELFOR_ENABLED": false,
+  "delfor_note": "DelforGM excluded because DELFOR_ENABLED=false",
+  "coverage_passed": 104,
+  "coverage_total": 104,
+  "minimum_passed": 13,
+  "minimum_total": 13,
+  "coverage": [
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "IdEdi",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [IdEdi] FROM [CWMS_MP].[dbo].[Label] WHERE [IdEdi] = ? ORDER BY [IdEdi]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PartNumber",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PartNumber] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PartNumber] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PartNumber]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PartNumberBarcode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PartNumberBarcode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PartNumberBarcode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PartNumberBarcode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "Quantity",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Quantity] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([Quantity] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Quantity]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "QuantityBarcode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [QuantityBarcode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([QuantityBarcode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [QuantityBarcode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PartDescription",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PartDescription] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PartDescription] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PartDescription]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "CartonWeight",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CartonWeight] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([CartonWeight] AS NVARCHAR(MAX)) LIKE ? ORDER BY [CartonWeight]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "RevLevel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [RevLevel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([RevLevel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [RevLevel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SupplierCode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SupplierCode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SupplierCode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SupplierCode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SupplierBarcode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SupplierBarcode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SupplierBarcode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SupplierBarcode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "MfgDate",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [MfgDate] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([MfgDate] AS NVARCHAR(MAX)) LIKE ? ORDER BY [MfgDate]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ShipTo",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ShipTo] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ShipTo] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ShipTo]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SupplierPN",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SupplierPN] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SupplierPN] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SupplierPN]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SupplierPNBarcode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SupplierPNBarcode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SupplierPNBarcode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SupplierPNBarcode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SerialNumber",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SerialNumber] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SerialNumber] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SerialNumber]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "SerialNumberBarcode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [SerialNumberBarcode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([SerialNumberBarcode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [SerialNumberBarcode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "AdditionalInfo",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [AdditionalInfo] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([AdditionalInfo] AS NVARCHAR(MAX)) LIKE ? ORDER BY [AdditionalInfo]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "Lot",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Lot] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([Lot] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Lot]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "StatusLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [StatusLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([StatusLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [StatusLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "Status",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Status] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([Status] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Status]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "CreatedDate",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CreatedDate] FROM [CWMS_MP].[dbo].[Label] WHERE [CreatedDate] = CONVERT(datetime2(7), ?) ORDER BY [CreatedDate]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ModifiedDate",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ModifiedDate] FROM [CWMS_MP].[dbo].[Label] WHERE [ModifiedDate] = CONVERT(datetime2(7), ?) ORDER BY [ModifiedDate]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "FromLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FromLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([FromLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [FromLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "FromAddress",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FromAddress] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([FromAddress] AS NVARCHAR(MAX)) LIKE ? ORDER BY [FromAddress]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "FromCountry",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FromCountry] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([FromCountry] AS NVARCHAR(MAX)) LIKE ? ORDER BY [FromCountry]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ToLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ToLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ToLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ToLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ToAddress",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ToAddress] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ToAddress] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ToAddress]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PlantDockLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PlantDockLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PlantDockLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PlantDockLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PlantDockValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PlantDockValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PlantDockValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PlantDockValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "QuantityLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [QuantityLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([QuantityLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [QuantityLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "QuantityValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [QuantityValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([QuantityValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [QuantityValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ReferenceLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ReferenceLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ReferenceLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ReferenceLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ReferenceValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ReferenceValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ReferenceValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ReferenceValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "MaterialHandlingLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [MaterialHandlingLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([MaterialHandlingLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [MaterialHandlingLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "MaterialHandlingValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [MaterialHandlingValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([MaterialHandlingValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [MaterialHandlingValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PartNumberLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PartNumberLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PartNumberLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PartNumberLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PartNumberValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PartNumberValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PartNumberValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PartNumberValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "LicensePlateLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [LicensePlateLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([LicensePlateLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [LicensePlateLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "LicensePlateValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [LicensePlateValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([LicensePlateValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [LicensePlateValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "FifoDate",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FifoDate] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([FifoDate] AS NVARCHAR(MAX)) LIKE ? ORDER BY [FifoDate]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ContainerType",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ContainerType] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ContainerType] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ContainerType]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "GrossWeight",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [GrossWeight] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([GrossWeight] AS NVARCHAR(MAX)) LIKE ? ORDER BY [GrossWeight]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "Year",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Year] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([Year] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Year]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "GccPartNumberLabel",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [GccPartNumberLabel] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([GccPartNumberLabel] AS NVARCHAR(MAX)) LIKE ? ORDER BY [GccPartNumberLabel]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "GccPartNumberValue",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [GccPartNumberValue] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([GccPartNumberValue] AS NVARCHAR(MAX)) LIKE ? ORDER BY [GccPartNumberValue]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "StorageLocation",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [StorageLocation] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([StorageLocation] AS NVARCHAR(MAX)) LIKE ? ORDER BY [StorageLocation]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PlantCode",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PlantCode] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PlantCode] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PlantCode]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "StorageBin",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [StorageBin] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([StorageBin] AS NVARCHAR(MAX)) LIKE ? ORDER BY [StorageBin]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PlantName",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PlantName] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PlantName] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PlantName]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "PlantCity",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PlantCity] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([PlantCity] AS NVARCHAR(MAX)) LIKE ? ORDER BY [PlantCity]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Label",
+      "colonne": "ProductionDescription",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [ProductionDescription] FROM [CWMS_MP].[dbo].[Label] WHERE CAST([ProductionDescription] AS NVARCHAR(MAX)) LIKE ? ORDER BY [ProductionDescription]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Id",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Id] FROM [CWMS_MP].[dbo].[Palettes] WHERE [Id] = ? ORDER BY [Id]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "NumeroPalette",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [NumeroPalette] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([NumeroPalette] AS NVARCHAR(MAX)) LIKE ? ORDER BY [NumeroPalette]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "NumeroLot",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [NumeroLot] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([NumeroLot] AS NVARCHAR(MAX)) LIKE ? ORDER BY [NumeroLot]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "NumeroCommande",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [NumeroCommande] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([NumeroCommande] AS NVARCHAR(MAX)) LIKE ? ORDER BY [NumeroCommande]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Article",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Article] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([Article] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Article]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "DescriptionArticle",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [DescriptionArticle] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([DescriptionArticle] AS NVARCHAR(MAX)) LIKE ? ORDER BY [DescriptionArticle]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "CartonsScannes",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CartonsScannes] FROM [CWMS_MP].[dbo].[Palettes] WHERE [CartonsScannes] = ? ORDER BY [CartonsScannes]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "TotalCartons",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [TotalCartons] FROM [CWMS_MP].[dbo].[Palettes] WHERE [TotalCartons] = ? ORDER BY [TotalCartons]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "PoidsTotal",
+      "type": "decimal",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [PoidsTotal] FROM [CWMS_MP].[dbo].[Palettes] WHERE [PoidsTotal] = ? ORDER BY [PoidsTotal]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "QuantiteTotale",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [QuantiteTotale] FROM [CWMS_MP].[dbo].[Palettes] WHERE [QuantiteTotale] = ? ORDER BY [QuantiteTotale]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "LigneCommande",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [LigneCommande] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([LigneCommande] AS NVARCHAR(MAX)) LIKE ? ORDER BY [LigneCommande]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Status1",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Status1] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([Status1] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Status1]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Status2",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Status2] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([Status2] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Status2]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Status3",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Status3] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([Status3] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Status3]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "Statut",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Statut] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([Statut] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Statut]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "DateCreation",
+      "type": "datetime2",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [DateCreation] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateCreation] = CONVERT(datetime2(7), ?) ORDER BY [DateCreation]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "DateModification",
+      "type": "datetime2",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [DateModification] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateModification] = CONVERT(datetime2(7), ?) ORDER BY [DateModification]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "DateScan",
+      "type": "datetime2",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [DateScan] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateScan] = CONVERT(datetime2(7), ?) ORDER BY [DateScan]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "TypePalette",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [TypePalette] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([TypePalette] AS NVARCHAR(MAX)) LIKE ? ORDER BY [TypePalette]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "CodeCostumer",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CodeCostumer] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([CodeCostumer] AS NVARCHAR(MAX)) LIKE ? ORDER BY [CodeCostumer]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "Palettes",
+      "colonne": "LigneArticle",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [LigneArticle] FROM [CWMS_MP].[dbo].[Palettes] WHERE CAST([LigneArticle] AS NVARCHAR(MAX)) LIKE ? ORDER BY [LigneArticle]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "id",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [id] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE [id] = ? ORDER BY [id]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "cwar",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [cwar] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE CAST([cwar] AS NVARCHAR(MAX)) LIKE ? ORDER BY [cwar]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "item",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [item] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE CAST([item] AS NVARCHAR(MAX)) LIKE ? ORDER BY [item]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "locaFrom",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [locaFrom] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE CAST([locaFrom] AS NVARCHAR(MAX)) LIKE ? ORDER BY [locaFrom]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "locaTo",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [locaTo] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE CAST([locaTo] AS NVARCHAR(MAX)) LIKE ? ORDER BY [locaTo]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "qtyToMove",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [qtyToMove] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE [qtyToMove] = ? ORDER BY [qtyToMove]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "clot",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [clot] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE CAST([clot] AS NVARCHAR(MAX)) LIKE ? ORDER BY [clot]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert",
+      "colonne": "date_transfert",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [date_transfert] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE [date_transfert] = CONVERT(datetime2(7), ?) ORDER BY [date_transfert]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "id",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [id] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE [id] = ? ORDER BY [id]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "cwar",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [cwar] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([cwar] AS NVARCHAR(MAX)) LIKE ? ORDER BY [cwar]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "item",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [item] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([item] AS NVARCHAR(MAX)) LIKE ? ORDER BY [item]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "locaFrom",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [locaFrom] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([locaFrom] AS NVARCHAR(MAX)) LIKE ? ORDER BY [locaFrom]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "locaTo",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [locaTo] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([locaTo] AS NVARCHAR(MAX)) LIKE ? ORDER BY [locaTo]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "qtyToMove",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [qtyToMove] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE [qtyToMove] = ? ORDER BY [qtyToMove]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "clot",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [clot] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([clot] AS NVARCHAR(MAX)) LIKE ? ORDER BY [clot]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "date_transfert",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [date_transfert] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE [date_transfert] = CONVERT(datetime2(7), ?) ORDER BY [date_transfert]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "date_archivage",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [date_archivage] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE [date_archivage] = CONVERT(datetime2(7), ?) ORDER BY [date_archivage]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "archive_by",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [archive_by] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([archive_by] AS NVARCHAR(MAX)) LIKE ? ORDER BY [archive_by]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "CWMS_MP",
+      "table": "historique_trensfert_archive_20260324_125244",
+      "colonne": "archive_reason",
+      "type": "varchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [archive_reason] FROM [CWMS_MP].[dbo].[historique_trensfert_archive_20260324_125244] WHERE CAST([archive_reason] AS NVARCHAR(MAX)) LIKE ? ORDER BY [archive_reason]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "Id",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Id] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE [Id] = ? ORDER BY [Id]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "FileName",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FileName] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST([FileName] AS NVARCHAR(MAX)) LIKE ? ORDER BY [FileName]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "XmlContent",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [XmlContent] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST([XmlContent] AS NVARCHAR(MAX)) LIKE ? ORDER BY [XmlContent]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "UserName",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [UserName] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST([UserName] AS NVARCHAR(MAX)) LIKE ? ORDER BY [UserName]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "CreatedAt",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CreatedAt] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE [CreatedAt] = CONVERT(datetime2(7), ?) ORDER BY [CreatedAt]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "Status",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Status] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST([Status] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Status]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "DocumentNumber",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [DocumentNumber] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE CAST([DocumentNumber] AS NVARCHAR(MAX)) LIKE ? ORDER BY [DocumentNumber]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "EDI_CWH_NOG",
+      "table": "ASN_History",
+      "colonne": "FileSize",
+      "type": "bigint",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [FileSize] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE [FileSize] = ? ORDER BY [FileSize]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "UserManagementDB",
+      "table": "Roles",
+      "colonne": "RoleId",
+      "type": "int",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "equals"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [RoleId] FROM [UserManagementDB].[dbo].[Roles] WHERE [RoleId] = ? ORDER BY [RoleId]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "UserManagementDB",
+      "table": "Roles",
+      "colonne": "RoleName",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [RoleName] FROM [UserManagementDB].[dbo].[Roles] WHERE CAST([RoleName] AS NVARCHAR(MAX)) LIKE ? ORDER BY [RoleName]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "UserManagementDB",
+      "table": "Roles",
+      "colonne": "Description",
+      "type": "nvarchar",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "contains"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [Description] FROM [UserManagementDB].[dbo].[Roles] WHERE CAST([Description] AS NVARCHAR(MAX)) LIKE ? ORDER BY [Description]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "UserManagementDB",
+      "table": "Roles",
+      "colonne": "CreatedAt",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [CreatedAt] FROM [UserManagementDB].[dbo].[Roles] WHERE [CreatedAt] = CONVERT(datetime2(7), ?) ORDER BY [CreatedAt]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "base": "UserManagementDB",
+      "table": "Roles",
+      "colonne": "UpdatedAt",
+      "type": "datetime",
+      "selectable": true,
+      "filterable": true,
+      "operators_tested": [
+        "datetime_exact"
+      ],
+      "query_generated": "SELECT DISTINCT TOP (1) [UpdatedAt] FROM [UserManagementDB].[dbo].[Roles] WHERE [UpdatedAt] = CONVERT(datetime2(7), ?) ORDER BY [UpdatedAt]",
+      "parameterized": true,
+      "result": "PASS",
+      "PASS/FAIL": "PASS"
+    }
+  ],
+  "minimum_cases": [
+    {
+      "message": "donner l’article de date de création 2026-01-31 15:55:33.7100000",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Article"
+        ],
+        "filters": [
+          {
+            "column": "DateCreation",
+            "operator": "datetime_exact",
+            "value": "2026-01-31 15:55:33.7100000"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "Article",
+      "expected_filter": "DateCreation",
+      "generated_sql": "SELECT TOP (5) [Article] FROM [CWMS_MP].[dbo].[Palettes] WHERE [DateCreation] = CONVERT(datetime2(7), ?) ORDER BY [Article]",
+      "sql_parameters": [
+        "2026-01-31 15:55:33.7100000"
+      ],
+      "expected_render_columns": [
+        "Article"
+      ],
+      "selected_columns": [
+        "Article"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "Article"
+      ],
+      "returned_rows": [
+        {
+          "Article": "         000049544F"
+        },
+        {
+          "Article": "         000049544F"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 2 palettes.\nVoici les 1 à 2.\nDate utilisée : 2026-01-31 15:55:33.7100000\n\n1.\n- Article :          000049544F\n\n2.\n- Article :          000049544F\n\nSource : dbo.Palettes",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 1,
+      "reply_preview": "J’ai trouvé 2 palettes.\nVoici les 1 à 2.\nDate utilisée : 2026-01-31 15:55:33.7100000\n\n1.\n- Article :          000049544F\n\n2.\n- Article :          000049544F\n\nSource : dbo.Palettes",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner NumeroCommande où Status2 = 0",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "NumeroCommande"
+        ],
+        "filters": [
+          {
+            "column": "Status2",
+            "operator": "equals",
+            "value": "0"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "NumeroCommande",
+      "expected_filter": "Status2",
+      "generated_sql": "SELECT TOP (5) [NumeroCommande] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([Status2] AS NVARCHAR(4000)))) = ? ORDER BY [NumeroCommande]",
+      "sql_parameters": [
+        "0"
+      ],
+      "expected_render_columns": [
+        "NumeroCommande"
+      ],
+      "selected_columns": [
+        "NumeroCommande"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "NumeroCommande"
+      ],
+      "returned_rows": [
+        {
+          "NumeroCommande": "NG0000266"
+        },
+        {
+          "NumeroCommande": "NG0000266"
+        },
+        {
+          "NumeroCommande": "NG0000266"
+        },
+        {
+          "NumeroCommande": "NG0000266"
+        },
+        {
+          "NumeroCommande": "NG0000266"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 23414 palettes.\nVoici les 1 à 5.\n\n1.\n- NumeroCommande : NG0000266\n\n2.\n- NumeroCommande : NG0000266\n\n3.\n- NumeroCommande : NG0000266\n\n4.\n- NumeroCommande : NG0000266\n\n5.\n- NumeroCommande : NG0000266\n\nSource : dbo.Palettes",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 2,
+      "reply_preview": "J’ai trouvé 23414 palettes.\nVoici les 1 à 5.\n\n1.\n- NumeroCommande : NG0000266\n\n2.\n- NumeroCommande : NG0000266\n\n3.\n- NumeroCommande : NG0000266\n\n4.\n- NumeroCommande : NG0000266\n\n5.\n- NumeroCommande : NG0000266\n\nSource : dbo.Palettes",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner NumeroPalette où TypePalette = SN",
+      "plan": {
+        "route": "generic_schema_query",
+        "query_id": null,
+        "database": "CWMS_MP",
+        "schema": "dbo",
+        "table": "Palettes",
+        "select": [
+          "NumeroPalette"
+        ],
+        "filters": [
+          {
+            "column": "TypePalette",
+            "operator": "equals",
+            "value": "SN"
+          }
+        ],
+        "distinct": true,
+        "group_by": [],
+        "aggregations": [],
+        "order_by": [],
+        "limit": 5,
+        "detail_level": "summary",
+        "language": "fr",
+        "confidence": 0.9,
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "NumeroPalette",
+      "expected_filter": "TypePalette",
+      "generated_sql": "SELECT DISTINCT TOP (5) [NumeroPalette] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([TypePalette] AS NVARCHAR(4000)))) = ? ORDER BY [NumeroPalette]",
+      "sql_parameters": [
+        "SN"
+      ],
+      "expected_render_columns": [
+        "NumeroPalette"
+      ],
+      "selected_columns": [
+        "NumeroPalette"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "NumeroPalette"
+      ],
+      "returned_rows": [
+        {
+          "NumeroPalette": "260100001"
+        },
+        {
+          "NumeroPalette": "260100003"
+        },
+        {
+          "NumeroPalette": "260100004"
+        },
+        {
+          "NumeroPalette": "260100005"
+        },
+        {
+          "NumeroPalette": "260100006"
+        }
+      ],
+      "final_telegram_response": "NumeroPalette : 260100001\nNumeroPalette : 260100003\nNumeroPalette : 260100004\nNumeroPalette : 260100005\nNumeroPalette : 260100006\n\nSource : dbo.Palettes",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 3,
+      "reply_preview": "NumeroPalette : 260100001\nNumeroPalette : 260100003\nNumeroPalette : 260100004\nNumeroPalette : 260100005\nNumeroPalette : 260100006\n\nSource : dbo.Palettes",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner PartNumber où PlantCity est vide",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Label",
+        "select": [
+          "PartNumber"
+        ],
+        "filters": [
+          {
+            "column": "PlantCity",
+            "operator": "equals",
+            "value": "vide"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "label"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Label",
+      "expected_select": "PartNumber",
+      "expected_filter": "PlantCity",
+      "generated_sql": "SELECT TOP (5) [PartNumber] FROM [CWMS_MP].[dbo].[Label] WHERE LTRIM(RTRIM(CAST([PlantCity] AS NVARCHAR(4000)))) = ? ORDER BY [PartNumber]",
+      "sql_parameters": [
+        "vide"
+      ],
+      "expected_render_columns": [
+        "PartNumber"
+      ],
+      "selected_columns": [
+        "PartNumber"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "PartNumber"
+      ],
+      "returned_rows": [],
+      "final_telegram_response": "J’ai trouvé 0 résultat avec les filtres demandés.",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 4,
+      "reply_preview": "J’ai trouvé 0 résultat avec les filtres demandés.",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner SupplierPN où StorageBin = A5-00-0210",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Label",
+        "select": [
+          "SupplierPN"
+        ],
+        "filters": [
+          {
+            "column": "StorageBin",
+            "operator": "equals",
+            "value": "a5-00-0210"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "label"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Label",
+      "expected_select": "SupplierPN",
+      "expected_filter": "StorageBin",
+      "generated_sql": "SELECT TOP (5) [SupplierPN] FROM [CWMS_MP].[dbo].[Label] WHERE LTRIM(RTRIM(CAST([StorageBin] AS NVARCHAR(4000)))) = ? ORDER BY [SupplierPN]",
+      "sql_parameters": [
+        "a5-00-0210"
+      ],
+      "expected_render_columns": [
+        "SupplierPN"
+      ],
+      "selected_columns": [
+        "SupplierPN"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "SupplierPN"
+      ],
+      "returned_rows": [
+        {
+          "SupplierPN": "049331E"
+        },
+        {
+          "SupplierPN": "049331E"
+        },
+        {
+          "SupplierPN": "049331E"
+        },
+        {
+          "SupplierPN": "049331E"
+        },
+        {
+          "SupplierPN": "049331E"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 17223 étiquettes.\nVoici les 1 à 5.\n\n1.\n- SupplierPN : 049331E\n\n2.\n- SupplierPN : 049331E\n\n3.\n- SupplierPN : 049331E\n\n4.\n- SupplierPN : 049331E\n\n5.\n- SupplierPN : 049331E\n\nSource : dbo.Label",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 5,
+      "reply_preview": "J’ai trouvé 17223 étiquettes.\nVoici les 1 à 5.\n\n1.\n- SupplierPN : 049331E\n\n2.\n- SupplierPN : 049331E\n\n3.\n- SupplierPN : 049331E\n\n4.\n- SupplierPN : 049331E\n\n5.\n- SupplierPN : 049331E\n\nSource : dbo.Label",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner FileName où UserName = MSLAVINSKI",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "ASN_History",
+        "select": [
+          "FileName"
+        ],
+        "filters": [
+          {
+            "column": "UserName",
+            "operator": "equals",
+            "value": "MSLAVINSKI"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "asn"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "ASN_History",
+      "expected_select": "FileName",
+      "expected_filter": "UserName",
+      "generated_sql": "SELECT TOP (5) [FileName] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE LTRIM(RTRIM(CAST([UserName] AS NVARCHAR(4000)))) = ? ORDER BY [FileName]",
+      "sql_parameters": [
+        "MSLAVINSKI"
+      ],
+      "expected_render_columns": [
+        "FileName"
+      ],
+      "selected_columns": [
+        "FileName"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "FileName"
+      ],
+      "returned_rows": [
+        {
+          "FileName": "ASN GM FIN.xlsx  1496.xml"
+        },
+        {
+          "FileName": "ASN GM FIN.xlsx 1866.xml"
+        },
+        {
+          "FileName": "ASN GM FIN.xlsx 1948.xml"
+        },
+        {
+          "FileName": "ASN GM FIN.xlsx1025.xml"
+        },
+        {
+          "FileName": "ASN GM FIN.xlsx1026.xml"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 330 ASN.\nVoici les 1 à 5.\n\n1.\n- FileName : ASN GM FIN.xlsx  1496.xml\n\n2.\n- FileName : ASN GM FIN.xlsx 1866.xml\n\n3.\n- FileName : ASN GM FIN.xlsx 1948.xml\n\n4.\n- FileName : ASN GM FIN.xlsx1025.xml\n\n5.\n- FileName : ASN GM FIN.xlsx1026.xml\n\nSource : dbo.ASN_History",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 6,
+      "reply_preview": "J’ai trouvé 330 ASN.\nVoici les 1 à 5.\n\n1.\n- FileName : ASN GM FIN.xlsx  1496.xml\n\n2.\n- FileName : ASN GM FIN.xlsx 1866.xml\n\n3.\n- FileName : ASN GM FIN.xlsx 1948.xml\n\n4.\n- FileName : ASN GM FIN.xlsx1025.xml\n\n5.\n- FileName : ASN GM FIN.xlsx1026.xml\n\nSource : dbo.ASN_History",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner DocumentNumber créé le 2026-04-01",
+      "plan": {
+        "route": "generic_schema_query",
+        "query_id": null,
+        "database": "EDI_CWH_NOG",
+        "schema": "dbo",
+        "table": "ASN_History",
+        "select": [
+          "DocumentNumber"
+        ],
+        "filters": [
+          {
+            "column": "CreatedAt",
+            "operator": "date_day",
+            "value": "2026-04-01",
+            "value_type": "datetime2"
+          }
+        ],
+        "distinct": true,
+        "group_by": [],
+        "aggregations": [],
+        "order_by": [],
+        "limit": 5,
+        "detail_level": "summary",
+        "language": "fr",
+        "confidence": 0.9,
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "route": "generic_schema_query",
+      "expected_table": "ASN_History",
+      "expected_select": "DocumentNumber",
+      "expected_filter": "CreatedAt",
+      "generated_sql": "SELECT DISTINCT TOP (5) [DocumentNumber] FROM [EDI_CWH_NOG].[dbo].[ASN_History] WHERE [CreatedAt] >= CONVERT(datetime2(7), ?) AND [CreatedAt] < CONVERT(datetime2(7), ?) ORDER BY [DocumentNumber]",
+      "sql_parameters": [
+        "2026-04-01 00:00:00",
+        "2026-04-02 00:00:00"
+      ],
+      "expected_render_columns": [
+        "DocumentNumber"
+      ],
+      "selected_columns": [
+        "DocumentNumber"
+      ],
+      "missing_columns": [],
+      "null_columns": [
+        "DocumentNumber"
+      ],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "DocumentNumber"
+      ],
+      "returned_rows": [
+        {
+          "DocumentNumber": null
+        }
+      ],
+      "final_telegram_response": "DocumentNumber : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 7,
+      "reply_preview": "DocumentNumber : (NULL dans SQL)\n\nSource : dbo.ASN_History",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner item où qtyToMove > 100",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "historique_trensfert",
+        "select": [
+          "item"
+        ],
+        "filters": [
+          {
+            "column": "qtyToMove",
+            "operator": "greater_than",
+            "value": "100"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "transfer"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "historique_trensfert",
+      "expected_select": "item",
+      "expected_filter": "qtyToMove",
+      "generated_sql": "SELECT TOP (5) [item] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE [qtyToMove] > ? ORDER BY [item]",
+      "sql_parameters": [
+        "100"
+      ],
+      "expected_render_columns": [
+        "item"
+      ],
+      "selected_columns": [
+        "item"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "item"
+      ],
+      "returned_rows": [
+        {
+          "item": " 000311013"
+        },
+        {
+          "item": " 000311708"
+        },
+        {
+          "item": " 000313062"
+        },
+        {
+          "item": " 000313068"
+        },
+        {
+          "item": "0000140104"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 26376 transferts.\nVoici les 1 à 5.\n\n1.\n- item :  000311013\n\n2.\n- item :  000311708\n\n3.\n- item :  000313062\n\n4.\n- item :  000313068\n\n5.\n- item : 0000140104\n\nSource : dbo.historique_trensfert",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 8,
+      "reply_preview": "J’ai trouvé 26376 transferts.\nVoici les 1 à 5.\n\n1.\n- item :  000311013\n\n2.\n- item :  000311708\n\n3.\n- item :  000313062\n\n4.\n- item :  000313068\n\n5.\n- item : 0000140104\n\nSource : dbo.historique_trensfert",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner locaFrom et locaTo pour cwar = CWH",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "historique_trensfert",
+        "select": [
+          "locaFrom",
+          "locaTo"
+        ],
+        "filters": [
+          {
+            "column": "cwar",
+            "operator": "equals",
+            "value": "CWH"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "transfer"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "historique_trensfert",
+      "expected_select": "locaFrom",
+      "expected_filter": "cwar",
+      "generated_sql": "SELECT TOP (5) [locaFrom], [locaTo] FROM [CWMS_MP].[dbo].[historique_trensfert] WHERE LTRIM(RTRIM(CAST([cwar] AS NVARCHAR(4000)))) = ? ORDER BY [locaFrom]",
+      "sql_parameters": [
+        "CWH"
+      ],
+      "expected_render_columns": [
+        "locaFrom",
+        "locaTo"
+      ],
+      "selected_columns": [
+        "locaFrom",
+        "locaTo"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "locaFrom",
+        "locaTo"
+      ],
+      "returned_rows": [],
+      "final_telegram_response": "J’ai trouvé 0 résultat avec les filtres demandés.",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 9,
+      "reply_preview": "J’ai trouvé 0 résultat avec les filtres demandés.",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner RoleName créé en 2026",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Roles",
+        "select": [
+          "RoleName"
+        ],
+        "filters": [
+          {
+            "column": "CreatedAt",
+            "operator": "datetime_range",
+            "value": [
+              "2026-01-01 00:00:00",
+              "2027-01-01 00:00:00"
+            ]
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "role"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Roles",
+      "expected_select": "RoleName",
+      "expected_filter": "CreatedAt",
+      "generated_sql": "SELECT TOP (5) [RoleName] FROM [UserManagementDB].[dbo].[Roles] WHERE [CreatedAt] >= CONVERT(datetime2(7), ?) AND [CreatedAt] < CONVERT(datetime2(7), ?) ORDER BY [RoleName]",
+      "sql_parameters": [
+        "2026-01-01 00:00:00",
+        "2027-01-01 00:00:00"
+      ],
+      "expected_render_columns": [
+        "RoleName"
+      ],
+      "selected_columns": [
+        "RoleName"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "RoleName"
+      ],
+      "returned_rows": [
+        {
+          "RoleName": "CSR Leader"
+        },
+        {
+          "RoleName": "finance"
+        },
+        {
+          "RoleName": "Finsh Good"
+        },
+        {
+          "RoleName": "Master Scheduler"
+        },
+        {
+          "RoleName": "Production Worker"
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 7 rôles.\nVoici les 1 à 5.\nDate utilisée : 2026-01-01 00:00:00\n\n1.\n- RoleName : CSR Leader\n\n2.\n- RoleName : finance\n\n3.\n- RoleName : Finsh Good\n\n4.\n- RoleName : Master Scheduler\n\n5.\n- RoleName : Production Worker\n\nSource : [UserManagementDB].[dbo].[Roles]",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 10,
+      "reply_preview": "J’ai trouvé 7 rôles.\nVoici les 1 à 5.\nDate utilisée : 2026-01-01 00:00:00\n\n1.\n- RoleName : CSR Leader\n\n2.\n- RoleName : finance\n\n3.\n- RoleName : Finsh Good\n\n4.\n- RoleName : Master Scheduler\n\n5.\n- RoleName : Production Worker\n\nSource : [UserManagementDB].[dbo].[Roles]",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "donner les valeurs différentes de Statut",
+      "plan": {
+        "route": "generic_schema_query",
+        "query_id": null,
+        "database": "CWMS_MP",
+        "schema": "dbo",
+        "table": "Palettes",
+        "select": [
+          "Statut"
+        ],
+        "filters": [],
+        "distinct": true,
+        "group_by": [],
+        "aggregations": [],
+        "order_by": [],
+        "limit": 5,
+        "detail_level": "summary",
+        "language": "fr",
+        "confidence": 0.9,
+        "needs_clarification": false,
+        "clarification_question": null
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "Statut",
+      "expected_filter": "",
+      "generated_sql": "SELECT DISTINCT TOP (5) [Statut] FROM [CWMS_MP].[dbo].[Palettes] ORDER BY [Statut]",
+      "sql_parameters": [],
+      "expected_render_columns": [
+        "Statut"
+      ],
+      "selected_columns": [
+        "Statut"
+      ],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "Statut"
+      ],
+      "returned_rows": [
+        {
+          "Statut": "En cours"
+        },
+        {
+          "Statut": "Terminé"
+        }
+      ],
+      "final_telegram_response": "Statut : En cours\nStatut : Terminé\n\nSource : dbo.Palettes",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 11,
+      "reply_preview": "Statut : En cours\nStatut : Terminé\n\nSource : dbo.Palettes",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "combien de palettes ont Status1 = CWMS",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Status1"
+        ],
+        "filters": [
+          {
+            "column": "Status1",
+            "operator": "equals",
+            "value": "cwms"
+          }
+        ],
+        "aggregations": [
+          {
+            "function": "COUNT",
+            "column": "*",
+            "alias": "count"
+          }
+        ],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "count",
+      "expected_filter": "Status1",
+      "generated_sql": "SELECT TOP (5) COUNT(1) AS [count] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([Status1] AS NVARCHAR(4000)))) = ?",
+      "sql_parameters": [
+        "cwms"
+      ],
+      "expected_render_columns": [
+        "count"
+      ],
+      "selected_columns": [],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "Status1"
+      ],
+      "returned_rows": [
+        {
+          "count": 23384
+        }
+      ],
+      "final_telegram_response": "Nombre de palettes : 23384\ncount : 23384",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 12,
+      "reply_preview": "Nombre de palettes : 23384\ncount : 23384",
+      "PASS/FAIL": "PASS"
+    },
+    {
+      "message": "somme QuantiteTotale pour NumeroCommande = NG0000282",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "NumeroCommande",
+          "QuantiteTotale"
+        ],
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "equals",
+            "value": "NG0000282"
+          }
+        ],
+        "aggregations": [
+          {
+            "function": "SUM",
+            "column": "QuantiteTotale",
+            "alias": "sum_QuantiteTotale"
+          }
+        ],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "route": "generic_schema_query",
+      "expected_table": "Palettes",
+      "expected_select": "sum_QuantiteTotale",
+      "expected_filter": "NumeroCommande",
+      "generated_sql": "SELECT TOP (5) SUM(CASE WHEN ISNUMERIC(CAST([QuantiteTotale] AS NVARCHAR(100))) = 1 THEN CONVERT(decimal(18,3), [QuantiteTotale]) END) AS [sum_QuantiteTotale] FROM [CWMS_MP].[dbo].[Palettes] WHERE LTRIM(RTRIM(CAST([NumeroCommande] AS NVARCHAR(4000)))) = ?",
+      "sql_parameters": [
+        "NG0000282"
+      ],
+      "expected_render_columns": [
+        "sum_QuantiteTotale"
+      ],
+      "selected_columns": [],
+      "missing_columns": [],
+      "null_columns": [],
+      "empty_columns": [],
+      "rendered_dash_fields": [],
+      "renderer_sql_parity": true,
+      "requested_fields": [
+        "NumeroCommande",
+        "QuantiteTotale"
+      ],
+      "returned_rows": [
+        {
+          "sum_QuantiteTotale": 8640
+        }
+      ],
+      "final_telegram_response": "J’ai trouvé 432 enregistrements correspondant aux filtres.\nQuantité totale : 8640\nsum_QuantiteTotale : 8640",
+      "sql_response_parity": true,
+      "forbidden_extra_fields": [],
+      "stale_slots": [],
+      "queue_order": 13,
+      "reply_preview": "J’ai trouvé 432 enregistrements correspondant aux filtres.\nQuantité totale : 8640\nsum_QuantiteTotale : 8640",
+      "PASS/FAIL": "PASS"
+    }
+  ]
+}

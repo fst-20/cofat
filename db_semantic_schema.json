@@ -1,0 +1,35 @@
+{
+  "disabled": {
+    "delfor_csr_alerts": "Cette partie est désactivée temporairement pour stabiliser le système. On teste d'abord les tables rapides : palettes, étiquettes, ASN et transferts."
+  },
+  "tables": {
+    "Palettes": {
+      "sql_name": "dbo.Palettes",
+      "date_columns": ["DateScan", "DateCreation", "DateModification"],
+      "meaning": "palette magasin, service après vente, article, lot, quantité, cartons, statut, type palette, client, scan",
+      "synonyms": ["palette", "palettes", "paltette", "pallet", "pallette", "palattee", "pallettes", "باليت", "خرجت", "لبارح", "lbareh", "service après vente", "service apres vente", "après vente", "apres vente", "après-vente", "sav", "retours", "lignecommande t-", "quantité", "quantite", "qty", "soixante-dix", "article", "lot", "commande", "cartons", "cartons incomplets", "préparation non terminée", "scan"],
+      "columns": ["Id", "NumeroPalette", "NumeroLot", "NumeroCommande", "Article", "DescriptionArticle", "CartonsScannes", "TotalCartons", "PoidsTotal", "QuantiteTotale", "LigneCommande", "Status1", "Status2", "Status3", "Statut", "DateCreation", "DateModification", "DateScan", "TypePalette", "CodeCostumer", "LigneArticle"]
+    },
+    "Label": {
+      "sql_name": "dbo.Label",
+      "date_columns": ["MfgDate", "FifoDate", "Year", "CreatedDate", "ModifiedDate"],
+      "meaning": "étiquettes, label, serial number, part number, license plate, emplacement magasin, bin, lot, quantité",
+      "synonyms": ["label", "labels", "étiquette", "étiquettes", "etiquette", "etiquettes", "etiqutte", "serial", "license plate", "storage bin", "sans storagebin", "sans emplacement", "pas encore rangés", "partnumber", "lot"],
+      "columns": ["IdEdi", "PartNumber", "PartNumberBarcode", "Quantity", "QuantityBarcode", "PartDescription", "CartonWeight", "RevLevel", "SupplierCode", "SupplierBarcode", "MfgDate", "ShipTo", "SupplierPN", "SupplierPNBarcode", "SerialNumber", "Label", "LicensePlateValue", "FifoDate", "ContainerType", "GrossWeight", "Year", "GccPartNumberLabel", "GccPartNumberValue", "StorageLocation", "PlantCode", "StorageBin", "PlantName", "PlantCity", "ProductionDescription", "Lot", "Status", "QuantityValue", "CreatedDate", "ModifiedDate"]
+    },
+    "ASN_History": {
+      "sql_name": "dbo.ASN_History",
+      "date_columns": ["CreatedAt"],
+      "meaning": "ASN, livraison, fichier XML exporté, document, statut envoi, utilisateur export",
+      "synonyms": ["asn", "livraison", "delivery", "document", "documentnumber", "xml", "fichier", "export", "exporté", "erreur", "status"],
+      "columns": ["Id", "FileName", "DocumentNumber", "Status", "UserName", "CreatedAt", "FileSize", "XmlContent"]
+    },
+    "historique_trensfert": {
+      "sql_name": "dbo.historique_trensfert",
+      "date_columns": ["date_transfert"],
+      "meaning": "historique transfert, mouvement stock, magasin, article, location source, location destination, quantité, lot",
+      "synonyms": ["transfert", "tranfert", "trensfert", "transfer", "mouvement", "mouvements", "stock", "stock hier", "stock d'hier", "stock d’hier", "magasin", "dépôt", "depot", "warehouse", "cwar", "locaFrom", "locaTo", "article", "item"],
+      "columns": ["id", "cwar", "item", "locaFrom", "locaTo", "qtyToMove", "clot", "date_transfert"]
+    }
+  }
+}

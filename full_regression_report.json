@@ -1,0 +1,627 @@
+{
+  "ok": false,
+  "passed": 19,
+  "total": 20,
+  "results": [
+    {
+      "name": "greeting_pt",
+      "message": "Bom dia",
+      "ok": true,
+      "failures": [],
+      "route": "greeting",
+      "plan": {},
+      "reply_preview": "Bonjour 👋 Je suis COFAT Smart Copilot. Je peux vous aider sur les palettes, étiquettes, ASN, transferts, stock et procédures COFAT.\nTapez /help pour voir les exemples."
+    },
+    {
+      "name": "thanks_jp",
+      "message": "arigatou",
+      "ok": true,
+      "failures": [],
+      "route": "greeting",
+      "plan": {},
+      "reply_preview": "Bonjour 👋 Je suis COFAT Smart Copilot. Je peux vous aider sur les palettes, étiquettes, ASN, transferts, stock et procédures COFAT.\nTapez /help pour voir les exemples."
+    },
+    {
+      "name": "derja_palettes_hier",
+      "message": "chnowa 5raj ilbere7 mel palettes",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "DateScan",
+            "operator": "datetime_range",
+            "value": [
+              "2026-07-15 00:00:00",
+              "2026-07-16 00:00:00"
+            ]
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé 0 résultat avec les filtres demandés.\nهاو المعطيات\nDate utilisée : 2026-07-15 00:00:00"
+    },
+    {
+      "name": "palette_full",
+      "message": "Donner toutes les informations sur la palette 260100012",
+      "ok": false,
+      "failures": [
+        "missing Status2 : 0"
+      ],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "NumeroPalette",
+            "operator": "equals",
+            "value": "260100012"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé une palette.\nCette palette est répartie sur 18 lots.\nVoici les 5 premiers lots.\n\nPalette : 260100012\nCommande : NG0000282\nArticle :          000049544F\nDescription : 1098096003\nClient : 068\nStatut : Terminé\nNombre de lots : 18\n\nLots :\n601004244\n601004243\n601004242\n601004236\n601004237"
+    },
+    {
+      "name": "ng_commande_sql",
+      "message": "donner des informations sur le numéro de commande NG0000266",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "equals",
+            "value": "NG0000266"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé 37 palettes.\nVoici les 1 à 5.\n\n📦 Palettes trouvées\n\n1. Palette : 260100001\n   Articles : 000049543A\n   Description : 12722039\n   Lot : 601000960\n   Commande : NG0000266\n   Quantité : 70\n   Cartons : 1 / 18\n   Poids : 3\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 51160\n   Ligne article : 4\n   Date création : 2026-01-29 18:17:30\n   Date modification : 2026-01-29 18:17:30\n   Date scan : 2026-01-29 18:18:00\n\n2. Palette : 260100001\n   Articles : 000049543A\n   Description : 12722039\n   Lot : 601000959\n   Commande : NG0000266\n   Quantité : 70\n   Cartons : 1 / 18\n   Poids : 3\n   Ligne : T-1\n   Status1 : CWMS\n   Status2 : 0\n   Status3 : 0\n   Statut : Terminé\n   Type : SN \n   Client : 51160\n   Ligne article : 4\n   Date création : 2026-01-29 18:17:30\n   Date modification : 2026-01-29 18:17:30\n   Date scan : 2026-01-29 18:18:00\n\n3. Palette : 260100001\n   Articles : 000049543A\n   Description : 12722039\n   Lot : 601000958\n "
+    },
+    {
+      "name": "transfer_cwh",
+      "message": "Donner toutes les informations sur les mouvements du dépôt CWH",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "historique_trensfert",
+        "select": [
+          "id",
+          "cwar",
+          "item",
+          "locaFrom",
+          "locaTo",
+          "qtyToMove",
+          "clot",
+          "date_transfert"
+        ],
+        "filters": [
+          {
+            "column": "cwar",
+            "operator": "equals",
+            "value": "CWH"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "transfer"
+      },
+      "reply_preview": "J’ai trouvé 0 résultat avec les filtres demandés."
+    },
+    {
+      "name": "asn_xml_file",
+      "message": "Donner toutes les informations sur ASN GM SILAO NG0000993.xml",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "ASN_History",
+        "select": [
+          "Id",
+          "FileName",
+          "XmlContent",
+          "UserName",
+          "CreatedAt",
+          "Status",
+          "DocumentNumber",
+          "FileSize",
+          "SupplierCode",
+          "SupplierName",
+          "CustomerCode",
+          "CustomerName",
+          "DeliveryDate",
+          "Partner",
+          "Location",
+          "ReferenceNumber",
+          "CarrierName",
+          "CarrierSCAC",
+          "TransportMode",
+          "Equipment",
+          "PackageQuantity",
+          "TotalShipQuantity",
+          "PurchaseOrderNumber",
+          "PartNumber",
+          "CustomerPart",
+          "DeliveredQuantity"
+        ],
+        "filters": [
+          {
+            "column": "FileName",
+            "operator": "equals",
+            "value": "ASN GM SILAO NG0000993.xml"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "asn"
+      },
+      "reply_preview": "J’ai trouvé 1 ASN.\nVoici les 1 à 1.\nAnalyse XML ASN\n\n1.\n- Id : 5\n- FileName : ASN GM SILAO NG0000993.xml\n- XmlContent : <?xml version=\"1.0\" encoding=\"utf-8\"?>\\n<ASN ExportDate=\"2026-04-01 13:46:22\" MessageCount=\"1\">\\n  <Header>\\n    <MessageNumber>1</MessageNumber>\\n    <DocumentNumber>NG0000993</DocumentNumber>\\n    <MessageType>9</MessageType>\\n    <CreationDate>2026-04-01T00:00:00</CreationDate>\\n    <Supplier>\\n      <SupplierCode>144880537</SupplierCode>\\n      <SupplierName>CWH inc</SupplierName>\\n    </Supplier>\\n    <Customer>\\n      <CustomerCode>23007</CustomerCode>\\n      <CustomerName>GM DM SILAO ENGINE</CustomerName>\\n    </Customer>\\n  </Header>\\n  <Shipment>\\n    <DeliveryDate>2026-04-01</DeliveryDate>\\n    <Partner>GM DM SILAO ENGINE</Partner>\\n    <Location>SEO-A01</Location>\\n    <ReferenceNumber>4D1R000F</ReferenceNumber>\\n    <Transport>\\n      <TransportType>12</TransportType>\\n      <TotalWeight>2900</TotalWeight>\\n      <Carrier>\\n        <CarrierName>Bony Transp"
+    },
+    {
+      "name": "xml_direct",
+      "message": "<?xml version=\"1.0\"?><ASN><Header><DocumentNumber>NG0000993</DocumentNumber></Header><Supplier><SupplierName>CWH inc</SupplierName></Supplier><Customer><CustomerName>GM DM SILAO ENGINE</CustomerName></Customer><Shipment><DeliveryDate>2026-04-01</DeliveryDate><Transport><CarrierName>Bony Transportation Inc</CarrierName></Transport><Package><Items><Item><PartNumber>12749978</PartNumber><CustomerPart>000049672</CustomerPart><DeliveredQuantity>3888</DeliveredQuantity></Item></Items></Package></Shipment></ASN>",
+      "ok": true,
+      "failures": [],
+      "route": "xml_direct_parse",
+      "plan": {},
+      "reply_preview": "📄 Analyse XML ASN\n\nHeader :\n- DocumentNumber : NG0000993\n\nSupplier :\n- SupplierName : CWH inc\n\nCustomer :\n- CustomerName : GM DM SILAO ENGINE\n\nShipment :\n- DeliveryDate : 2026-04-01\n\nTransport :\n- CarrierName : Bony Transportation Inc\n\nItems (1) :\nItem 1 :\n- PartNumber : 12749978\n- CustomerPart : 000049672\n- DeliveredQuantity : 3888"
+    },
+    {
+      "name": "ng_clarify",
+      "message": "donne moi NG0000995",
+      "ok": true,
+      "failures": [],
+      "route": "clarification",
+      "plan": {},
+      "reply_preview": "Vous parlez d'une commande palette ou d'un ASN ?"
+    },
+    {
+      "name": "palettes_hier_no_context",
+      "message": "les palettes qui sortent hier",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "DateScan",
+            "operator": "datetime_range",
+            "value": [
+              "2026-07-15 00:00:00",
+              "2026-07-16 00:00:00"
+            ]
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé 0 résultat avec les filtres demandés.\nDate utilisée : 2026-07-15 00:00:00"
+    },
+    {
+      "name": "help_usage",
+      "message": "je comprends pas comment utiliser ce chat",
+      "ok": true,
+      "failures": [],
+      "route": "help_usage",
+      "plan": {},
+      "reply_preview": "📘 COFAT Smart Copilot — Guide\n\nJe peux vous aider avec les données COFAT suivantes :\n\n1. 📦 Palettes\n- Donne-moi la dernière palette\n- Palettes avec QuantiteTotale = 70\n- Palettes avec cartons incomplets\n- Palettes service après-vente\n- Articles dans la commande NG0000266\n\n2. 🏷️ Étiquettes / Labels\n- Donne-moi la dernière étiquette\n- Labels sans StorageBin\n- Cherche serial number 123456\n- Label de l’article 000049658\n\n3. 🚚 ASN / Livraison\n- Donne-moi le dernier ASN\n- ASN NG0000995\n- ASN en erreur\n- Fichiers exportés par MSLAVINSKI\n\n4. 🔁 Transferts / Stock\n- Dernier transfert\n- Transferts du magasin CWH\n- Stock d’hier\n- Mouvement de l’article 000049658\n\n5. 🛠️ Procédures COFAT\n- C’est quoi ASN ?\n- Comment vérifier un label ?\n- Que faire si une palette est bloquée ?\n\nCommandes :\n/help — afficher ce guide\n/guide — afficher ce guide\n/sortir — quitter le rôle actuel\n\nImportant : je suis spécialisé uniquement dans les données et procédures COFAT."
+    },
+    {
+      "name": "partnumber_pagination",
+      "message": "Donner toutes les informations sur partnumber 12728151",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Label",
+        "select": [
+          "IdEdi",
+          "PartNumber",
+          "PartNumberBarcode",
+          "Quantity",
+          "QuantityBarcode",
+          "PartDescription",
+          "CartonWeight",
+          "RevLevel",
+          "SupplierCode",
+          "SupplierBarcode",
+          "MfgDate",
+          "ShipTo",
+          "SupplierPN",
+          "SupplierPNBarcode",
+          "SerialNumber",
+          "SerialNumberBarcode",
+          "AdditionalInfo",
+          "Lot",
+          "StatusLabel",
+          "Status",
+          "CreatedDate",
+          "ModifiedDate",
+          "FromLabel",
+          "FromAddress",
+          "FromCountry",
+          "ToLabel",
+          "ToAddress",
+          "PlantDockLabel",
+          "PlantDockValue",
+          "QuantityLabel",
+          "QuantityValue",
+          "ReferenceLabel",
+          "ReferenceValue",
+          "MaterialHandlingLabel",
+          "MaterialHandlingValue",
+          "PartNumberLabel",
+          "PartNumberValue",
+          "LicensePlateLabel",
+          "LicensePlateValue",
+          "FifoDate",
+          "ContainerType",
+          "GrossWeight",
+          "Year",
+          "GccPartNumberLabel",
+          "GccPartNumberValue",
+          "StorageLocation",
+          "PlantCode",
+          "StorageBin",
+          "PlantName",
+          "PlantCity",
+          "ProductionDescription"
+        ],
+        "filters": [
+          {
+            "column": "PartNumber",
+            "operator": "equals",
+            "value": "12728151"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "label"
+      },
+      "reply_preview": "J’ai trouvé 50792 étiquettes.\nVoici les 1 à 5.\n\n1.\n- IdEdi : 145\n- PartNumber : 12728151\n- PartNumberBarcode : 12728151\n- Quantity : 5\n- QuantityBarcode : (NULL dans SQL)\n- PartDescription : 12728151 REV 1 L84/L87 EXT\n- CartonWeight : 2\n- RevLevel : (NULL dans SQL)\n- SupplierCode : 144880537\n- SupplierBarcode : (NULL dans SQL)\n- MfgDate : 20260129\n- ShipTo : 30 P1R1G\n- SupplierPN : 049567\n- SupplierPNBarcode : 049567\n- SerialNumber : 12728151\n- SerialNumberBarcode : (NULL dans SQL)\n- AdditionalInfo : (vide dans SQL)\n- Lot : 601000145\n- StatusLabel : (NULL dans SQL)\n- Status : 1\n- CreatedDate : 2026-01-29 15:11:13\n- ModifiedDate : 2026-01-29 15:11:13\n- FromLabel : FROM:\n- FromAddress : CWH US Inc \\n5 KIPPER STREET\\nRIO RICO AZ 85648\n- FromCountry : MADE IN MEXICO\n- ToLabel : TO:\n- ToAddress : ENGINE PLANT - PLANT 1\\nUSA TONAWANDA 14150-9999\\nUAW-GM BOULEVARD\\n(OFF KENMORE AVE) DO\n- PlantDockLabel : PLANT/DOCK:\n- PlantDockValue : 30 P1R1G\n- QuantityLabel : QUANTITY:\n- QuantityValue : 5\n-"
+    },
+    {
+      "name": "ng_then_palette",
+      "message": "donne moi NG0000995 -> PALETTE",
+      "ok": true,
+      "failures": [],
+      "route": "clarification",
+      "plan": {},
+      "reply_preview": "📦 Articles de la commande NG0000995\n\nJ’ai trouvé 14 résultats. Voici les 5 premiers.\n\n1. Palette : 260400067\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260400067\n   Commande : NG0000995\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 2\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51609\n   Ligne article : 1\n   Date création : 2026-04-01 13:25:27\n   Date modification : 2026-04-01 13:25:27\n   Date scan : 2026-04-01 13:25:27\n\n2. Palette : 260400066\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260400066\n   Commande : NG0000995\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 2\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51609\n   Ligne article : 1\n   Date création : 2026-04-01 13:25:26\n   Date modification : 2026-04-01 13:25:26\n   Date scan : 2026-04-01 13:25:26\n\n3. Palette : 260400065\n   Articl"
+    },
+    {
+      "name": "ng_then_asn",
+      "message": "donne moi NG0000995 -> ASN",
+      "ok": true,
+      "failures": [],
+      "route": "clarification",
+      "plan": {},
+      "reply_preview": "🔎 Aucun ASN trouvé\n\nRecherche effectuée :\n- Table : dbo.ASN_History\n- Colonne : DocumentNumber\n- Valeur : NG0000995\n\nVérifiez le nom du fichier ou demandez :\n\"chercher les fichiers contenant NG0000995\""
+    },
+    {
+      "name": "xml_context_reuse",
+      "message": "donner les informations sur ce fichier XML",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "ASN_History",
+        "select": [
+          "Id",
+          "FileName",
+          "DocumentNumber",
+          "Status",
+          "UserName",
+          "CreatedAt",
+          "FileSize",
+          "XmlContent"
+        ],
+        "filters": [
+          {
+            "column": "FileName",
+            "operator": "equals",
+            "value": "ASN GM SILAO NG0000993.xml"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "asn"
+      },
+      "reply_preview": "J’ai trouvé 1 ASN.\nVoici les 1 à 1.\nAnalyse XML ASN\n\n🚚 ASN / Livraison\n\n1. ID : 5\n   Document : NG0000993\n   Status : Saved\n   Fichier : ASN GM SILAO NG0000993.xml\n   Exporté par : CSEDANO\n   Date création : 2026-04-01 13:46:34\n   Client : GM DM SILAO ENGINE\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1R000F\n   Transporteur : Bony Transportation Inc\n   Article : 12749978 / ClientPart : 000049672\n   Quantité livrée : 3888\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History"
+    },
+    {
+      "name": "sql_empty_and_zero_format",
+      "message": "format SQL values",
+      "ok": true,
+      "failures": [],
+      "route": "formatter",
+      "plan": {},
+      "reply_preview": ""
+    },
+    {
+      "name": "dynamic_asn_file",
+      "message": "ASN GM SILAO NG0000993.xml -> ASN GM FIN.xlsx984.xml",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "ASN_History",
+        "select": [
+          "Id",
+          "FileName",
+          "DocumentNumber",
+          "Status",
+          "UserName",
+          "CreatedAt",
+          "FileSize",
+          "XmlContent"
+        ],
+        "filters": [
+          {
+            "column": "FileName",
+            "operator": "equals",
+            "value": "ASN GM FIN.xlsx984.xml"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "asn"
+      },
+      "reply_preview": "J’ai trouvé 1 ASN.\nVoici les 1 à 1.\nAnalyse XML ASN\n\n🚚 ASN / Livraison\n\n1. ID : 6\n   Document : NG0000984\n   Status : Saved\n   Fichier : ASN GM FIN.xlsx984.xml\n   Exporté par : MSLAVINSKI\n   Date création : 2026-04-01 13:57:33\n   Client : 51609-GMPT SPRING HILL\n   Fournisseur : CWH inc\n   Livraison : 2026-04-01\n   Référence : 4D1N000X\n   Transporteur : ILG\n   Article : 12728151 / ClientPart : 000049567\n   Quantité livrée : 3360\n   Taille : (NULL dans SQL)\n\nSource : dbo.ASN_History"
+    },
+    {
+      "name": "dynamic_command",
+      "message": "commande NG0000266 -> commande NG0000995",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "NumeroCommande",
+            "operator": "equals",
+            "value": "NG0000995"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé 14 palettes.\nVoici les 1 à 5.\n\n📦 Palettes trouvées\n\n1. Palette : 260400054\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260400054\n   Commande : NG0000995\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 2\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51609\n   Ligne article : 1\n   Date création : 2026-04-01 13:25:11\n   Date modification : 2026-04-01 13:25:11\n   Date scan : 2026-04-01 13:25:11\n\n2. Palette : 260400055\n   Articles : 000049331E\n   Description : 12692005\n   Lot : 260400055\n   Commande : NG0000995\n   Quantité : 42\n   Cartons : 0 / 6\n   Poids : 2\n   Ligne : 1\n   Status1 : undefined\n   Status2 : undefined\n   Status3 : undefined\n   Statut : En cours\n   Type : CWMS\n   Client : 51609\n   Ligne article : 1\n   Date création : 2026-04-01 13:25:16\n   Date modification : 2026-04-01 13:25:16\n   Date scan : 2026-04-01 13:25:16\n\n3. Palette : 260400056\n   Articles : 000049331E\n   Des"
+    },
+    {
+      "name": "dynamic_palette",
+      "message": "palette 260100012 -> palette 260700023",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Palettes",
+        "select": [
+          "Id",
+          "NumeroPalette",
+          "NumeroLot",
+          "NumeroCommande",
+          "Article",
+          "DescriptionArticle",
+          "CartonsScannes",
+          "TotalCartons",
+          "PoidsTotal",
+          "QuantiteTotale",
+          "LigneCommande",
+          "Status1",
+          "Status2",
+          "Status3",
+          "Statut",
+          "DateCreation",
+          "DateModification",
+          "DateScan",
+          "TypePalette",
+          "CodeCostumer",
+          "LigneArticle"
+        ],
+        "filters": [
+          {
+            "column": "NumeroPalette",
+            "operator": "equals",
+            "value": "260700023"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "palette"
+      },
+      "reply_preview": "J’ai trouvé une palette.\nCette palette est répartie sur 1 lots.\nVoici les 1 premiers lots.\n\nPalette : 260700023\nCommande : NG0002069\nArticle :          000049537\nDescription : 86784908\nClient : 23765\nStatut : En cours\nNombre de lots : 1\n\nLots :\n260700023"
+    },
+    {
+      "name": "dynamic_partnumber",
+      "message": "partnumber 12728151 -> partnumber 12692005",
+      "ok": true,
+      "failures": [],
+      "route": "generic_schema_query",
+      "plan": {
+        "route": "generic_schema_query",
+        "table": "Label",
+        "select": [
+          "PartNumber"
+        ],
+        "filters": [
+          {
+            "column": "PartNumber",
+            "operator": "equals",
+            "value": "12692005"
+          }
+        ],
+        "aggregations": [],
+        "distinct": false,
+        "order_by": [],
+        "page_size": 5,
+        "entity": "label"
+      },
+      "reply_preview": "J’ai trouvé 97349 étiquettes.\nVoici les 1 à 5.\n\n1.\n- PartNumber : 12692005\n\n2.\n- PartNumber : 12692005\n\n3.\n- PartNumber : 12692005\n\n4.\n- PartNumber : 12692005\n\n5.\n- PartNumber : 12692005\n\nSource : dbo.Label"
+    }
+  ]
+}

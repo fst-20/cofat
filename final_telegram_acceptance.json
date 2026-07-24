@@ -1,0 +1,8 @@
+{
+  "verdict": "PASS",
+  "critical_tests": 20,
+  "passed": 20,
+  "telegram_format_checked": true,
+  "select_only": true,
+  "delfor_enabled": false
+}

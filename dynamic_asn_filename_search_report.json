@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "file_name": "ASN GM SILAO NG0000993.xml",
+      "exists_in_sql": true,
+      "direct_sql_rows": 1,
+      "agent_extracted_filename": "ASN GM SILAO NG0000993.xml",
+      "final_filter_column": "FileName",
+      "final_filter_value": "ASN GM SILAO NG0000993.xml",
+      "chatbot_rows": 1,
+      "route": "catalog_query",
+      "verdict": "PASS"
+    },
+    {
+      "file_name": "ASN GM FIN.xlsx984.xml",
+      "exists_in_sql": true,
+      "direct_sql_rows": 1,
+      "agent_extracted_filename": "ASN GM FIN.xlsx984.xml",
+      "final_filter_column": "FileName",
+      "final_filter_value": "ASN GM FIN.xlsx984.xml",
+      "chatbot_rows": 1,
+      "route": "catalog_query",
+      "verdict": "PASS"
+    },
+    {
+      "file_name": "ASN GM FIN.xlsx985.xml",
+      "exists_in_sql": true,
+      "direct_sql_rows": 1,
+      "agent_extracted_filename": "ASN GM FIN.xlsx985.xml",
+      "final_filter_column": "FileName",
+      "final_filter_value": "ASN GM FIN.xlsx985.xml",
+      "chatbot_rows": 1,
+      "route": "catalog_query",
+      "verdict": "PASS"
+    }
+  ]
+}
